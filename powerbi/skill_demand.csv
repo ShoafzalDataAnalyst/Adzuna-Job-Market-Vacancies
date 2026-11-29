@@ -4,29 +4,29 @@ aws,78,47
 azure,74,53
 bigquery,18,16
 dax,38,21
-dbt,22,17
-etl,174,94
-excel,263,146
+dbt,23,18
+etl,182,97
+excel,269,152
 gcp,13,10
 git,11,11
 hadoop,6,5
 javascript,2,2
-looker,23,19
-machine learning,88,53
+looker,24,19
+machine learning,91,53
 mongodb,4,4
 mysql,2,1
 nosql,1,1
 postgresql,5,5
-power bi,415,246
+power bi,426,253
 powerpoint,18,5
-python,330,200
+python,341,205
 r programming,1,1
 redshift,2,2
-sas,24,15
-snowflake,115,88
+sas,26,15
+snowflake,116,88
 spark,36,34
 spss,1,1
-sql,729,417
-statistics,259,130
-tableau,172,103
-vba,9,4
+sql,755,433
+statistics,271,140
+tableau,181,109
+vba,12,7
