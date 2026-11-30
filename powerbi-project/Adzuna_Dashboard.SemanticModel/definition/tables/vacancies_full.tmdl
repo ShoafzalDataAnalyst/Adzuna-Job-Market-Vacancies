@@ -105,6 +105,7 @@ table vacancies_full
 
 	column source_url
 		dataType: string
+		dataCategory: WebUrl
 		lineageTag: eaa1895b-49ea-56d9-9d08-8102e5b3539f
 		summarizeBy: none
 		sourceColumn: source_url
@@ -253,6 +254,15 @@ table vacancies_full
 
 		annotation SummarizationSetBy = User
 
+	column 'Advertised Salary (USD)'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 5cfd22e1-b9da-5eb5-ba6a-ae012d643611
+		summarizeBy: none
+		sourceColumn: Advertised Salary (USD)
+
+		annotation SummarizationSetBy = User
+
 	partition vacancies_full = m
 		mode: import
 		source =
@@ -277,9 +287,10 @@ table vacancies_full
 				    AddAgeBand = Table.AddColumn(AddAge, "Posting Age Band", each let a = [#"Posting Age (days)"] in if a <= 7 then "0-7 days" else if a <= 14 then "8-14 days" else if a <= 30 then "15-30 days" else if a <= 60 then "31-60 days" else if a <= 90 then "61-90 days" else "Over 90 days", type text),
 				    AddAgeSort = Table.AddColumn(AddAgeBand, "Age Band Sort", each let a = [#"Posting Age (days)"] in if a <= 7 then 1 else if a <= 14 then 2 else if a <= 30 then 3 else if a <= 60 then 4 else if a <= 90 then 5 else 6, Int64.Type),
 				    // Histogram bands: advertised salaries from 15k to 300k USD only
-				    AddSalaryBand = Table.AddColumn(AddAgeSort, "Salary Band (USD)", each if [Salary Type] = "Advertised" and [#"Salary Mid (USD)"] >= 15000 and [#"Salary Mid (USD)"] <= 300000 then List.Min({Number.RoundDown([#"Salary Mid (USD)"] / 10000) * 10000, 290000}) else null, type nullable number),
-				    AddSalaryBandLabel = Table.AddColumn(AddSalaryBand, "Salary Band Label", each if [#"Salary Band (USD)"] = null then null else if [#"Salary Band (USD)"] = 10000 then "$15-20k" else "$" & Text.From([#"Salary Band (USD)"] / 1000) & "-" & Text.From([#"Salary Band (USD)"] / 1000 + 10) & "k", type nullable text)
+				    AddSalaryBand = Table.AddColumn(AddAgeSort, "Salary Band (USD)", each if [Salary Type] = "Advertised" and [#"Salary Mid (USD)"] >= 15000 and [#"Salary Mid (USD)"] <= 300000 then List.Min({Number.RoundDown([#"Salary Mid (USD)"] / 10000) * 10000, 200000}) else null, type nullable number),
+				    AddSalaryBandLabel = Table.AddColumn(AddSalaryBand, "Salary Band Label", each if [#"Salary Band (USD)"] = null then null else if [#"Salary Band (USD)"] = 10000 then "$15k" else if [#"Salary Band (USD)"] = 200000 then "$200k+" else "$" & Text.From([#"Salary Band (USD)"] / 1000) & "k", type nullable text),
+				    AddAdvertisedSalary = Table.AddColumn(AddSalaryBandLabel, "Advertised Salary (USD)", each if [Salary Type] = "Advertised" then [#"Salary Mid (USD)"] else null, type nullable number)
 				in
-				    AddSalaryBandLabel
+				    AddAdvertisedSalary
 
 	annotation PBI_ResultType = Table

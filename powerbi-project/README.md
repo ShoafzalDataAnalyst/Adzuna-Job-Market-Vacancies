@@ -21,7 +21,7 @@ Nothing has to be downloaded by hand.
    **Home** ribbon, click **Refresh**.
 4. If asked how to connect to `raw.githubusercontent.com`, choose **Anonymous**, level
    **Root URL**, then **Connect**. If asked about privacy levels, choose **Public**.
-5. Wait for the refresh to finish. The three pages (Overview, Skills, About the data) fill in.
+5. Wait for the refresh to finish. The four pages (Overview, Skills, Job list, About the data) fill in.
 
 ## Check the numbers
 
@@ -30,7 +30,7 @@ Expected values for the data as of 29 November 2026 (they grow every day). All s
 | Visual | Expected |
 |---|---|
 | Postings (training ads excluded) | 8,360 (UK 3,155, US 5,205) |
-| Companies hiring | 3,130 |
+| Companies hiring | 3,092 (Power BI ignores upper/lower case, so "Leidos" and "LEIDOS" count once) |
 | Locations | 1,621 |
 | Salary advertised | 24.1% |
 | Median advertised salary | $74,408 |
@@ -41,6 +41,15 @@ Expected values for the data as of 29 November 2026 (they grow every day). All s
 | SQL share (top skill) | 45.3% |
 | Training ads excluded | 68 |
 | Salaries outside $15k-$300k | 88 |
+
+## Pages
+
+- **Overview**: KPIs, top locations and companies, age of postings, salary histogram and salary range by country.
+- **Skills**: which skills postings ask for, overall and UK vs US.
+- **Job list**: searchable table of postings, newest first; the link icon opens the ad on Adzuna.
+- **About the data**: method, exclusions and data-quality counts.
+
+The **Reset filters** button clears all slicers (in Power BI Desktop hold Ctrl and click it; in the browser just click).
 
 ## Optional: default the date slicer to the last 180 days
 
@@ -63,6 +72,7 @@ Expected values for the data as of 29 November 2026 (they grow every day). All s
 
 - Country colours: UK `#00247D`, US `#B22234`; neutral greys elsewhere.
 - Salaries: advertised only, medians and 25th/75th percentiles, groups under n = 10 hidden.
+- Histogram: $10k bands from $15k, with everything from $200k to $300k in one "$200k+" band.
 - Training ads (title contains "no experience") are removed by a hidden report-level filter.
 - Country-only locations (UK, US) are blanked in `Location (cleaned)` and left out of location counts.
 - The age chart and "Posted in the last 90 days" ignore the date slicer.

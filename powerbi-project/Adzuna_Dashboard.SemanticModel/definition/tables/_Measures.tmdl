@@ -195,22 +195,20 @@ table _Measures
 		lineageTag: 7c22aaa7-7dcb-5efa-86b2-4a74d991b8a3
 
 	measure 'Footnote Overview' =
-			"Source: Adzuna API, 'data analyst' searches in the UK and US, refreshed daily. "
-			    & FORMAT ( [Total Postings], "#,0" ) & " postings shown, latest posted "
-			    & FORMAT ( [Latest Posting Date], "d mmm yyyy" ) & ". Salaries are advertised salaries only (n = "
-			    & FORMAT ( [Advertised Salary Postings], "#,0" ) & "), as medians in USD (GBP at 1.27); groups under 10 are hidden. "
-			    & FORMAT ( [Histogram Exclusions], "#,0" ) & " advertised salaries under $15k or over $300k (mostly hourly or daily rates) are left out of the histogram. "
-			    & FORMAT ( [Training Ads Excluded], "#,0" ) & " training ads are excluded, and "
-			    & FORMAT ( [Country-only Locations], "#,0" ) & " postings with a country-only location are left out of location counts."
+			"Source: Adzuna API, 'data analyst' in the UK and US, updated daily  |  "
+			    & FORMAT ( [Total Postings], "#,0" ) & " postings, latest " & FORMAT ( [Latest Posting Date], "d mmm yyyy" )
+			    & "  |  Salaries: advertised only (n = " & FORMAT ( [Advertised Salary Postings], "#,0" )
+			    & "), USD at GBP 1.27, groups under 10 hidden  |  "
+			    & FORMAT ( [Histogram Exclusions], "#,0" ) & " salaries outside $15k-$300k left out of the histogram  |  "
+			    & FORMAT ( [Training Ads Excluded], "#,0" ) & " training ads excluded"
 		displayFolder: Footnotes
 		lineageTag: 3dd0a6a6-f77e-57e2-a8ab-7ec87c84e83e
 
 	measure 'Footnote Skills' =
-			"Skills are found by whole-word matching in the job title and the short description the API returns, so "
-			    & FORMAT ( [Postings Without Skills], "#,0" ) & " postings ("
-			    & FORMAT ( 1 - [Skills Coverage %], "0%" ) & ") mention no tracked skill. Shares use the "
-			    & FORMAT ( [Postings With Skills], "#,0" ) & " postings that mention at least one skill as the base; skills with fewer than 10 mentions are hidden. "
-			    & "The data has no seniority field, and skills are never ranked by salary."
+			"Skills are found by whole-word matching in the job title and short description, so "
+			    & FORMAT ( [Postings Without Skills], "#,0" ) & " postings (" & FORMAT ( 1 - [Skills Coverage %], "0%" )
+			    & ") mention none  |  Shares use the " & FORMAT ( [Postings With Skills], "#,0" )
+			    & " postings that mention a skill as the base  |  Skills with under 10 mentions are hidden"
 		displayFolder: Footnotes
 		lineageTag: 38bee22d-270b-51f7-bc74-ff20cce96f2d
 
