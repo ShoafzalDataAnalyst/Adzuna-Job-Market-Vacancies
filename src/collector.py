@@ -40,9 +40,22 @@ def _get(url: str, params: dict, retries: int = 3) -> dict | None:
             log.warning("HTTP %d: %s", resp.status_code, url)
             return None
         except requests.RequestException as exc:
-            log.error("Request failed (attempt %d/%d): %s", attempt, retries, exc)
+            # The exception text can contain the full request URL with app_id and
+            # app_key, and Actions logs on a public repo are public, so log only
+            # the error type plus a redacted message.
+            log.error("Request failed (attempt %d/%d): %s: %s",
+                      attempt, retries, type(exc).__name__, _redact(str(exc), params))
             time.sleep(attempt)
     return None
+
+
+def _redact(text: str, params: dict) -> str:
+    """Replaces credential values in text so they never reach the logs."""
+    for key in ("app_id", "app_key"):
+        value = str(params.get(key) or "")
+        if value:
+            text = text.replace(value, "***")
+    return text
 
 
 def iter_jobs(country: str, search_text: str) -> Generator[dict, None, None]:

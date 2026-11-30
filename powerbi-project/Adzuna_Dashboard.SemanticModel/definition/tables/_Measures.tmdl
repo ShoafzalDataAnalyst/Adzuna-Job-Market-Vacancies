@@ -1,0 +1,234 @@
+table _Measures
+	lineageTag: 5fe5bc62-7f4a-5571-b2e6-275edc8e976a
+
+	measure 'Total Postings' = COUNTROWS ( vacancies_full )
+		formatString: #,0
+		displayFolder: Postings
+		lineageTag: b8689e91-5dfc-59a2-b433-b7f8e2bca1d6
+
+	measure 'Postings (all dates)' = CALCULATE ( [Total Postings], REMOVEFILTERS ( dim_date ) )
+		formatString: #,0
+		displayFolder: Postings
+		lineageTag: 04f30c4d-0091-5084-a199-81d9f439aff4
+
+	measure 'Companies Hiring' = DISTINCTCOUNTNOBLANK ( vacancies_full[company] )
+		formatString: #,0
+		displayFolder: Postings
+		lineageTag: 65941514-dfeb-5b38-b706-5c29ab6e8000
+
+	measure 'Locations Covered' = DISTINCTCOUNTNOBLANK ( vacancies_full[Location (cleaned)] )
+		formatString: #,0
+		displayFolder: Postings
+		lineageTag: 5dea6684-cf21-5787-b7d6-6dfaeaa32521
+
+	measure 'Latest Posting Date' = CALCULATE ( MAX ( vacancies_full[publish_date] ), REMOVEFILTERS ( dim_date ) )
+		formatString: d mmm yyyy
+		displayFolder: Postings
+		lineageTag: 914b17bf-2806-5573-b9e9-100abac3b054
+
+	measure 'Share Within 90 Days' =
+			DIVIDE (
+			    CALCULATE ( [Total Postings], vacancies_full[Posting Age (days)] <= 90, REMOVEFILTERS ( dim_date ) ),
+			    [Postings (all dates)]
+			)
+		formatString: 0.0%
+		displayFolder: Postings
+		lineageTag: 770ad01b-0f84-5dc8-9379-9fb25adefebe
+
+	measure 'Company Postings (Top 10)' =
+			VAR CurrentRank =
+			    RANKX ( ALLSELECTED ( vacancies_full[company] ), [Total Postings], , DESC, SKIP )
+			RETURN
+			    IF (
+			        HASONEVALUE ( vacancies_full[company] )
+			            && NOT ISBLANK ( SELECTEDVALUE ( vacancies_full[company] ) )
+			            && CurrentRank <= 10,
+			        [Total Postings]
+			    )
+		formatString: #,0
+		displayFolder: Postings
+		lineageTag: d1cb0295-d4d3-5e60-8b74-05df63f15004
+
+	measure 'Location Postings (Top 10)' =
+			VAR CurrentLocation = SELECTEDVALUE ( vacancies_full[Location (cleaned)] )
+			VAR Locations =
+			    FILTER ( ALLSELECTED ( vacancies_full[Location (cleaned)] ), NOT ISBLANK ( vacancies_full[Location (cleaned)] ) )
+			VAR CurrentRank =
+			    RANKX ( Locations, [Total Postings], , DESC, SKIP )
+			RETURN
+			    IF ( NOT ISBLANK ( CurrentLocation ) && CurrentRank <= 10, [Total Postings] )
+		formatString: #,0
+		displayFolder: Postings
+		lineageTag: 5cd8a662-e88c-54c4-9352-10a0bc279972
+
+	measure 'Advertised Salary Postings' = CALCULATE ( [Total Postings], vacancies_full[Salary Type] = "Advertised" )
+		formatString: #,0
+		displayFolder: Salary
+		lineageTag: 856121a7-eeeb-546e-9b9e-695305b9c875
+
+	measure '% Salary Advertised' = DIVIDE ( [Advertised Salary Postings], [Total Postings] )
+		formatString: 0.0%
+		displayFolder: Salary
+		lineageTag: 37d1a1af-1263-5043-b8b2-5153eb19bed2
+
+	measure 'Median Advertised Salary (USD)' = CALCULATE ( MEDIAN ( vacancies_full[Salary Mid (USD)] ), vacancies_full[Salary Type] = "Advertised" )
+		formatString: \$#,0
+		displayFolder: Salary
+		lineageTag: 44fe33c9-4599-5a45-9065-893a47c60504
+
+	measure 'Median Advertised Salary (min n)' = IF ( [Advertised Salary Postings] >= 10, [Median Advertised Salary (USD)] )
+		formatString: \$#,0
+		displayFolder: Salary
+		lineageTag: 621853ce-1004-51e8-a799-6b57ee9c1daa
+
+	measure 'Advertised P25 (USD)' =
+			IF (
+			    [Advertised Salary Postings] >= 10,
+			    CALCULATE ( PERCENTILE.INC ( vacancies_full[Salary Mid (USD)], 0.25 ), vacancies_full[Salary Type] = "Advertised" )
+			)
+		formatString: \$#,0
+		displayFolder: Salary
+		lineageTag: 8bc58008-9f1f-5f2a-838c-ad8dd51180d5
+
+	measure 'Advertised P75 (USD)' =
+			IF (
+			    [Advertised Salary Postings] >= 10,
+			    CALCULATE ( PERCENTILE.INC ( vacancies_full[Salary Mid (USD)], 0.75 ), vacancies_full[Salary Type] = "Advertised" )
+			)
+		formatString: \$#,0
+		displayFolder: Salary
+		lineageTag: 4e6a2c88-1db6-590f-9430-721df489dbec
+
+	measure 'Histogram Postings' = CALCULATE ( [Advertised Salary Postings], NOT ISBLANK ( vacancies_full[Salary Band (USD)] ) )
+		formatString: #,0
+		displayFolder: Salary
+		lineageTag: 573989cc-8fdf-5b32-8052-6c8bcbfbf42d
+
+	measure 'Histogram Exclusions' =
+			CALCULATE (
+			    [Advertised Salary Postings],
+			    ISBLANK ( vacancies_full[Salary Band (USD)] ),
+			    REMOVEFILTERS ( vacancies_full[Salary Band Label] )
+			)
+		formatString: #,0
+		displayFolder: Salary
+		lineageTag: 0a706c45-9fb7-56d0-861a-724569e6893d
+
+	measure 'Postings With Skills' = CALCULATE ( [Total Postings], vacancies_full[Skills Status] = "Skills detected" )
+		formatString: #,0
+		displayFolder: Skills
+		lineageTag: 2437191a-cb81-5413-a937-c97e8a14b39e
+
+	measure 'Postings Without Skills' = CALCULATE ( [Total Postings], vacancies_full[Skills Status] = "No skills detected" )
+		formatString: #,0
+		displayFolder: Skills
+		lineageTag: a59691a4-929f-5a61-b163-e4c0ca480c71
+
+	measure 'Skills Coverage %' = DIVIDE ( [Postings With Skills], [Total Postings] )
+		formatString: 0.0%
+		displayFolder: Skills
+		lineageTag: f2e0cd37-2f11-5b75-87aa-406cd447dfd0
+
+	measure 'Distinct Skills Detected' = DISTINCTCOUNT ( vacancies_skills[Skill Name] )
+		formatString: #,0
+		displayFolder: Skills
+		lineageTag: 54f24314-5bd4-5a1b-9bfe-bd58ec3f42ec
+
+	measure 'Postings Mentioning Skill' = DISTINCTCOUNT ( vacancies_skills[h_id] )
+		formatString: #,0
+		displayFolder: Skills
+		lineageTag: a142abe8-a4d7-580a-93fb-71f27a93c7a6
+
+	measure 'Skill Share %' = DIVIDE ( [Postings Mentioning Skill], [Postings With Skills] )
+		formatString: 0.0%
+		displayFolder: Skills
+		lineageTag: b263e84e-916b-5b32-8ca4-4c0c6fc3a68c
+
+	measure 'Skill Share % (min n)' = IF ( [Postings Mentioning Skill] >= 10, [Skill Share %] )
+		formatString: 0.0%
+		displayFolder: Skills
+		lineageTag: 565be806-3acc-51f4-a705-52818c92b524
+
+	measure 'Skill Rank' =
+			IF (
+			    HASONEVALUE ( vacancies_skills[Skill Name] ),
+			    RANKX (
+			        ALLSELECTED ( vacancies_skills[Skill Name] ),
+			        CALCULATE ( [Postings Mentioning Skill], ALLSELECTED ( dim_country ) ),
+			        ,
+			        DESC,
+			        DENSE
+			    )
+			)
+		formatString: 0
+		displayFolder: Skills
+		lineageTag: 4f683be4-9ec9-5a0c-bb95-01a82c775947
+
+	measure 'Top Skill Share %' = IF ( [Skill Rank] <= 12, [Skill Share % (min n)] )
+		formatString: 0.0%
+		displayFolder: Skills
+		lineageTag: 81fc0468-a739-5465-b755-169d51a08d39
+
+	measure 'Skills Callout' =
+			VAR SkillCounts =
+			    ADDCOLUMNS ( VALUES ( vacancies_skills[Skill Name] ), "@Postings", [Postings Mentioning Skill] )
+			VAR TopSkill = TOPN ( 1, SkillCounts, [@Postings], DESC )
+			VAR TopName = MAXX ( TopSkill, vacancies_skills[Skill Name] )
+			VAR TopShare = DIVIDE ( MAXX ( TopSkill, [@Postings] ), [Postings With Skills] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( TopName ),
+			        TopName & " is the most requested skill: it appears in "
+			            & FORMAT ( TopShare, "0%" ) & " of postings that mention any skill."
+			    )
+		displayFolder: Skills
+		lineageTag: 7ad8a8d9-bfe6-5f64-9a07-7912ae6b2525
+
+	measure 'Training Ads Excluded' = CALCULATE ( COUNTROWS ( vacancies_full ), vacancies_full[Ad Type] = "Training ad" )
+		formatString: #,0
+		displayFolder: Data quality
+		lineageTag: cb88e288-8744-5344-ab93-97fcf98263e2
+
+	measure 'Country-only Locations' = CALCULATE ( [Total Postings], ISBLANK ( vacancies_full[Location (cleaned)] ) )
+		formatString: #,0
+		displayFolder: Data quality
+		lineageTag: 7c22aaa7-7dcb-5efa-86b2-4a74d991b8a3
+
+	measure 'Footnote Overview' =
+			"Source: Adzuna API, 'data analyst' searches in the UK and US, refreshed daily. "
+			    & FORMAT ( [Total Postings], "#,0" ) & " postings shown, latest posted "
+			    & FORMAT ( [Latest Posting Date], "d mmm yyyy" ) & ". Salaries are advertised salaries only (n = "
+			    & FORMAT ( [Advertised Salary Postings], "#,0" ) & "), as medians in USD (GBP at 1.27); groups under 10 are hidden. "
+			    & FORMAT ( [Histogram Exclusions], "#,0" ) & " advertised salaries under $15k or over $300k (mostly hourly or daily rates) are left out of the histogram. "
+			    & FORMAT ( [Training Ads Excluded], "#,0" ) & " training ads are excluded, and "
+			    & FORMAT ( [Country-only Locations], "#,0" ) & " postings with a country-only location are left out of location counts."
+		displayFolder: Footnotes
+		lineageTag: 3dd0a6a6-f77e-57e2-a8ab-7ec87c84e83e
+
+	measure 'Footnote Skills' =
+			"Skills are found by whole-word matching in the job title and the short description the API returns, so "
+			    & FORMAT ( [Postings Without Skills], "#,0" ) & " postings ("
+			    & FORMAT ( 1 - [Skills Coverage %], "0%" ) & ") mention no tracked skill. Shares use the "
+			    & FORMAT ( [Postings With Skills], "#,0" ) & " postings that mention at least one skill as the base; skills with fewer than 10 mentions are hidden. "
+			    & "The data has no seniority field, and skills are never ranked by salary."
+		displayFolder: Footnotes
+		lineageTag: 38bee22d-270b-51f7-bc74-ff20cce96f2d
+
+	column 'Measure Holder'
+		dataType: string
+		isHidden
+		lineageTag: 8bed5363-188d-5745-bf8d-925eaf9b35fa
+		summarizeBy: none
+		sourceColumn: Measure Holder
+
+		annotation SummarizationSetBy = User
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [#"Measure Holder" = text], {})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,285 @@
+table vacancies_full
+	lineageTag: 94cdf339-e6a9-530b-9790-7315658cc27a
+
+	column h_id
+		dataType: string
+		lineageTag: 01511aba-e50f-5f46-825d-55addaf9dfe8
+		summarizeBy: none
+		sourceColumn: h_id
+
+		annotation SummarizationSetBy = User
+
+	column title
+		dataType: string
+		lineageTag: 03e90aad-51eb-5c9c-a31b-b269dffa300f
+		summarizeBy: none
+		sourceColumn: title
+
+		annotation SummarizationSetBy = User
+
+	column position
+		dataType: string
+		lineageTag: 328aa511-4df6-5952-9c5b-1d1d9325ba4d
+		summarizeBy: none
+		sourceColumn: position
+
+		annotation SummarizationSetBy = User
+
+	column category
+		dataType: string
+		lineageTag: f5daf124-9da4-5872-becc-edfb028aa8ec
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	column publish_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 0e512357-d632-5146-a0d7-a5d16841ed24
+		summarizeBy: none
+		sourceColumn: publish_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column company
+		dataType: string
+		lineageTag: afde0bd2-ad2c-5078-8c2c-f65cbc70c78d
+		summarizeBy: none
+		sourceColumn: company
+
+		annotation SummarizationSetBy = User
+
+	column country
+		dataType: string
+		lineageTag: d7c3376d-7b0e-5f5b-b51e-823267dc6c15
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = User
+
+	column location
+		dataType: string
+		lineageTag: f22de5c8-a66c-5532-b367-d195b7eecf50
+		summarizeBy: none
+		sourceColumn: location
+
+		annotation SummarizationSetBy = User
+
+	column min_salary
+		dataType: double
+		formatString: #,0
+		lineageTag: a22caada-5a7d-5d2f-99db-8884ee053a01
+		summarizeBy: none
+		sourceColumn: min_salary
+
+		annotation SummarizationSetBy = User
+
+	column max_salary
+		dataType: double
+		formatString: #,0
+		lineageTag: a283c3e1-4f36-5117-b93d-a196fa8a67bf
+		summarizeBy: none
+		sourceColumn: max_salary
+
+		annotation SummarizationSetBy = User
+
+	column currency
+		dataType: string
+		lineageTag: 2594466b-31f8-50a6-897e-6be36aaf0e3a
+		summarizeBy: none
+		sourceColumn: currency
+
+		annotation SummarizationSetBy = User
+
+	column salary_is_predicted
+		dataType: int64
+		formatString: 0
+		lineageTag: aefb5471-e14a-53c1-9111-2787a19fcefd
+		summarizeBy: none
+		sourceColumn: salary_is_predicted
+
+		annotation SummarizationSetBy = User
+
+	column source_url
+		dataType: string
+		lineageTag: eaa1895b-49ea-56d9-9d08-8102e5b3539f
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = User
+
+	column min_salary_usd
+		dataType: double
+		formatString: \$#,0
+		lineageTag: bd599b15-8938-59ad-83bd-e836a205e9d4
+		summarizeBy: none
+		sourceColumn: min_salary_usd
+
+		annotation SummarizationSetBy = User
+
+	column max_salary_usd
+		dataType: double
+		formatString: \$#,0
+		lineageTag: a924ba29-8958-5337-9935-ef46e599d24d
+		summarizeBy: none
+		sourceColumn: max_salary_usd
+
+		annotation SummarizationSetBy = User
+
+	column skills
+		dataType: string
+		lineageTag: 6a74a489-73e1-5b12-b74b-a791cee57b54
+		summarizeBy: none
+		sourceColumn: skills
+
+		annotation SummarizationSetBy = User
+
+	column 'Salary Mid (USD)'
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 3e8a0c31-647b-5c74-af57-7e6ab90a4204
+		summarizeBy: none
+		sourceColumn: Salary Mid (USD)
+
+		annotation SummarizationSetBy = User
+
+	column 'Salary Type'
+		dataType: string
+		lineageTag: 0e190f55-39b1-5816-b830-6b9b50203073
+		summarizeBy: none
+		sourceColumn: Salary Type
+
+		annotation SummarizationSetBy = User
+
+	column 'Skills Status'
+		dataType: string
+		lineageTag: feb9a1fd-4b4b-53fb-bc9f-0b03fe563d7c
+		summarizeBy: none
+		sourceColumn: Skills Status
+
+		annotation SummarizationSetBy = User
+
+	column 'Skill Count'
+		dataType: int64
+		formatString: 0
+		lineageTag: 0b2833e6-9509-5425-8049-2af815f8fafb
+		summarizeBy: none
+		sourceColumn: Skill Count
+
+		annotation SummarizationSetBy = User
+
+	column 'Skills Mentioned'
+		dataType: string
+		lineageTag: ddef4d69-5b7c-576c-a98f-9f76548ff218
+		summarizeBy: none
+		sourceColumn: Skills Mentioned
+		sortByColumn: 'Skills Mentioned Sort'
+
+		annotation SummarizationSetBy = User
+
+	column 'Skills Mentioned Sort'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: cf110db1-02a7-5e30-97b9-2ca3a2aab7db
+		summarizeBy: none
+		sourceColumn: Skills Mentioned Sort
+
+		annotation SummarizationSetBy = User
+
+	column 'Location (cleaned)'
+		dataType: string
+		lineageTag: 8703505e-2e1f-5157-a155-e7d1b71aa81e
+		summarizeBy: none
+		sourceColumn: Location (cleaned)
+
+		annotation SummarizationSetBy = User
+
+	column 'Ad Type'
+		dataType: string
+		lineageTag: 58be27ff-3ac3-50a4-b9a8-8b2e4c7a1aa1
+		summarizeBy: none
+		sourceColumn: Ad Type
+
+		annotation SummarizationSetBy = User
+
+	column 'Posting Age (days)'
+		dataType: int64
+		formatString: 0
+		lineageTag: a5b291b5-74b4-512e-8be7-1e1691c24427
+		summarizeBy: none
+		sourceColumn: Posting Age (days)
+
+		annotation SummarizationSetBy = User
+
+	column 'Posting Age Band'
+		dataType: string
+		lineageTag: 1b3b5428-6cbf-5780-b9d8-78807153a306
+		summarizeBy: none
+		sourceColumn: Posting Age Band
+		sortByColumn: 'Age Band Sort'
+
+		annotation SummarizationSetBy = User
+
+	column 'Age Band Sort'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 2d736e93-c840-52b7-95c8-d5b2534298c1
+		summarizeBy: none
+		sourceColumn: Age Band Sort
+
+		annotation SummarizationSetBy = User
+
+	column 'Salary Band (USD)'
+		dataType: double
+		formatString: \$#,0
+		isHidden
+		lineageTag: 5083380b-2171-54ac-a7dd-81326950784f
+		summarizeBy: none
+		sourceColumn: Salary Band (USD)
+
+		annotation SummarizationSetBy = User
+
+	column 'Salary Band Label'
+		dataType: string
+		lineageTag: ca2bf500-3093-5311-93c4-642d60dcceed
+		summarizeBy: none
+		sourceColumn: Salary Band Label
+		sortByColumn: 'Salary Band (USD)'
+
+		annotation SummarizationSetBy = User
+
+	partition vacancies_full = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/ShoafzalDataAnalyst/Adzuna-Job-Market-Vacancies/main/powerbi/vacancies_full.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    BlankToNull = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"company", "location", "skills", "min_salary", "max_salary", "min_salary_usd", "max_salary_usd"}),
+				    Typed = Table.TransformColumnTypes(BlankToNull, {{"h_id", type text}, {"title", type text}, {"position", type text}, {"category", type text}, {"publish_date", type date}, {"company", type text}, {"country", type text}, {"location", type text}, {"min_salary", type number}, {"max_salary", type number}, {"currency", type text}, {"salary_is_predicted", Int64.Type}, {"source_url", type text}, {"min_salary_usd", type number}, {"max_salary_usd", type number}, {"skills", type text}}, "en-US"),
+				    LatestDate = List.Max(Typed[publish_date]),
+				    // Midpoint only when both ends of the range exist
+				    AddSalaryMid = Table.AddColumn(Typed, "Salary Mid (USD)", each if [min_salary_usd] <> null and [max_salary_usd] <> null then ([min_salary_usd] + [max_salary_usd]) / 2 else null, type nullable number),
+				    AddSalaryType = Table.AddColumn(AddSalaryMid, "Salary Type", each if [#"Salary Mid (USD)"] = null then "No salary" else if [salary_is_predicted] = 0 then "Advertised" else "Estimated", type text),
+				    AddSkillsStatus = Table.AddColumn(AddSalaryType, "Skills Status", each if [skills] = null then "No skills detected" else "Skills detected", type text),
+				    AddSkillCount = Table.AddColumn(AddSkillsStatus, "Skill Count", each if [skills] = null then 0 else List.Count(List.Select(List.Transform(Text.Split([skills], ";"), Text.Trim), each _ <> "")), Int64.Type),
+				    AddSkillsMentioned = Table.AddColumn(AddSkillCount, "Skills Mentioned", each if [Skill Count] >= 5 then "5+" else Text.From([Skill Count]), type text),
+				    AddSkillsMentionedSort = Table.AddColumn(AddSkillsMentioned, "Skills Mentioned Sort", each List.Min({[Skill Count], 5}), Int64.Type),
+				    // Country-only locations (UK, US) say nothing about the city, so they are blanked here
+				    AddLocationClean = Table.AddColumn(AddSkillsMentionedSort, "Location (cleaned)", each if [location] = null or List.Contains({"UK", "US", "United Kingdom", "United States"}, [location]) then null else [location], type nullable text),
+				    // Paid training courses advertised as jobs; hidden by a report-level filter
+				    AddAdType = Table.AddColumn(AddLocationClean, "Ad Type", each if Text.Contains(Text.Lower([title]), "no experience") then "Training ad" else "Standard", type text),
+				    AddAge = Table.AddColumn(AddAdType, "Posting Age (days)", each Duration.Days(LatestDate - [publish_date]), Int64.Type),
+				    AddAgeBand = Table.AddColumn(AddAge, "Posting Age Band", each let a = [#"Posting Age (days)"] in if a <= 7 then "0-7 days" else if a <= 14 then "8-14 days" else if a <= 30 then "15-30 days" else if a <= 60 then "31-60 days" else if a <= 90 then "61-90 days" else "Over 90 days", type text),
+				    AddAgeSort = Table.AddColumn(AddAgeBand, "Age Band Sort", each let a = [#"Posting Age (days)"] in if a <= 7 then 1 else if a <= 14 then 2 else if a <= 30 then 3 else if a <= 60 then 4 else if a <= 90 then 5 else 6, Int64.Type),
+				    // Histogram bands: advertised salaries from 15k to 300k USD only
+				    AddSalaryBand = Table.AddColumn(AddAgeSort, "Salary Band (USD)", each if [Salary Type] = "Advertised" and [#"Salary Mid (USD)"] >= 15000 and [#"Salary Mid (USD)"] <= 300000 then List.Min({Number.RoundDown([#"Salary Mid (USD)"] / 10000) * 10000, 290000}) else null, type nullable number),
+				    AddSalaryBandLabel = Table.AddColumn(AddSalaryBand, "Salary Band Label", each if [#"Salary Band (USD)"] = null then null else if [#"Salary Band (USD)"] = 10000 then "$15-20k" else "$" & Text.From([#"Salary Band (USD)"] / 1000) & "-" & Text.From([#"Salary Band (USD)"] / 1000 + 10) & "k", type nullable text)
+				in
+				    AddSalaryBandLabel
+
+	annotation PBI_ResultType = Table

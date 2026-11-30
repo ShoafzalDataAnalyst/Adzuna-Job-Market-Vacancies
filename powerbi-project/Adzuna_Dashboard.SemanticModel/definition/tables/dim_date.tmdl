@@ -1,0 +1,60 @@
+table dim_date
+	lineageTag: 93eb8cd4-78d0-59b8-a18a-71efab1ece88
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		isKey
+		lineageTag: 72e6aaad-af7a-5422-a426-a29b02695569
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 79d97f03-a916-5551-807e-076e58a37b4d
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column Month
+		dataType: string
+		lineageTag: 4b71bf26-a668-5689-821f-3688f8e84f8b
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Sort'
+
+		annotation SummarizationSetBy = User
+
+	column 'Month Sort'
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: a7ceaa31-fd33-5403-b826-aa3c6e7cf3ef
+		summarizeBy: none
+		sourceColumn: Month Sort
+
+		annotation SummarizationSetBy = User
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Dates = List.RemoveNulls(vacancies_full[publish_date]),
+				    StartDate = List.Min(Dates),
+				    EndDate = List.Max({List.Max(Dates), Date.From(DateTime.LocalNow())}),
+				    DateList = List.Dates(StartDate, Duration.Days(EndDate - StartDate) + 1, #duration(1, 0, 0, 0)),
+				    AsTable = Table.FromList(DateList, Splitter.SplitByNothing(), type table [Date = date]),
+				    AddYear = Table.AddColumn(AsTable, "Year", each Date.Year([Date]), Int64.Type),
+				    AddMonth = Table.AddColumn(AddYear, "Month", each Date.ToText([Date], "MMM yyyy", "en-US"), type text),
+				    AddMonthSort = Table.AddColumn(AddMonth, "Month Sort", each Date.Year([Date]) * 100 + Date.Month([Date]), Int64.Type)
+				in
+				    AddMonthSort
+
+	annotation PBI_ResultType = Table

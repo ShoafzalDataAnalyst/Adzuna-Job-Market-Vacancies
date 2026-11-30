@@ -1,0 +1,472 @@
+{
+  "config": "{\"version\":\"5.73\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY26SU05\",\"version\":{\"visual\":\"2.9.0\",\"report\":\"3.3.0\",\"page\":\"2.3.1\"},\"type\":2},\"customTheme\":{\"name\":\"AdzunaTheme.json\",\"version\":{\"visual\":\"2.9.0\",\"report\":\"3.3.0\",\"page\":\"2.3.1\"},\"type\":1}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "SharedResources",
+        "type": 2,
+        "disabled": false,
+        "items": [
+          {
+            "type": 202,
+            "path": "BaseThemes/CY26SU05.json",
+            "name": "CY26SU05"
+          }
+        ]
+      }
+    },
+    {
+      "resourcePackage": {
+        "name": "RegisteredResources",
+        "type": 1,
+        "disabled": false,
+        "items": [
+          {
+            "type": 201,
+            "path": "AdzunaTheme.json",
+            "name": "AdzunaTheme.json"
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": 0,
+      "name": "482bb12a84a7f9aca680",
+      "displayName": "Overview",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 6,
+          "z": 1000,
+          "width": 820,
+          "height": 46,
+          "config": "{\"name\":\"fb4dcf3a3d7c3d05e21e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":6,\"z\":1000,\"width\":820,\"height\":46,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Data Analyst Job Market: UK and US\",\"textStyle\":{\"fontSize\":\"18pt\",\"color\":\"#1F2937\",\"fontWeight\":\"bold\"}}]},{\"textRuns\":[{\"value\":\"Adzuna job postings for 'data analyst', collected daily by GitHub Actions\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#4B5563\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 900,
+          "y": 12,
+          "z": 2000,
+          "width": 364,
+          "height": 34,
+          "config": "{\"name\":\"d690274df79527cc6261\",\"layouts\":[{\"id\":0,\"position\":{\"x\":900,\"y\":12,\"z\":2000,\"width\":364,\"height\":34,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 56,
+          "z": 3000,
+          "width": 305,
+          "height": 54,
+          "config": "{\"name\":\"3d1b55335d6ea3721053\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":56,\"z\":3000,\"width\":305,\"height\":54,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_country.Country\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"dim_country\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"dim_country.Country\",\"NativeReferenceName\":\"Country\"}]},\"drillFilterOtherVisuals\":true,\"syncGroup\":{\"groupName\":\"Country\",\"fieldChanges\":true,\"filterChanges\":true},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Country'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 330,
+          "y": 56,
+          "z": 4000,
+          "width": 305,
+          "height": 54,
+          "config": "{\"name\":\"312c6a96e81e22bdc918\",\"layouts\":[{\"id\":0,\"position\":{\"x\":330,\"y\":56,\"z\":4000,\"width\":305,\"height\":54,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_date.Date\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_date\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"},\"Name\":\"dim_date.Date\",\"NativeReferenceName\":\"Date\"}]},\"drillFilterOtherVisuals\":true,\"syncGroup\":{\"groupName\":\"Date\",\"fieldChanges\":true,\"filterChanges\":true},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Between'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Posting date'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 56,
+          "z": 5000,
+          "width": 305,
+          "height": 54,
+          "config": "{\"name\":\"fffa76aeead42175682f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":644,\"y\":56,\"z\":5000,\"width\":305,\"height\":54,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"vacancies_full.Salary Type\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Salary Type\"},\"Name\":\"vacancies_full.Salary Type\",\"NativeReferenceName\":\"Salary Type\"}]},\"drillFilterOtherVisuals\":true,\"syncGroup\":{\"groupName\":\"SalaryType\",\"fieldChanges\":true,\"filterChanges\":true},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Salary type'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 958,
+          "y": 56,
+          "z": 6000,
+          "width": 305,
+          "height": 54,
+          "config": "{\"name\":\"66d837e581eea2ac3451\",\"layouts\":[{\"id\":0,\"position\":{\"x\":958,\"y\":56,\"z\":6000,\"width\":305,\"height\":54,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"vacancies_full.category\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"category\"},\"Name\":\"vacancies_full.category\",\"NativeReferenceName\":\"category\"}]},\"drillFilterOtherVisuals\":true,\"syncGroup\":{\"groupName\":\"Category\",\"fieldChanges\":true,\"filterChanges\":true},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Adzuna category'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 116,
+          "z": 7000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"edd75f10f21f0ccfa6a0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":116,\"z\":7000,\"width\":202,\"height\":72,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Postings\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Postings\"},\"Name\":\"_Measures.Total Postings\",\"NativeReferenceName\":\"Total Postings\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Total Postings\":{\"displayName\":\"Postings\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 226,
+          "y": 116,
+          "z": 8000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"19e829b28c9ab806a23b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":226,\"y\":116,\"z\":8000,\"width\":202,\"height\":72,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Companies Hiring\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Companies Hiring\"},\"Name\":\"_Measures.Companies Hiring\",\"NativeReferenceName\":\"Companies Hiring\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Companies Hiring\":{\"displayName\":\"Companies hiring\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 436,
+          "y": 116,
+          "z": 9000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"fffb732b57b9e015dee7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":436,\"y\":116,\"z\":9000,\"width\":202,\"height\":72,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Locations Covered\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Locations Covered\"},\"Name\":\"_Measures.Locations Covered\",\"NativeReferenceName\":\"Locations Covered\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Locations Covered\":{\"displayName\":\"Locations\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 646,
+          "y": 116,
+          "z": 10000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"8381a731f8d322662b00\",\"layouts\":[{\"id\":0,\"position\":{\"x\":646,\"y\":116,\"z\":10000,\"width\":202,\"height\":72,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.% Salary Advertised\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"% Salary Advertised\"},\"Name\":\"_Measures.% Salary Advertised\",\"NativeReferenceName\":\"% Salary Advertised\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.% Salary Advertised\":{\"displayName\":\"Salary advertised\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 856,
+          "y": 116,
+          "z": 11000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"58cf943497948eeb7f38\",\"layouts\":[{\"id\":0,\"position\":{\"x\":856,\"y\":116,\"z\":11000,\"width\":202,\"height\":72,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Median Advertised Salary (min n)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Median Advertised Salary (min n)\"},\"Name\":\"_Measures.Median Advertised Salary (min n)\",\"NativeReferenceName\":\"Median Advertised Salary (min n)\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Median Advertised Salary (min n)\":{\"displayName\":\"Median advertised salary (USD)\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1066,
+          "y": 116,
+          "z": 12000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"367516847841c8f2173a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1066,\"y\":116,\"z\":12000,\"width\":202,\"height\":72,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Share Within 90 Days\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Share Within 90 Days\"},\"Name\":\"_Measures.Share Within 90 Days\",\"NativeReferenceName\":\"Share Within 90 Days\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Share Within 90 Days\":{\"displayName\":\"Posted in the last 90 days\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 196,
+          "z": 13000,
+          "width": 410,
+          "height": 232,
+          "config": "{\"name\":\"e6e03d64f1a65905b2d2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":196,\"z\":13000,\"width\":410,\"height\":232,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"vacancies_full.Location (cleaned)\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Location Postings (Top 10)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Location (cleaned)\"},\"Name\":\"vacancies_full.Location (cleaned)\",\"NativeReferenceName\":\"Location (cleaned)\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Location Postings (Top 10)\"},\"Name\":\"_Measures.Location Postings (Top 10)\",\"NativeReferenceName\":\"Location Postings (Top 10)\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Location Postings (Top 10)\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#6B7280'\"}}}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Where are the postings? (top 10 locations)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]},\"hasDefaultSort\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 435,
+          "y": 196,
+          "z": 14000,
+          "width": 410,
+          "height": 232,
+          "config": "{\"name\":\"67fb9e6c4200ee917443\",\"layouts\":[{\"id\":0,\"position\":{\"x\":435,\"y\":196,\"z\":14000,\"width\":410,\"height\":232,\"tabOrder\":14000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"vacancies_full.company\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Company Postings (Top 10)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"company\"},\"Name\":\"vacancies_full.company\",\"NativeReferenceName\":\"company\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Company Postings (Top 10)\"},\"Name\":\"_Measures.Company Postings (Top 10)\",\"NativeReferenceName\":\"Company Postings (Top 10)\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Company Postings (Top 10)\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#6B7280'\"}}}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Who is hiring? (top 10 companies)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]},\"hasDefaultSort\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 854,
+          "y": 196,
+          "z": 15000,
+          "width": 410,
+          "height": 232,
+          "config": "{\"name\":\"688104d8c5169272a3ee\",\"layouts\":[{\"id\":0,\"position\":{\"x\":854,\"y\":196,\"z\":15000,\"width\":410,\"height\":232,\"tabOrder\":15000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"dim_country.Country\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Total Postings\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"dim_country\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"dim_country.Country\",\"NativeReferenceName\":\"Country\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Postings\"},\"Name\":\"_Measures.Total Postings\",\"NativeReferenceName\":\"Total Postings\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Postings\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00247D'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"dim_country\"}},\"Property\":\"Country\"}},\"Right\":{\"Literal\":{\"Value\":\"'United Kingdom'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#B22234'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"dim_country\"}},\"Property\":\"Country\"}},\"Right\":{\"Literal\":{\"Value\":\"'United States'\"}}}}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Postings by country'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]},\"hasDefaultSort\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 436,
+          "z": 16000,
+          "width": 410,
+          "height": 232,
+          "config": "{\"name\":\"0ee0d0e0d4eea6ee7483\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":436,\"z\":16000,\"width\":410,\"height\":232,\"tabOrder\":16000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"vacancies_full.Posting Age Band\",\"active\":true}],\"Series\":[{\"queryRef\":\"dim_country.Country\"}],\"Y\":[{\"queryRef\":\"_Measures.Postings (all dates)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0},{\"Name\":\"c\",\"Entity\":\"dim_country\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Posting Age Band\"},\"Name\":\"vacancies_full.Posting Age Band\",\"NativeReferenceName\":\"Posting Age Band\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"dim_country.Country\",\"NativeReferenceName\":\"Country\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Postings (all dates)\"},\"Name\":\"_Measures.Postings (all dates)\",\"NativeReferenceName\":\"Postings (all dates)\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Posting Age Band\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00247D'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"dim_country\"}},\"Property\":\"Country\"}},\"Right\":{\"Literal\":{\"Value\":\"'United Kingdom'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#B22234'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"dim_country\"}},\"Property\":\"Country\"}},\"Right\":{\"Literal\":{\"Value\":\"'United States'\"}}}}}]}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'How old are the open postings?'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]},\"hasDefaultSort\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 435,
+          "y": 436,
+          "z": 17000,
+          "width": 410,
+          "height": 232,
+          "config": "{\"name\":\"c6ecfb1f3253a4668522\",\"layouts\":[{\"id\":0,\"position\":{\"x\":435,\"y\":436,\"z\":17000,\"width\":410,\"height\":232,\"tabOrder\":17000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"vacancies_full.Salary Band Label\",\"active\":true}],\"Series\":[{\"queryRef\":\"dim_country.Country\"}],\"Y\":[{\"queryRef\":\"_Measures.Histogram Postings\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0},{\"Name\":\"c\",\"Entity\":\"dim_country\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Salary Band Label\"},\"Name\":\"vacancies_full.Salary Band Label\",\"NativeReferenceName\":\"Salary Band Label\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"dim_country.Country\",\"NativeReferenceName\":\"Country\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Histogram Postings\"},\"Name\":\"_Measures.Histogram Postings\",\"NativeReferenceName\":\"Histogram Postings\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Salary Band Label\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00247D'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"dim_country\"}},\"Property\":\"Country\"}},\"Right\":{\"Literal\":{\"Value\":\"'United Kingdom'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#B22234'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"dim_country\"}},\"Property\":\"Country\"}},\"Right\":{\"Literal\":{\"Value\":\"'United States'\"}}}}}]}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Advertised salary distribution (USD, midpoint)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]},\"hasDefaultSort\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 854,
+          "y": 436,
+          "z": 18000,
+          "width": 410,
+          "height": 232,
+          "config": "{\"name\":\"c2497db5c42fa59afc82\",\"layouts\":[{\"id\":0,\"position\":{\"x\":854,\"y\":436,\"z\":18000,\"width\":410,\"height\":232,\"tabOrder\":18000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_country.Country\"},{\"queryRef\":\"_Measures.Advertised Salary Postings\"},{\"queryRef\":\"_Measures.Advertised P25 (USD)\"},{\"queryRef\":\"_Measures.Median Advertised Salary (min n)\"},{\"queryRef\":\"_Measures.Advertised P75 (USD)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"dim_country\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"dim_country.Country\",\"NativeReferenceName\":\"Country\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Advertised Salary Postings\"},\"Name\":\"_Measures.Advertised Salary Postings\",\"NativeReferenceName\":\"Advertised Salary Postings\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Advertised P25 (USD)\"},\"Name\":\"_Measures.Advertised P25 (USD)\",\"NativeReferenceName\":\"Advertised P25 (USD)\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Median Advertised Salary (min n)\"},\"Name\":\"_Measures.Median Advertised Salary (min n)\",\"NativeReferenceName\":\"Median Advertised Salary (min n)\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Advertised P75 (USD)\"},\"Name\":\"_Measures.Advertised P75 (USD)\",\"NativeReferenceName\":\"Advertised P75 (USD)\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Advertised salary range by country (USD)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]},\"columnProperties\":{\"_Measures.Advertised Salary Postings\":{\"displayName\":\"n\"},\"_Measures.Advertised P25 (USD)\":{\"displayName\":\"25th pct\"},\"_Measures.Median Advertised Salary (min n)\":{\"displayName\":\"Median\"},\"_Measures.Advertised P75 (USD)\":{\"displayName\":\"75th pct\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 674,
+          "z": 19000,
+          "width": 1248,
+          "height": 44,
+          "config": "{\"name\":\"21409e1ca0efd90f5dbe\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":674,\"z\":19000,\"width\":1248,\"height\":44,\"tabOrder\":19000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Footnote Overview\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Footnote Overview\"},\"Name\":\"_Measures.Footnote Overview\",\"NativeReferenceName\":\"Footnote Overview\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": 1,
+      "name": "306239badf73eafba192",
+      "displayName": "Skills",
+      "filters": "[]",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 6,
+          "z": 1000,
+          "width": 820,
+          "height": 46,
+          "config": "{\"name\":\"3729129c417a934ec8dc\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":6,\"z\":1000,\"width\":820,\"height\":46,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Which skills do Data Analyst postings ask for?\",\"textStyle\":{\"fontSize\":\"18pt\",\"color\":\"#1F2937\",\"fontWeight\":\"bold\"}}]},{\"textRuns\":[{\"value\":\"Share of postings that mention at least one tracked skill\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#4B5563\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 900,
+          "y": 12,
+          "z": 2000,
+          "width": 364,
+          "height": 34,
+          "config": "{\"name\":\"ea287e52d6ce45665df2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":900,\"y\":12,\"z\":2000,\"width\":364,\"height\":34,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 56,
+          "z": 3000,
+          "width": 305,
+          "height": 54,
+          "config": "{\"name\":\"aa8d62316db7e48ef8bb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":56,\"z\":3000,\"width\":305,\"height\":54,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_country.Country\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"dim_country\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"dim_country.Country\",\"NativeReferenceName\":\"Country\"}]},\"drillFilterOtherVisuals\":true,\"syncGroup\":{\"groupName\":\"Country\",\"fieldChanges\":true,\"filterChanges\":true},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Country'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 330,
+          "y": 56,
+          "z": 4000,
+          "width": 305,
+          "height": 54,
+          "config": "{\"name\":\"fa005019baf328850e55\",\"layouts\":[{\"id\":0,\"position\":{\"x\":330,\"y\":56,\"z\":4000,\"width\":305,\"height\":54,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_date.Date\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_date\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"},\"Name\":\"dim_date.Date\",\"NativeReferenceName\":\"Date\"}]},\"drillFilterOtherVisuals\":true,\"syncGroup\":{\"groupName\":\"Date\",\"fieldChanges\":true,\"filterChanges\":true},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Between'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Posting date'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 56,
+          "z": 5000,
+          "width": 305,
+          "height": 54,
+          "config": "{\"name\":\"d7d05770e753b82917bd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":644,\"y\":56,\"z\":5000,\"width\":305,\"height\":54,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"vacancies_full.Salary Type\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Salary Type\"},\"Name\":\"vacancies_full.Salary Type\",\"NativeReferenceName\":\"Salary Type\"}]},\"drillFilterOtherVisuals\":true,\"syncGroup\":{\"groupName\":\"SalaryType\",\"fieldChanges\":true,\"filterChanges\":true},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Salary type'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 958,
+          "y": 56,
+          "z": 6000,
+          "width": 305,
+          "height": 54,
+          "config": "{\"name\":\"13562a1e2672c9233fc6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":958,\"y\":56,\"z\":6000,\"width\":305,\"height\":54,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"vacancies_full.category\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"category\"},\"Name\":\"vacancies_full.category\",\"NativeReferenceName\":\"category\"}]},\"drillFilterOtherVisuals\":true,\"syncGroup\":{\"groupName\":\"Category\",\"fieldChanges\":true,\"filterChanges\":true},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Adzuna category'\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 116,
+          "z": 7000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"4b419056df198048a2e2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":116,\"z\":7000,\"width\":202,\"height\":72,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Postings With Skills\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Postings With Skills\"},\"Name\":\"_Measures.Postings With Skills\",\"NativeReferenceName\":\"Postings With Skills\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Postings With Skills\":{\"displayName\":\"Postings that mention a skill\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 226,
+          "y": 116,
+          "z": 8000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"9b0856771767b9e00724\",\"layouts\":[{\"id\":0,\"position\":{\"x\":226,\"y\":116,\"z\":8000,\"width\":202,\"height\":72,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Skills Coverage %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Skills Coverage %\"},\"Name\":\"_Measures.Skills Coverage %\",\"NativeReferenceName\":\"Skills Coverage %\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Skills Coverage %\":{\"displayName\":\"Skills coverage\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 436,
+          "y": 116,
+          "z": 9000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"2522cb613e4e3531640c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":436,\"y\":116,\"z\":9000,\"width\":202,\"height\":72,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Distinct Skills Detected\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Distinct Skills Detected\"},\"Name\":\"_Measures.Distinct Skills Detected\",\"NativeReferenceName\":\"Distinct Skills Detected\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Distinct Skills Detected\":{\"displayName\":\"Distinct skills found\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 646,
+          "y": 116,
+          "z": 10000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"12d6d907b6110f231e4c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":646,\"y\":116,\"z\":10000,\"width\":202,\"height\":72,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Postings\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Postings\"},\"Name\":\"_Measures.Total Postings\",\"NativeReferenceName\":\"Total Postings\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Total Postings\":{\"displayName\":\"Postings\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 856,
+          "y": 116,
+          "z": 11000,
+          "width": 408,
+          "height": 72,
+          "config": "{\"name\":\"ef4ce66f0050d076e1b5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":856,\"y\":116,\"z\":11000,\"width\":408,\"height\":72,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Skills Callout\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Skills Callout\"},\"Name\":\"_Measures.Skills Callout\",\"NativeReferenceName\":\"Skills Callout\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 196,
+          "z": 12000,
+          "width": 410,
+          "height": 472,
+          "config": "{\"name\":\"8684e6b8a52ae82d8b95\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":196,\"z\":12000,\"width\":410,\"height\":472,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"vacancies_skills.Skill Name\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Top Skill Share %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"vacancies_skills\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Skill Name\"},\"Name\":\"vacancies_skills.Skill Name\",\"NativeReferenceName\":\"Skill Name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Top Skill Share %\"},\"Name\":\"_Measures.Top Skill Share %\",\"NativeReferenceName\":\"Top Skill Share %\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Top Skill Share %\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#6B7280'\"}}}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Top 12 skills (share of postings that mention any skill)'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]},\"hasDefaultSort\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 435,
+          "y": 196,
+          "z": 13000,
+          "width": 410,
+          "height": 472,
+          "config": "{\"name\":\"2cf84fb5ed6646ad205a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":435,\"y\":196,\"z\":13000,\"width\":410,\"height\":472,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"vacancies_skills.Skill Name\",\"active\":true}],\"Series\":[{\"queryRef\":\"dim_country.Country\"}],\"Y\":[{\"queryRef\":\"_Measures.Top Skill Share %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"vacancies_skills\",\"Type\":0},{\"Name\":\"c\",\"Entity\":\"dim_country\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Skill Name\"},\"Name\":\"vacancies_skills.Skill Name\",\"NativeReferenceName\":\"Skill Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"dim_country.Country\",\"NativeReferenceName\":\"Country\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Top Skill Share %\"},\"Name\":\"_Measures.Top Skill Share %\",\"NativeReferenceName\":\"Top Skill Share %\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Top Skill Share %\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00247D'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"dim_country\"}},\"Property\":\"Country\"}},\"Right\":{\"Literal\":{\"Value\":\"'United Kingdom'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#B22234'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"dim_country\"}},\"Property\":\"Country\"}},\"Right\":{\"Literal\":{\"Value\":\"'United States'\"}}}}}]}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Top skills by country'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]},\"hasDefaultSort\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 854,
+          "y": 196,
+          "z": 14000,
+          "width": 410,
+          "height": 232,
+          "config": "{\"name\":\"0b88ecf5fd3ef3e7859c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":854,\"y\":196,\"z\":14000,\"width\":410,\"height\":232,\"tabOrder\":14000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"dim_country.Country\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Skills Coverage %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"dim_country\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"dim_country.Country\",\"NativeReferenceName\":\"Country\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Skills Coverage %\"},\"Name\":\"_Measures.Skills Coverage %\",\"NativeReferenceName\":\"Skills Coverage %\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Skills Coverage %\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00247D'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"dim_country\"}},\"Property\":\"Country\"}},\"Right\":{\"Literal\":{\"Value\":\"'United Kingdom'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#B22234'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"dim_country\"}},\"Property\":\"Country\"}},\"Right\":{\"Literal\":{\"Value\":\"'United States'\"}}}}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'How many postings mention any skill?'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]},\"hasDefaultSort\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 854,
+          "y": 436,
+          "z": 15000,
+          "width": 410,
+          "height": 232,
+          "config": "{\"name\":\"d1f3062c4c372b9d5adb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":854,\"y\":436,\"z\":15000,\"width\":410,\"height\":232,\"tabOrder\":15000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"vacancies_full.Skills Mentioned\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Total Postings\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Skills Mentioned\"},\"Name\":\"vacancies_full.Skills Mentioned\",\"NativeReferenceName\":\"Skills Mentioned\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Postings\"},\"Name\":\"_Measures.Total Postings\",\"NativeReferenceName\":\"Total Postings\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Skills Mentioned\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#6B7280'\"}}}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'How many skills does a posting mention?'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]},\"hasDefaultSort\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 674,
+          "z": 16000,
+          "width": 1248,
+          "height": 44,
+          "config": "{\"name\":\"798a65001698ae9738de\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":674,\"z\":16000,\"width\":1248,\"height\":44,\"tabOrder\":16000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Footnote Skills\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Footnote Skills\"},\"Name\":\"_Measures.Footnote Skills\",\"NativeReferenceName\":\"Footnote Skills\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"wordWrap\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": 2,
+      "name": "16ad04af1379941b434a",
+      "displayName": "About the data",
+      "filters": "[]",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 6,
+          "z": 1000,
+          "width": 820,
+          "height": 46,
+          "config": "{\"name\":\"34d6b7c6c1b8df400f1d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":6,\"z\":1000,\"width\":820,\"height\":46,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"About the data\",\"textStyle\":{\"fontSize\":\"18pt\",\"color\":\"#1F2937\",\"fontWeight\":\"bold\"}}]},{\"textRuns\":[{\"value\":\"How the numbers are collected, cleaned and shown\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#4B5563\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 900,
+          "y": 12,
+          "z": 2000,
+          "width": 364,
+          "height": 34,
+          "config": "{\"name\":\"fe9775db542549363852\",\"layouts\":[{\"id\":0,\"position\":{\"x\":900,\"y\":12,\"z\":2000,\"width\":364,\"height\":34,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 64,
+          "z": 3000,
+          "width": 820,
+          "height": 640,
+          "config": "{\"name\":\"f59f6f84d94184b7cd21\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":64,\"z\":3000,\"width\":820,\"height\":640,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Where the data comes from\",\"textStyle\":{\"fontSize\":\"11pt\",\"color\":\"#1F2937\",\"fontWeight\":\"bold\"}}]},{\"textRuns\":[{\"value\":\"Job postings come from the Adzuna API, searching 'data analyst' in the United Kingdom and the United States. A GitHub Actions workflow runs every day at 06:00 UTC, adds new postings to a SQLite database and exports CSV files that this report reads directly from GitHub. Adzuna's free tier allows about 1,000 calls a month, so each run reads at most 10 pages per country (about 600 calls a month).\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#1F2937\"}}]},{\"textRuns\":[{\"value\":\"\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#1F2937\"}}]},{\"textRuns\":[{\"value\":\"What a posting is\",\"textStyle\":{\"fontSize\":\"11pt\",\"color\":\"#1F2937\",\"fontWeight\":\"bold\"}}]},{\"textRuns\":[{\"value\":\"Each row is one job advert as published on Adzuna. Ads expire, so older postings drop out of the search over time and the database keeps every posting it has seen. Counts by publish date therefore rise towards recent weeks; that is expiry plus an initial backfill, not market growth, which is why the report shows the age of postings instead of a trend line.\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#1F2937\"}}]},{\"textRuns\":[{\"value\":\"\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#1F2937\"}}]},{\"textRuns\":[{\"value\":\"Salaries\",\"textStyle\":{\"fontSize\":\"11pt\",\"color\":\"#1F2937\",\"fontWeight\":\"bold\"}}]},{\"textRuns\":[{\"value\":\"Only advertised salaries are used for salary figures. Adzuna estimates a salary for most other ads; those estimates are counted under 'Estimated' but never shown as salaries. Figures are medians of the salary midpoint, converted to USD at fixed rates (GBP 1.27, EUR 1.08), and any group with fewer than 10 advertised salaries is hidden. Salaries under $15k or over $300k are usually hourly or daily rates and are left out of the histogram.\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#1F2937\"}}]},{\"textRuns\":[{\"value\":\"\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#1F2937\"}}]},{\"textRuns\":[{\"value\":\"Skills\",\"textStyle\":{\"fontSize\":\"11pt\",\"color\":\"#1F2937\",\"fontWeight\":\"bold\"}}]},{\"textRuns\":[{\"value\":\"Adzuna has no skills field. Skills are detected by whole-word matching of about 30 tools and methods in the job title and the short description the API returns, so most postings mention no tracked skill. Skill shares use postings that mention at least one skill as the base.\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#1F2937\"}}]},{\"textRuns\":[{\"value\":\"\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#1F2937\"}}]},{\"textRuns\":[{\"value\":\"Exclusions\",\"textStyle\":{\"fontSize\":\"11pt\",\"color\":\"#1F2937\",\"fontWeight\":\"bold\"}}]},{\"textRuns\":[{\"value\":\"Training ads (titles containing 'no experience') are paid courses rather than jobs and are filtered out of every page. Locations that only name the country (UK, US) are left out of location counts.\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#1F2937\"}}]},{\"textRuns\":[{\"value\":\"\",\"textStyle\":{\"fontSize\":\"9pt\",\"color\":\"#1F2937\"}}]},{\"textRuns\":[{\"value\":\"Built with Python, SQLite, GitHub Actions and Power BI. Code: github.com/ShoafzalDataAnalyst/Adzuna-Job-Market-Vacancies\",\"textStyle\":{\"fontSize\":\"8pt\",\"color\":\"#4B5563\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 64,
+          "z": 4000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"bfe9020d14714a6a547a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":852,\"y\":64,\"z\":4000,\"width\":202,\"height\":72,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Latest Posting Date\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Latest Posting Date\"},\"Name\":\"_Measures.Latest Posting Date\",\"NativeReferenceName\":\"Latest Posting Date\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Latest Posting Date\":{\"displayName\":\"Latest posting\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1062,
+          "y": 64,
+          "z": 5000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"bdf432a761766d38e0a7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1062,\"y\":64,\"z\":5000,\"width\":202,\"height\":72,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Postings\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Postings\"},\"Name\":\"_Measures.Total Postings\",\"NativeReferenceName\":\"Total Postings\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Total Postings\":{\"displayName\":\"Postings shown\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 144,
+          "z": 6000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"660d5750cd2fb7838ee2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":852,\"y\":144,\"z\":6000,\"width\":202,\"height\":72,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Training Ads Excluded\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Training Ads Excluded\"},\"Name\":\"_Measures.Training Ads Excluded\",\"NativeReferenceName\":\"Training Ads Excluded\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Training Ads Excluded\":{\"displayName\":\"Training ads excluded\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1062,
+          "y": 144,
+          "z": 7000,
+          "width": 202,
+          "height": 72,
+          "config": "{\"name\":\"298eb9eebeb9f3e75aaf\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1062,\"y\":144,\"z\":7000,\"width\":202,\"height\":72,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Histogram Exclusions\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Histogram Exclusions\"},\"Name\":\"_Measures.Histogram Exclusions\",\"NativeReferenceName\":\"Histogram Exclusions\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"20D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#4B5563'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"columnProperties\":{\"_Measures.Histogram Exclusions\":{\"displayName\":\"Salaries outside $15k-$300k\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 232,
+          "z": 8000,
+          "width": 412,
+          "height": 200,
+          "config": "{\"name\":\"af1cb13b11fb5148537c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":852,\"y\":232,\"z\":8000,\"width\":412,\"height\":200,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"vacancies_full.Salary Type\"}],\"Columns\":[{\"queryRef\":\"dim_country.Country\"}],\"Values\":[{\"queryRef\":\"_Measures.Total Postings\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0},{\"Name\":\"c\",\"Entity\":\"dim_country\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Salary Type\"},\"Name\":\"vacancies_full.Salary Type\",\"NativeReferenceName\":\"Salary Type\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"dim_country.Country\",\"NativeReferenceName\":\"Country\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Postings\"},\"Name\":\"_Measures.Total Postings\",\"NativeReferenceName\":\"Total Postings\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Postings by salary type'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 852,
+          "y": 440,
+          "z": 9000,
+          "width": 412,
+          "height": 160,
+          "config": "{\"name\":\"2d0c6c4292a2606732aa\",\"layouts\":[{\"id\":0,\"position\":{\"x\":852,\"y\":440,\"z\":9000,\"width\":412,\"height\":160,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"vacancies_full.Skills Status\"}],\"Columns\":[{\"queryRef\":\"dim_country.Country\"}],\"Values\":[{\"queryRef\":\"_Measures.Total Postings\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0},{\"Name\":\"c\",\"Entity\":\"dim_country\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Skills Status\"},\"Name\":\"vacancies_full.Skills Status\",\"NativeReferenceName\":\"Skills Status\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"dim_country.Country\",\"NativeReferenceName\":\"Country\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Postings\"},\"Name\":\"_Measures.Total Postings\",\"NativeReferenceName\":\"Total Postings\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Postings by skills status'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#1F2937'\"}}}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "filters": "[{\"name\":\"05cf076da60c19c74660\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"vacancies_full\"}},\"Property\":\"Ad Type\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"v\",\"Entity\":\"vacancies_full\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"v\"}},\"Property\":\"Ad Type\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Standard'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":1,\"isHiddenInViewMode\":true}]"
+}
