@@ -84,7 +84,7 @@ United Kingdom,Branksome,2,1,65014.73535
 United Kingdom,Bridgetown,1,1,37465.0
 United Kingdom,Bridgwater,2,2,52466.24
 United Kingdom,Brighton,4,3,53321.016675000006
-United Kingdom,Bristol,51,35,64645.82736862745
+United Kingdom,Bristol,52,36,64372.88589807692
 United Kingdom,Broadbottom,1,1,64235.4824
 United Kingdom,Broadfield,1,1,61680.1789
 United Kingdom,Broadgate,6,5,71933.15771666667
@@ -249,6 +249,7 @@ United Kingdom,Hazel Grove,4,1,34131.25
 United Kingdom,Heage,1,1,50677.775200000004
 United Kingdom,Healey,1,1,36057.840000000004
 United Kingdom,Heathrow,1,1,82550.0
+United Kingdom,Heeley,1,1,57435.75
 United Kingdom,Hemel Hempstead,3,2,68405.68826666666
 United Kingdom,Henley-On-Thames,2,1,62467.52175
 United Kingdom,Hereford,2,2,61952.505000000005
@@ -321,10 +322,11 @@ United Kingdom,Littlemore,2,2,40732.71
 United Kingdom,Littleover,2,1,40732.71
 United Kingdom,Liverpool,17,11,77475.53645294117
 United Kingdom,Liverpool Street,2,2,68613.4391
+United Kingdom,Livingston,2,1,43744.4896
 United Kingdom,Llandavenny,1,1,42555.4394
 United Kingdom,Llanfabon,1,1,21132.8
 United Kingdom,Lobley Hill,1,1,64785.24
-United Kingdom,London,832,438,80770.17817584136
+United Kingdom,London,834,438,80759.21851594724
 United Kingdom,London Fields,2,2,44306.2614
 United Kingdom,Londonderry,1,1,37943.739199999996
 United Kingdom,Long Lawford,1,1,63471.0694
@@ -335,7 +337,7 @@ United Kingdom,Macclesfield,1,1,72173.4904
 United Kingdom,Maidenhead,2,2,64332.94855
 United Kingdom,Malkins Bank,3,3,46566.666666666664
 United Kingdom,Malvern,2,2,55342.47885
-United Kingdom,Manchester,114,63,62247.351430701754
+United Kingdom,Manchester,115,63,62172.793236521735
 United Kingdom,Manchester Science Park,6,5,47711.8934
 United Kingdom,Maney,3,2,48823.219600000004
 United Kingdom,Manor Park,2,1,79942.11850000001
@@ -469,7 +471,7 @@ United Kingdom,South West England,2,2,116854.52244999999
 United Kingdom,South West London,20,8,92425.12883999999
 United Kingdom,South Wimbledon,2,1,82550.0
 United Kingdom,Southampton,10,9,71261.95171000001
-United Kingdom,Southwark,1,1,51548.7412
+United Kingdom,Southwark,2,1,53433.32595
 United Kingdom,Spennymoor,1,1,38101.270000000004
 United Kingdom,Spital Tongues,2,1,68260.52515
 United Kingdom,Spitalfields,5,2,66754.69758000001
@@ -478,7 +480,7 @@ United Kingdom,St James's,1,1,67698.7597
 United Kingdom,St Lukes,1,1,44450.0
 United Kingdom,St Pancras,1,1,64112.1654
 United Kingdom,St Paul's,2,2,134009.61895
-United Kingdom,St. Albans,18,3,57092.85352777778
+United Kingdom,St. Albans,19,3,56853.708999999995
 United Kingdom,St. Augustines,2,1,76200.0
 United Kingdom,St. Helens,1,1,96256.7798
 United Kingdom,St. Johns,1,1,61843.92
@@ -527,7 +529,7 @@ United Kingdom,Tower Bridge,1,1,109303.566
 United Kingdom,Trafford Park,4,2,86628.73517500001
 United Kingdom,Tram Inn,2,2,42611.04
 United Kingdom,Tyne & Wear,1,1,88900.0
-United Kingdom,UK,652,417,59648.88491871166
+United Kingdom,UK,655,417,59609.16159160306
 United Kingdom,Uphampton,1,1,63500.0
 United Kingdom,Uxbridge,1,1,44450.0
 United Kingdom,Venn,1,1,57150.0
@@ -628,11 +630,11 @@ United States,Andrews Air Force Base,1,1,80284.45
 United States,Ankeny,6,2,138593.28833333333
 United States,Ann Arbor,1,1,50523.34
 United States,Annandale,3,1,99744.20666666667
-United States,Annapolis,23,16,123305.48217391304
+United States,Annapolis,25,16,124334.7592
 United States,Annapolis Junction,2,2,77908.315
 United States,Anoka,1,1,77213.43
 United States,Archbald,1,1,95000.0
-United States,Archer,19,15,117977.93368421054
+United States,Archer,22,16,118513.7959090909
 United States,Archer Heights,1,1,48690.01
 United States,Arcola,1,1,52663.57
 United States,Arden Hills,1,1,132508.89
@@ -645,11 +647,11 @@ United States,Ashville,1,1,154365.69
 United States,Aspen Hill,3,1,106537.02
 United States,Astoria,1,1,65000.0
 United States,Athens,1,1,40441.38
-United States,Atlanta,78,50,114425.2
+United States,Atlanta,81,50,116112.03851851852
 United States,Auburn,1,1,50020.18
 United States,Auburn Hills,3,3,65823.82333333333
 United States,Audubon,1,1,56265.76
-United States,Augusta,22,17,133559.12863636363
+United States,Augusta,24,17,134820.42875
 United States,Aurora,3,3,91477.86333333333
 United States,Austin,17,14,84439.32176470588
 United States,Avenel,1,1,65786.6
@@ -666,7 +668,7 @@ United States,Barberton,1,1,47460.43
 United States,Barrett Parkway,1,1,90000.0
 United States,Bartlett,1,1,87000.0
 United States,Basking Ridge,1,1,83924.2
-United States,Baton Rouge,29,23,97433.6875862069
+United States,Baton Rouge,31,23,98118.00129032259
 United States,Baumgardner,1,1,95000.0
 United States,Bausman,1,1,95000.0
 United States,Beach Park,3,3,85341.44333333334
@@ -691,8 +693,8 @@ United States,Bethany,1,1,52189.4
 United States,Bethesda,12,8,87176.54
 United States,Bettendorf,1,1,135000.0
 United States,Bexar County,1,1,103821.8
-United States,Birmingham,13,11,74984.14384615385
-United States,Bismarck,21,16,99671.73238095238
+United States,Birmingham,14,11,74858.02571428572
+United States,Bismarck,23,16,100229.69521739132
 United States,Blackhawk Village,1,1,135000.0
 United States,Blawenburg,2,1,58322.5
 United States,Bloomfield,9,7,86122.52666666667
@@ -702,11 +704,11 @@ United States,Boca Raton,2,2,65374.33
 United States,Bodega Bay,1,1,107348.48
 United States,Bohemia,1,1,70239.03
 United States,Boiling Springs,1,1,89657.26
-United States,Boise,27,22,94020.90037037038
-United States,Bonnie,29,20,101435.5475862069
+United States,Boise,29,22,95075.96620689656
+United States,Bonnie,31,20,102244.48451612903
 United States,Booth,1,1,74704.77
 United States,Borger,3,1,92666.66666666667
-United States,Boston,48,38,91023.05854166666
+United States,Boston,49,38,91142.67367346938
 United States,Boulder,3,2,83679.65333333334
 United States,Bowie,1,1,82978.11
 United States,Brea,2,2,69318.93000000001
@@ -741,7 +743,7 @@ United States,California City,1,1,126294.55
 United States,Calwa,1,1,74518.41
 United States,Camargo,1,1,54116.75
 United States,Cambridge,3,1,96809.75
-United States,Cammack Village,19,16,151177.00842105263
+United States,Cammack Village,20,16,152538.805
 United States,Camp Hill,4,2,80205.015
 United States,Camp Lejeune,3,1,95525.27
 United States,Campbell,7,5,102398.93571428572
@@ -756,7 +758,7 @@ United States,Carolina Beach,1,1,46002.59
 United States,Carrboro,1,1,160920.78
 United States,Carrollton,1,1,89181.93
 United States,Carrollwood,1,1,85747.1
-United States,Carson Mall,25,17,106087.45039999999
+United States,Carson Mall,27,17,106867.37074074073
 United States,Cary,8,7,90995.955
 United States,Caryville,1,1,135000.0
 United States,Casa Blanca,2,2,79331.435
@@ -773,7 +775,7 @@ United States,Champaign,1,1,77623.12
 United States,Chandler,1,1,66139.52
 United States,Chantilly,21,12,96464.7819047619
 United States,Chapel Hill,2,2,114074.645
-United States,Charleston,34,23,92521.92764705882
+United States,Charleston,36,23,93724.87333333334
 United States,Charlotte,95,48,93818.76157894736
 United States,Charlottesville,2,2,64714.479999999996
 United States,Chattanooga,1,1,66803.98
@@ -810,7 +812,7 @@ United States,Colma,1,1,42000.0
 United States,Colorado Springs,4,4,101426.505
 United States,Columbia,2,2,88922.945
 United States,Columbus,3,2,72022.75333333334
-United States,Concord,24,18,141662.36083333334
+United States,Concord,26,18,143360.4923076923
 United States,Conestee,5,3,103408.602
 United States,Conley,1,1,90000.0
 United States,Connecticut,1,1,129366.51
@@ -860,9 +862,9 @@ United States,Denton,2,1,89014.0
 United States,Denver,19,17,91818.62263157895
 United States,Denville,1,1,81953.13
 United States,Derwood,9,6,85715.32
-United States,Des Moines,28,20,93138.655
+United States,Des Moines,29,20,93901.65551724136
 United States,Des Plaines,1,1,87000.0
-United States,Detroit,6,6,96344.85333333333
+United States,Detroit,7,6,100395.23714285714
 United States,Diamond Bar,2,1,76291.16
 United States,Dimondale,8,7,79155.95875
 United States,Dinsmore,1,1,56046.08
@@ -896,7 +898,7 @@ United States,East Prospect,1,1,95000.0
 United States,East View,1,1,66560.0
 United States,Easton,2,2,86095.275
 United States,Eden Prairie,9,4,93418.7988888889
-United States,Edgewood,24,17,101767.19458333333
+United States,Edgewood,26,17,102415.365
 United States,Edina,5,4,93403.068
 United States,Edison,4,3,103685.51250000001
 United States,Edisonville,1,1,95000.0
@@ -916,7 +918,7 @@ United States,Elm,1,1,95000.0
 United States,Elm Grove,1,1,84503.09
 United States,Elmhurst,1,1,95000.0
 United States,Elsmere,2,2,86648.73999999999
-United States,Englewood,3,3,94094.97333333333
+United States,Englewood,5,4,105117.74399999999
 United States,Enterprise,3,3,134975.92333333334
 United States,Euclid,2,2,64652.240000000005
 United States,Euless,2,1,91000.0
@@ -941,7 +943,7 @@ United States,Findlay,3,3,92839.26666666666
 United States,Fish Hawk,1,1,81567.48
 United States,Fitchburg,4,3,92165.9425
 United States,Five Corners,15,11,97348.73266666666
-United States,Five Points,27,19,111815.73555555556
+United States,Five Points,29,19,112644.02862068966
 United States,Flatbush,3,3,83495.03666666667
 United States,Florham Park,3,3,92606.18000000001
 United States,Florida,6,5,79932.23
@@ -974,11 +976,11 @@ United States,Fountainebleau,9,7,99323.88444444444
 United States,Fox Valley Facility,1,1,127893.25
 United States,Framingham,1,1,111135.71
 United States,Francisville,1,1,57255.57
-United States,Frankfort,26,19,106999.16923076923
+United States,Frankfort,27,19,107161.31074074075
 United States,Franklin,8,6,88989.65875
 United States,Franklin D Roosevelt,3,3,90046.33333333333
 United States,Frazer,7,2,93811.88714285714
-United States,Frederick,5,5,73042.686
+United States,Frederick,6,6,73960.565
 United States,Fremont,2,2,106652.565
 United States,Frisco,4,3,87253.3825
 United States,Fruitvale,1,1,42000.0
@@ -996,7 +998,7 @@ United States,Gilbert,2,1,116413.20000000001
 United States,Glades,1,1,95000.0
 United States,Glen Burnie,2,1,99782.13
 United States,Glen Echo,3,1,100725.50666666667
-United States,Glendale,34,27,111113.55647058823
+United States,Glendale,35,27,111395.91971428572
 United States,Goldsby,1,1,92568.86
 United States,Goodhope,2,1,96981.27
 United States,Goodville,1,1,95000.0
@@ -1007,7 +1009,7 @@ United States,Grand Central,93,69,125227.36956989247
 United States,Grand Prairie,5,2,92000.0
 United States,Grand Rapids,5,5,75426.778
 United States,Grand Terrace,1,1,124550.64
-United States,Grandview Heights,24,18,124207.2375
+United States,Grandview Heights,26,18,125185.97692307692
 United States,Grapevine,4,2,71653.33
 United States,Great Falls,4,2,102130.95
 United States,Greeley Square,1,1,74763.42
@@ -1043,7 +1045,7 @@ United States,Havelock,4,3,91673.985
 United States,Hawthorn Woods,1,1,87000.0
 United States,Hayes Valley,11,10,109478.9
 United States,Hebron,1,1,52195.47
-United States,Helena,20,15,104302.3
+United States,Helena,22,15,105092.065
 United States,Hermitage,1,1,80524.6
 United States,Herndon,21,12,111463.83904761905
 United States,Hi Hat,2,1,85354.15
@@ -1085,7 +1087,7 @@ United States,Inver Grove Heights,2,2,73836.25
 United States,Irvine,7,7,84081.78857142858
 United States,Irving,22,17,115744.50363636365
 United States,Jacks Cabin,1,1,93281.72
-United States,Jackson,22,16,92484.39681818182
+United States,Jackson,23,16,92557.59043478261
 United States,Jacksonville,5,5,77122.038
 United States,Jefferson City,2,1,89716.53
 United States,Jefferson Manor,3,1,51256.1
@@ -1115,7 +1117,7 @@ United States,Kittery,3,2,111828.08
 United States,Knoxville,4,2,59947.735
 United States,Kohrville,1,1,139033.62
 United States,Korn Krest,2,1,95000.0
-United States,La Cienga,22,16,138534.19545454544
+United States,La Cienga,24,16,139680.29166666666
 United States,La Crosse,1,1,55708.97
 United States,La Fayette,1,1,110966.69
 United States,La Plume,1,1,95000.0
@@ -1133,7 +1135,7 @@ United States,Lakeland,1,1,60894.04
 United States,Lampeter,1,1,95000.0
 United States,Lancaster,3,2,74586.78
 United States,Landisville,1,1,95000.0
-United States,Lansing,26,20,105495.31153846154
+United States,Lansing,27,20,106212.06259259259
 United States,Las Vegas,4,4,82020.7925
 United States,Latham,1,1,128534.45
 United States,Lauderdale,7,6,99775.36142857143
@@ -1180,7 +1182,7 @@ United States,Lynchburg,1,1,86969.1
 United States,Lyndhurst,1,1,55144.18
 United States,Mableton,1,1,90000.0
 United States,MacDill Air Force Base,5,3,93360.16
-United States,Madison,39,22,102364.2923076923
+United States,Madison,41,23,102278.48975609757
 United States,Madisonville,1,1,81885.8
 United States,Magnolia Park,5,2,113801.678
 United States,Mahwah,1,1,118143.14
@@ -1247,7 +1249,7 @@ United States,Missouri,1,1,68908.08
 United States,Mobile,2,2,61039.34
 United States,Modesto,3,2,65005.700000000004
 United States,Mojave,1,1,88343.55
-United States,Mongmong,16,11,115968.046875
+United States,Mongmong,18,11,116914.2588888889
 United States,Monroe,2,1,90468.01
 United States,Montana,1,1,62837.62
 United States,Monte Vista,13,4,105021.62846153845
@@ -1255,7 +1257,7 @@ United States,Monterey Park,1,1,57760.02
 United States,Montevallo,1,1,79730.73
 United States,Montgomery,1,1,55976.96
 United States,Montgomery Village,4,2,103106.61
-United States,Montpelier,21,15,100034.21857142856
+United States,Montpelier,23,15,100768.44565217392
 United States,Montrose,1,1,52598.93
 United States,Moorefield,2,1,75290.26999999999
 United States,Moorestown,3,1,118373.86
@@ -1278,21 +1280,21 @@ United States,Murray,1,1,131015.45
 United States,Naperville,5,5,80032.538
 United States,Narragansett,1,1,50000.0
 United States,Nashua,1,1,108682.46
-United States,Nashville,49,31,98558.75632653062
+United States,Nashville,51,31,99191.79333333333
 United States,National Harbor,1,1,119032.16
 United States,Nationwide,1,1,65000.0
 United States,Nebraska,2,2,98699.74
 United States,Neoga,1,1,52134.68
-United States,New Albany,1,1,102257.92
+United States,New Albany,2,2,95868.58499999999
 United States,New Bremen,1,1,74175.45
 United States,New Brighton,1,1,58487.77
 United States,New Brunswick,3,2,93283.66333333333
-United States,New Haven,4,4,74577.38
+United States,New Haven,5,4,69607.69399999999
 United States,New Iberia,2,1,55498.884999999995
 United States,New Jersey,8,4,82165.23625
-United States,New Orleans,1,1,55000.0
+United States,New Orleans,2,2,51522.055
 United States,New York,17,16,93670.63117647059
-United States,New York City,22,19,93452.35136363636
+United States,New York City,23,20,94204.98608695653
 United States,New York Mills,1,1,89470.8
 United States,Newark,16,12,99745.498125
 United States,Newburgh Heights,4,4,88347.14
@@ -1320,7 +1322,7 @@ United States,North Suburban,1,1,80054.84
 United States,Northlake,31,26,100418.91516129032
 United States,Northwoods,1,1,87000.0
 United States,Norwalk,2,2,80575.5
-United States,Ny State Campus,75,60,102027.85359999999
+United States,Ny State Campus,77,60,102606.4422077922
 United States,O'Hare,2,2,66165.87
 United States,Oak Ridge North,1,1,115982.2
 United States,Oakbrook Terrace,1,1,97562.07
@@ -1332,11 +1334,12 @@ United States,Ocoee,2,2,70670.64000000001
 United States,Odenton,3,1,152139.57666666666
 United States,Offutt Air Force Base,5,4,98158.18000000001
 United States,Ohio,6,6,72366.46666666666
-United States,Oklahoma City,32,24,89898.4959375
+United States,Oklahoma City,35,25,91079.56057142858
 United States,Olathe,2,1,58241.08
 United States,Old Forge,2,1,95000.0
 United States,Old Line,1,1,95000.0
 United States,Olive Branch,1,1,99493.62
+United States,Olivia,1,1,61579.7
 United States,Omaha,12,6,95210.5175
 United States,Ontario,3,2,65472.45333333333
 United States,Ontario Center,1,1,60515.31
@@ -1382,9 +1385,9 @@ United States,Pewaukee,1,1,53798.74
 United States,Philadelphia,10,8,86282.518
 United States,Philatelic,9,8,167191.88222222222
 United States,Phillips Ranch,1,1,85810.42
-United States,Phoenix,68,52,83433.98294117647
+United States,Phoenix,70,52,84061.00742857142
 United States,Pico Heights,4,4,91757.1175
-United States,Pierre,19,15,153321.94315789474
+United States,Pierre,21,15,154613.37904761903
 United States,Pimmit,55,25,101784.42254545455
 United States,Pine,2,1,51774.42
 United States,Pine Lake,1,1,90000.0
@@ -1412,7 +1415,7 @@ United States,Princeton,11,4,63571.94090909091
 United States,Princeton Junction,1,1,64135.92
 United States,Progress,5,3,103825.376
 United States,Prosper,2,1,91500.0
-United States,Providence,24,19,101293.25041666666
+United States,Providence,28,20,100527.63714285714
 United States,Provo,4,4,80438.94750000001
 United States,Puerto Rico,5,3,72617.76
 United States,Quantico,1,1,78311.8
@@ -1424,7 +1427,7 @@ United States,Quivira,3,2,92118.87333333334
 United States,Raleigh,34,28,105815.0267647059
 United States,Ralston,1,1,96159.22
 United States,Ramsey,1,1,155311.19
-United States,Raritan,3,3,93215.47666666667
+United States,Raritan,4,4,97022.4575
 United States,Raymond,1,1,95699.96
 United States,Raynham Center,1,1,73752.87
 United States,Reading,1,1,113606.53
@@ -1459,17 +1462,18 @@ United States,Russett,2,2,61512.185
 United States,Ryland,2,2,94405.215
 United States,Sabine,2,2,108924.12
 United States,Sachse,1,1,91000.0
-United States,Sacramento,25,21,97624.6908
+United States,Sacramento,27,21,99125.8211111111
 United States,Safe Harbor,1,1,95000.0
 United States,Saint Andrews,1,1,135691.36
 United States,Saint Bernard,3,3,125199.39666666667
 United States,Saint Charles,1,1,125841.3
 United States,Saint Cloud,1,1,135000.0
 United States,Saint Francis,3,2,101498.50333333334
+United States,Saint Johnsbury,1,1,91124.93
 United States,Saint Louis,5,5,96045.776
-United States,Saint Paul,22,16,100093.73227272727
+United States,Saint Paul,24,16,100798.51666666666
 United States,Saint Petersburg,1,1,128960.0
-United States,Salem,20,15,99247.0855
+United States,Salem,22,15,99850.9859090909
 United States,Salisbury,1,1,115379.51
 United States,Salmon Creek,3,2,119391.13
 United States,Salt Lake City,9,7,97613.41333333333
@@ -1499,7 +1503,7 @@ United States,Savage,4,4,104745.3175
 United States,Savannah,1,1,59376.31
 United States,Schaumburg,4,4,93736.6075
 United States,Schenectady,2,1,149760.0
-United States,Schiller Park,31,23,102887.3870967742
+United States,Schiller Park,32,23,103139.19375
 United States,Scott,1,1,95000.0
 United States,Scott Air Force Base,3,2,124380.56000000001
 United States,Scottdale,1,1,90000.0
@@ -1551,11 +1555,11 @@ United States,Springdale,1,1,52068.69
 United States,Springfield,13,12,91276.59384615385
 United States,St Marys,2,2,127983.545
 United States,St Paul,2,1,91000.0
-United States,Stamford,15,8,76535.64866666666
+United States,Stamford,16,8,75702.2775
 United States,Stanford,4,1,135216.06
 United States,Star,1,1,107671.95
 United States,State Farm,28,22,115260.15857142858
-United States,State House,25,18,122833.8408
+United States,State House,27,18,123896.16296296296
 United States,Sterling,1,1,125272.18
 United States,Stewardson,1,1,52304.4
 United States,Stratham,1,1,72391.84
@@ -1575,7 +1579,7 @@ United States,Superior,2,1,92294.1
 United States,Surprise,1,1,118757.2
 United States,Suwanee,1,1,93832.31
 United States,Sycamore,1,1,73242.52
-United States,Talcott Village,24,19,106008.75916666667
+United States,Talcott Village,26,19,107062.39076923077
 United States,Tallahassee,9,7,75468.98222222221
 United States,Talmage,1,1,95000.0
 United States,Tamalpais Valley,1,1,195128.14
@@ -1597,13 +1601,13 @@ United States,The Woodlands,2,2,87454.745
 United States,Thompsons Station,2,1,90542.085
 United States,Times Square,15,14,108832.39933333333
 United States,Tinker Air Force Base,1,1,83178.48
-United States,Toledo,2,2,54924.155
-United States,Topeka,21,17,100948.70142857142
+United States,Toledo,3,2,52572.996666666666
+United States,Topeka,23,17,101989.96217391304
 United States,Town,1,1,82791.88
 United States,Trade,18,9,105201.3811111111
 United States,Trammells,12,10,91780.2275
 United States,Travelers Rest,2,1,95280.475
-United States,Trenton,25,21,106092.36279999999
+United States,Trenton,27,21,106881.84333333334
 United States,Triana,14,13,65339.53642857143
 United States,Triangle,3,2,137979.05
 United States,Troy,3,3,75023.25333333334
@@ -1612,7 +1616,7 @@ United States,Tucker,1,1,90000.0
 United States,Tucson,4,2,110883.485
 United States,Tukwila,2,2,103841.88
 United States,Tulsa,2,2,74320.7
-United States,Tumwater,25,18,101094.2944
+United States,Tumwater,26,18,101218.95076923078
 United States,Tuscaloosa,1,1,32979.98
 United States,Tuscola,1,1,52669.05
 United States,Tustin,1,1,68894.61
@@ -1621,13 +1625,13 @@ United States,Tyler,1,1,56378.23
 United States,Tyler Park,2,2,136693.39
 United States,Tysons,7,5,91652.62
 United States,Tysons Corner,16,7,111602.87
-United States,US,369,266,88518.48433604336
+United States,US,370,266,88443.97927027027
 United States,Uniontown,1,1,93399.13
 United States,United,1,1,98139.23
 United States,University Park,3,1,91333.33333333333
 United States,Upper Lawn,1,1,95000.0
-United States,Uptown,28,20,122766.23250000001
-United States,Urbanización El Vedado,18,13,98499.76388888889
+United States,Uptown,29,20,123557.58448275863
+United States,Urbanización El Vedado,20,13,99400.04250000001
 United States,Urbanización Hipodromo,1,1,45000.0
 United States,Urbanización Torrimar,2,2,61786.47
 United States,Valhalla,1,1,76953.42
@@ -1650,7 +1654,7 @@ United States,Virginia Foothills,1,1,42000.0
 United States,Visalia,1,1,75763.12
 United States,Waddell,1,1,107371.72
 United States,Wade,1,1,110240.0
-United States,Wake Island,25,18,87678.0332
+United States,Wake Island,27,18,88770.39333333334
 United States,Waldorf,1,1,100929.71
 United States,Walla Walla,1,1,102212.88
 United States,Waller,1,1,62492.09
@@ -1661,7 +1665,7 @@ United States,Warren,8,2,91048.55875
 United States,Warroad,1,1,135000.0
 United States,Washington,60,47,94202.74383333333
 United States,Washington Grove,3,1,97149.90333333334
-United States,"Washington, D.C.",88,55,105610.39
+United States,"Washington, D.C.",90,55,105771.09777777779
 United States,Watkins,2,2,79401.7
 United States,Waukegan,4,4,72035.6675
 United States,Wayzata,1,1,74531.06
@@ -1718,7 +1722,7 @@ United States,Wooster,4,1,120166.82
 United States,Worcester,1,1,63441.15
 United States,Wpafb,2,2,91093.44
 United States,Wright-Patterson Air Force Base,2,1,75805.41500000001
-United States,Wyoming,19,16,123746.97315789475
+United States,Wyoming,21,16,125262.5438095238
 United States,Wyomissing Hills,1,1,50584.13
 United States,Yocumtown,1,1,69085.54
 United States,York,1,1,69963.05
