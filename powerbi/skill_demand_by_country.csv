@@ -16,7 +16,7 @@ United Kingdom,machine learning,40
 United Kingdom,mongodb,1
 United Kingdom,mysql,2
 United Kingdom,postgresql,1
-United Kingdom,power bi,242
+United Kingdom,power bi,243
 United Kingdom,powerpoint,2
 United Kingdom,python,136
 United Kingdom,r programming,1
@@ -43,7 +43,7 @@ United States,machine learning,52
 United States,mongodb,3
 United States,nosql,1
 United States,postgresql,4
-United States,power bi,290
+United States,power bi,291
 United States,powerpoint,17
 United States,python,218
 United States,redshift,2
@@ -52,6 +52,6 @@ United States,snowflake,74
 United States,spark,25
 United States,spss,1
 United States,sql,541
-United States,statistics,260
-United States,tableau,202
+United States,statistics,264
+United States,tableau,203
 United States,vba,6
