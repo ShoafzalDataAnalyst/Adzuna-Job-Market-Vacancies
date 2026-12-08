@@ -6,7 +6,7 @@ bigquery,20,17
 dax,38,21
 dbt,24,18
 etl,184,98
-excel,288,163
+excel,291,166
 gcp,14,10
 git,11,11
 hadoop,6,5
@@ -17,16 +17,16 @@ mongodb,4,4
 mysql,2,1
 nosql,1,1
 postgresql,5,5
-power bi,534,263
+power bi,537,266
 powerpoint,19,6
-python,354,210
+python,355,211
 r programming,1,1
 redshift,2,2
 sas,27,16
-snowflake,119,91
+snowflake,121,93
 spark,37,35
 spss,1,1
-sql,796,444
-statistics,329,148
-tableau,273,113
+sql,800,448
+statistics,332,150
+tableau,275,115
 vba,12,7
