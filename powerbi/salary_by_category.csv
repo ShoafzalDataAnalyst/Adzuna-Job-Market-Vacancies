@@ -1,10 +1,10 @@
 ﻿category,country,vacancy_count,avg_min_usd,avg_max_usd
-Accounting & Finance Jobs,United Kingdom,233,65692.70656309013,70288.59128412018
-Accounting & Finance Jobs,United States,413,88722.55554479419,89661.73472154963
-Admin Jobs,United Kingdom,60,42501.973458333334,43926.680625
+Accounting & Finance Jobs,United Kingdom,238,65579.61886344537,70345.75810714286
+Accounting & Finance Jobs,United States,418,89604.44633971291,90532.39131578947
+Admin Jobs,United Kingdom,61,41805.21979508197,43206.675204918036
 Admin Jobs,United States,61,59506.377868852454,59937.263114754096
-Consultancy Jobs,United Kingdom,82,66006.69905121952,66947.41283170732
-Consultancy Jobs,United States,124,115142.41870967743,115909.83806451612
+Consultancy Jobs,United Kingdom,84,65749.21974166666,66667.535575
+Consultancy Jobs,United States,126,115084.97833333333,115840.21642857142
 Creative & Design Jobs,United Kingdom,5,64419.723840000006,72039.72384
 Creative & Design Jobs,United States,4,59414.91,59414.91
 Customer Services Jobs,United Kingdom,6,43608.5615,43608.5615
@@ -21,18 +21,18 @@ Healthcare & Nursing Jobs,United Kingdom,28,51215.58799642858,57035.9619962963
 Healthcare & Nursing Jobs,United States,85,90534.0414117647,105192.86494117646
 Hospitality & Catering Jobs,United Kingdom,1,889.0,889.0
 Hospitality & Catering Jobs,United States,2,48127.009999999995,48127.009999999995
-IT Jobs,United Kingdom,2589,68863.33959494013,75458.50418681871
-IT Jobs,United States,4554,98161.31711682037,101225.79274264383
+IT Jobs,United Kingdom,2608,68798.51728105829,75386.28769635317
+IT Jobs,United States,4651,98177.19122554289,101177.75497527413
 Legal Jobs,United Kingdom,9,57730.93045555556,58013.152677777776
 Legal Jobs,United States,18,95451.4788888889,99495.92333333334
 Logistics & Warehouse Jobs,United Kingdom,13,57388.726784615385,65731.64986153846
 Logistics & Warehouse Jobs,United States,14,64131.99071428571,64131.99071428571
-Manufacturing Jobs,United States,7,104066.65285714285,104066.65285714285
+Manufacturing Jobs,United States,8,102249.54375,102249.54375
 Other/General Jobs,United Kingdom,1,84613.2801,84613.2801
 Other/General Jobs,United States,2,44124.11,44124.11
-"PR, Advertising & Marketing Jobs",United Kingdom,103,68584.34697572816,71876.40891747572
+"PR, Advertising & Marketing Jobs",United Kingdom,104,68877.38210096153,72455.28960096154
 "PR, Advertising & Marketing Jobs",United States,100,102403.15539999999,102403.15539999999
-Part time Jobs,United Kingdom,2,36057.840000000004,36057.840000000004
+Part time Jobs,United Kingdom,3,24038.56,37307.943333333336
 Part time Jobs,United States,1,54382.99,54382.99
 Property Jobs,United Kingdom,2,57578.28845000001,63033.57345
 Property Jobs,United States,1,63884.48,63884.48
