@@ -5,8 +5,8 @@ azure,76,54
 bigquery,20,17
 dax,41,21
 dbt,24,18
-etl,187,100
-excel,305,169
+etl,188,101
+excel,308,172
 gcp,14,10
 git,11,11
 hadoop,6,5
@@ -15,18 +15,18 @@ looker,27,21
 machine learning,92,54
 mongodb,4,4
 mysql,2,1
-nosql,5,4
+nosql,6,5
 postgresql,5,5
-power bi,558,272
-powerpoint,19,6
-python,372,216
+power bi,785,274
+powerpoint,20,7
+python,374,218
 r programming,1,1
 redshift,2,2
 sas,27,16
-snowflake,127,96
+snowflake,128,97
 spark,38,35
 spss,1,1
-sql,843,459
-statistics,339,155
-tableau,288,122
+sql,847,462
+statistics,344,159
+tableau,511,123
 vba,12,7
