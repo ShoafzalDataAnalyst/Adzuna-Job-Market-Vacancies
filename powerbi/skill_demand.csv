@@ -5,28 +5,28 @@ azure,76,54
 bigquery,20,17
 dax,41,21
 dbt,24,18
-etl,188,101
-excel,308,172
-gcp,14,10
+etl,189,102
+excel,311,173
+gcp,15,11
 git,11,11
 hadoop,6,5
 javascript,2,2
-looker,27,21
+looker,28,22
 machine learning,92,54
 mongodb,4,4
 mysql,2,1
 nosql,6,5
 postgresql,5,5
-power bi,785,274
+power bi,848,276
 powerpoint,20,7
-python,374,218
+python,375,219
 r programming,1,1
 redshift,2,2
 sas,27,16
 snowflake,128,97
 spark,38,35
 spss,1,1
-sql,847,462
+sql,855,468
 statistics,344,159
-tableau,511,123
+tableau,572,124
 vba,12,7
