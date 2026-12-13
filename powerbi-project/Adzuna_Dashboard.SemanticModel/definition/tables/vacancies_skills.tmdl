@@ -1,0 +1,47 @@
+table vacancies_skills
+	lineageTag: 22b22ae9-3962-5d1a-a5e2-62f2d7f23bfa
+
+	column h_id
+		dataType: string
+		isHidden
+		lineageTag: c73485a0-0263-58d2-aa99-04c54ee74278
+		summarizeBy: none
+		sourceColumn: h_id
+
+		annotation SummarizationSetBy = User
+
+	column skill
+		dataType: string
+		isHidden
+		lineageTag: ece2ccce-1af7-5e06-a653-86152d70acf1
+		summarizeBy: none
+		sourceColumn: skill
+
+		annotation SummarizationSetBy = User
+
+	column 'Skill Name'
+		dataType: string
+		lineageTag: 347a742a-44e3-5ef9-9cb2-389e00774a23
+		summarizeBy: none
+		sourceColumn: Skill Name
+
+		annotation SummarizationSetBy = User
+
+	partition vacancies_skills = m
+		mode: import
+		source =
+				let
+				    Source = Table.SelectColumns(vacancies_full, {"h_id", "skills"}),
+				    NonEmpty = Table.SelectRows(Source, each [skills] <> null),
+				    AsLists = Table.TransformColumns(NonEmpty, {{"skills", each List.Select(List.Transform(Text.Split(_, ";"), Text.Trim), each _ <> ""), type list}}),
+				    Expanded = Table.ExpandListColumn(AsLists, "skills"),
+				    Renamed = Table.RenameColumns(Expanded, {{"skills", "skill"}}),
+				    Distinct = Table.Distinct(Renamed),
+				    Typed = Table.TransformColumnTypes(Distinct, {{"h_id", type text}, {"skill", type text}}),
+				    // Display names; unknown skills fall back to title case
+				    Names = [sql = "SQL", #"power bi" = "Power BI", python = "Python", statistics = "Statistics", excel = "Excel", etl = "ETL", tableau = "Tableau", snowflake = "Snowflake", #"machine learning" = "Machine learning", aws = "AWS", azure = "Azure", dax = "DAX", spark = "Spark", sas = "SAS", looker = "Looker", dbt = "dbt", bigquery = "BigQuery", powerpoint = "PowerPoint", gcp = "GCP", vba = "VBA", git = "Git", hadoop = "Hadoop", postgresql = "PostgreSQL", mongodb = "MongoDB", airflow = "Airflow", mysql = "MySQL", javascript = "JavaScript", redshift = "Redshift", #"r programming" = "R", nosql = "NoSQL", spss = "SPSS"],
+				    AddSkill = Table.AddColumn(Typed, "Skill Name", each Record.FieldOrDefault(Names, [skill], Text.Proper([skill])), type text)
+				in
+				    AddSkill
+
+	annotation PBI_ResultType = Table

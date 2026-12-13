@@ -1,0 +1,17 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["vacancies_full","vacancies_skills","dim_country","dim_date","_Measures"]
+
+ref table vacancies_full
+ref table vacancies_skills
+ref table dim_country
+ref table dim_date
+ref table _Measures

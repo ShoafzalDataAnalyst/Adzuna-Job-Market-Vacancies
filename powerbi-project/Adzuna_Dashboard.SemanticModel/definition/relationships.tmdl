@@ -1,0 +1,13 @@
+relationship ef84258a-c31a-509a-b39f-a93a3b2d6c15
+	fromColumn: vacancies_full.country
+	toColumn: dim_country.Country
+
+relationship e824e2fd-d077-5c21-8a1e-0e288b361778
+	joinOnDateBehavior: datePartOnly
+	fromColumn: vacancies_full.publish_date
+	toColumn: dim_date.Date
+
+relationship 6775a3ff-77fc-5991-bc0e-235696ee585c
+	fromColumn: vacancies_skills.h_id
+	toColumn: vacancies_full.h_id
+

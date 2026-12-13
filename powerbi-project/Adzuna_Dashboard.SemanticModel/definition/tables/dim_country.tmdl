@@ -1,0 +1,40 @@
+table dim_country
+	lineageTag: 704c805d-5f86-5f82-9181-234ece59b681
+
+	column Country
+		dataType: string
+		lineageTag: fdcfdfff-929b-5dcd-b22d-730689f13dda
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = User
+
+	column 'Country Code'
+		dataType: string
+		lineageTag: 09bb6df4-39e4-5b0d-b952-8669c9598784
+		summarizeBy: none
+		sourceColumn: Country Code
+
+		annotation SummarizationSetBy = User
+
+	column 'Country Color'
+		dataType: string
+		isHidden
+		lineageTag: 3354dc28-257c-50dd-9c53-e3af097dd63d
+		summarizeBy: none
+		sourceColumn: Country Color
+
+		annotation SummarizationSetBy = User
+
+	partition dim_country = m
+		mode: import
+		source =
+				let
+				    Source = Table.Distinct(Table.SelectColumns(vacancies_full, {"country"})),
+				    Renamed = Table.RenameColumns(Source, {{"country", "Country"}}),
+				    AddCode = Table.AddColumn(Renamed, "Country Code", each if [Country] = "United Kingdom" then "UK" else if [Country] = "United States" then "US" else [Country], type text),
+				    AddColor = Table.AddColumn(AddCode, "Country Color", each if [Country] = "United Kingdom" then "#00247D" else if [Country] = "United States" then "#B22234" else "#6B7280", type text)
+				in
+				    AddColor
+
+	annotation PBI_ResultType = Table
