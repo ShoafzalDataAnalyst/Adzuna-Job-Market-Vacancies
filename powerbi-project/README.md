@@ -15,7 +15,7 @@ Nothing has to be downloaded by hand.
 
 ## Open it for the first time
 
-1. Download the repository (GitHub Desktop: fetch, then switch to the branch that holds this folder).
+1. Download the repository (GitHub Desktop: Fetch origin, then Pull origin on `main`).
 2. Open the `powerbi-project` folder and double-click `Adzuna_Dashboard.pbip`.
 3. Power BI Desktop opens with empty visuals, because a project stores no data. On the
    **Home** ribbon, click **Refresh**.
