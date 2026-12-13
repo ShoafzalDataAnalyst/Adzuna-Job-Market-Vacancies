@@ -2,7 +2,13 @@
 
 A live, self-updating dashboard tracking Data Analyst vacancies across the UK and US job markets — built entirely on free infrastructure.
 
-**Live dashboard:** http://adzuna-job-market-vacancies.streamlit.app/
+**Live dashboard:** https://shoafzaldataanalyst.github.io/Adzuna-Job-Market-Vacancies/
+
+| Version | Where | Notes |
+|---|---|---|
+| Web dashboard | [`docs/`](docs/) on GitHub Pages | Opens instantly, reads the daily CSVs live, filters, job search, dark mode |
+| Power BI report | [`powerbi-project/`](powerbi-project/) | Same pages and rules as a Power BI Project (TMDL model + DAX measures) |
+| Streamlit app (first version) | http://adzuna-job-market-vacancies.streamlit.app/ | Reads the SQLite database |
 
 ---
 

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Analyst Job Market</title>
+  <meta name="description" content="Live dashboard of Data Analyst job postings in the UK and US, updated daily from the Adzuna API.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1 id="page-title">Data Analyst Job Market: UK and US</h1>
+        <p id="page-subtitle">Live Adzuna job postings for "data analyst", collected daily with Python and GitHub Actions</p>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="Pages">
+        <button role="tab" data-page="overview" aria-selected="true">Overview</button>
+        <button role="tab" data-page="skills" aria-selected="false">Skills</button>
+        <button role="tab" data-page="jobs" aria-selected="false">Job list</button>
+        <button role="tab" data-page="about" aria-selected="false">About the data</button>
+      </nav>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch dark mode" title="Switch dark mode">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+      </button>
+    </div>
+    <div class="stripe"></div>
+  </header>
+
+  <main>
+    <section class="filters card" aria-label="Filters" id="filters">
+      <label class="field">
+        <span>Country</span>
+        <select id="f-country">
+          <option value="">All</option>
+          <option value="United Kingdom">United Kingdom</option>
+          <option value="United States">United States</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Posted from</span>
+        <input type="date" id="f-from">
+      </label>
+      <label class="field">
+        <span>Posted to</span>
+        <input type="date" id="f-to">
+      </label>
+      <label class="field">
+        <span>Salary type</span>
+        <select id="f-salary">
+          <option value="">All</option>
+          <option>Advertised</option>
+          <option>Estimated</option>
+          <option>No salary</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Adzuna category</span>
+        <select id="f-category"><option value="">All</option></select>
+      </label>
+      <button id="reset" class="btn-outline" type="button">Reset filters</button>
+    </section>
+
+    <div id="status" class="status" role="status">Loading the latest postings...</div>
+
+    <!-- Overview -->
+    <section class="page" id="page-overview" aria-label="Overview">
+      <div class="kpis" id="kpi-overview"></div>
+      <div class="grid grid-3">
+        <article class="card chart-card"><h2>Where are the postings? Top 10 locations</h2><div class="chart" id="c-locations"></div></article>
+        <article class="card chart-card"><h2>Who is hiring? Top 10 companies</h2><div class="chart" id="c-companies"></div></article>
+        <article class="card chart-card"><h2>Postings by country</h2><div class="chart" id="c-country"></div></article>
+      </div>
+      <div class="grid grid-row2">
+        <article class="card chart-card"><h2>How old are the open postings?</h2><div class="chart" id="c-age"></div></article>
+        <article class="card chart-card"><h2>Advertised salaries, USD (bands of $10k)</h2><div class="chart" id="c-hist"></div></article>
+        <article class="card chart-card">
+          <h2>Advertised salary range (USD)</h2>
+          <div class="table-wrap"><table class="data" id="t-range"></table></div>
+          <p class="hint">Middle 50% of advertised salaries. Groups with fewer than 10 salaries are hidden.</p>
+        </article>
+      </div>
+      <p class="footnote" id="fn-overview"></p>
+    </section>
+
+    <!-- Skills -->
+    <section class="page" id="page-skills" aria-label="Skills" hidden>
+      <div class="kpis kpis-skills" id="kpi-skills"></div>
+      <div class="grid grid-skills">
+        <article class="card chart-card tall"><h2>Top 12 skills (share of postings that mention any skill)</h2><div class="chart" id="c-skills"></div></article>
+        <article class="card chart-card tall"><h2>Top skills: UK vs US</h2><div class="chart" id="c-skills-country"></div></article>
+        <div class="stack">
+          <article class="card chart-card"><h2>How many postings mention any skill?</h2><div class="chart" id="c-coverage"></div></article>
+          <article class="card chart-card"><h2>How many skills does a posting mention?</h2><div class="chart" id="c-skillcount"></div></article>
+        </div>
+      </div>
+      <p class="footnote" id="fn-skills"></p>
+    </section>
+
+    <!-- Job list -->
+    <section class="page" id="page-jobs" aria-label="Job list" hidden>
+      <div class="card job-search">
+        <label class="field grow">
+          <span>Search job titles</span>
+          <input type="search" id="s-title" placeholder="e.g. junior, SQL, marketing">
+        </label>
+        <label class="field grow">
+          <span>Search companies</span>
+          <input type="search" id="s-company" placeholder="e.g. NHS, Deloitte">
+        </label>
+        <label class="field">
+          <span>Mentions skill</span>
+          <select id="s-skill"><option value="">Any</option></select>
+        </label>
+        <div class="mini-kpi"><strong id="jobs-count">0</strong><span>postings</span></div>
+      </div>
+      <div class="card table-card">
+        <div class="table-wrap">
+          <table class="data jobs" id="t-jobs">
+            <thead><tr><th>Posted</th><th>Job title</th><th>Company</th><th>Location</th><th>Country</th><th class="num">Advertised salary</th><th>Skills</th><th></th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="pager">
+          <button id="p-prev" class="btn-outline" type="button">Previous</button>
+          <span id="p-info"></span>
+          <button id="p-next" class="btn-outline" type="button">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="page" id="page-about" aria-label="About the data" hidden>
+      <div class="grid grid-about">
+        <article class="card prose">
+          <h2>Where the data comes from</h2>
+          <p>Job postings come from the <a href="https://developer.adzuna.com/" target="_blank" rel="noopener">Adzuna API</a>, searching "data analyst" in the United Kingdom and the United States. A GitHub Actions workflow runs every day at 06:00 UTC, adds new postings to a SQLite database and exports CSV files. This page reads those CSV files directly from GitHub each time it opens, so it is always up to date. Adzuna's free tier allows about 1,000 calls a month, so each run reads at most 10 pages per country.</p>
+          <h2>What a posting is</h2>
+          <p>Each row is one job advert as published on Adzuna. Ads expire, so older postings drop out of the search over time while the database keeps every posting it has seen. Counts by publish date therefore rise towards recent weeks; that is expiry plus an initial backfill, not market growth, which is why the dashboard shows the age of postings instead of a trend line.</p>
+          <h2>Salaries</h2>
+          <p>Only advertised salaries are used for salary figures. Adzuna estimates a salary for most other ads; those are counted as "Estimated" but never shown as salaries. Figures use the midpoint of the advertised range, converted to USD at fixed rates (GBP 1.27, EUR 1.08). Medians and percentiles are hidden for any group with fewer than 10 advertised salaries. Salaries under $15k or over $300k are usually hourly or daily rates and are left out of the histogram.</p>
+          <h2>Skills</h2>
+          <p>Adzuna has no skills field. Skills are detected by whole-word matching of about 30 tools and methods in the job title and the short description the API returns, so most postings mention no tracked skill. Skill shares use the postings that mention at least one skill as the base.</p>
+          <h2>Exclusions</h2>
+          <p>Training ads (titles containing "no experience") are paid courses rather than jobs and are left out everywhere. Locations that only name the country (UK, US) are left out of location counts.</p>
+          <p class="muted">Built with Python, SQLite, GitHub Actions, Power BI and Apache ECharts. Source code: <a href="https://github.com/ShoafzalDataAnalyst/Adzuna-Job-Market-Vacancies" target="_blank" rel="noopener">github.com/ShoafzalDataAnalyst/Adzuna-Job-Market-Vacancies</a></p>
+        </article>
+        <div class="stack">
+          <div class="kpis kpis-about" id="kpi-about"></div>
+          <article class="card chart-card auto"><h2>Postings by salary type</h2><div class="table-wrap"><table class="data" id="t-salarytype"></table></div></article>
+          <article class="card chart-card auto"><h2>Postings by skills status</h2><div class="table-wrap"><table class="data" id="t-skillstatus"></table></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span id="updated"></span>
+    <span>Data: Adzuna &middot; Built by Shoafzal &middot; <a href="https://github.com/ShoafzalDataAnalyst/Adzuna-Job-Market-Vacancies" target="_blank" rel="noopener">Code on GitHub</a></span>
+  </footer>
+
+  <script src="vendor/papaparse.min.js"></script>
+  <script src="vendor/echarts.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
