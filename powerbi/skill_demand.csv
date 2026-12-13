@@ -17,7 +17,7 @@ mongodb,4,4
 mysql,2,1
 nosql,6,5
 postgresql,5,5
-power bi,880,277
+power bi,881,277
 powerpoint,20,7
 python,375,219
 r programming,1,1
@@ -28,5 +28,5 @@ spark,38,35
 spss,1,1
 sql,856,469
 statistics,345,160
-tableau,604,125
+tableau,605,125
 vba,12,7
