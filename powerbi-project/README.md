@@ -49,7 +49,7 @@ Expected values for the data as of 29 November 2026 (they grow every day). All s
 - **Job list**: searchable table of postings, newest first; the link icon opens the ad on Adzuna.
 - **About the data**: method, exclusions and data-quality counts.
 
-The **Reset filters** button clears all slicers (in Power BI Desktop hold Ctrl and click it; in the browser just click).
+The **Reset filters** button clears all slicers (in Power BI Desktop hold Ctrl and click it; in the browser just click). The page buttons in the header work the same way..
 
 ## Optional: default the date slicer to the last 180 days
 

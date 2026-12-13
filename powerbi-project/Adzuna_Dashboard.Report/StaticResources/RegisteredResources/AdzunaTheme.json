@@ -78,12 +78,24 @@
                 "color": "#E5E7EB"
               }
             },
-            "radius": 6
+            "radius": 10
           }
         ],
         "dropShadow": [
           {
-            "show": false
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#1F2937"
+              }
+            },
+            "position": "Outer",
+            "preset": "Custom",
+            "shadowSpread": 0,
+            "shadowBlur": 12,
+            "angle": 90,
+            "shadowDistance": 3,
+            "transparency": 85
           }
         ]
       }

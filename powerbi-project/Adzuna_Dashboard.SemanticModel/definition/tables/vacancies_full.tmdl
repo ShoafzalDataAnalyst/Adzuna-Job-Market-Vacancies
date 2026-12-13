@@ -35,7 +35,7 @@ table vacancies_full
 
 	column publish_date
 		dataType: dateTime
-		formatString: Long Date
+		formatString: d mmm yyyy
 		lineageTag: 0e512357-d632-5146-a0d7-a5d16841ed24
 		summarizeBy: none
 		sourceColumn: publish_date
@@ -263,6 +263,14 @@ table vacancies_full
 
 		annotation SummarizationSetBy = User
 
+	column 'Skills List'
+		dataType: string
+		lineageTag: a9b4d2ca-8ce4-5623-9907-9cde9c0e5fcb
+		summarizeBy: none
+		sourceColumn: Skills List
+
+		annotation SummarizationSetBy = User
+
 	partition vacancies_full = m
 		mode: import
 		source =
@@ -289,8 +297,11 @@ table vacancies_full
 				    // Histogram bands: advertised salaries from 15k to 300k USD only
 				    AddSalaryBand = Table.AddColumn(AddAgeSort, "Salary Band (USD)", each if [Salary Type] = "Advertised" and [#"Salary Mid (USD)"] >= 15000 and [#"Salary Mid (USD)"] <= 300000 then List.Min({Number.RoundDown([#"Salary Mid (USD)"] / 10000) * 10000, 200000}) else null, type nullable number),
 				    AddSalaryBandLabel = Table.AddColumn(AddSalaryBand, "Salary Band Label", each if [#"Salary Band (USD)"] = null then null else if [#"Salary Band (USD)"] = 10000 then "$15k" else if [#"Salary Band (USD)"] = 200000 then "$200k+" else "$" & Text.From([#"Salary Band (USD)"] / 1000) & "k", type nullable text),
-				    AddAdvertisedSalary = Table.AddColumn(AddSalaryBandLabel, "Advertised Salary (USD)", each if [Salary Type] = "Advertised" then [#"Salary Mid (USD)"] else null, type nullable number)
+				    AddAdvertisedSalary = Table.AddColumn(AddSalaryBandLabel, "Advertised Salary (USD)", each if [Salary Type] = "Advertised" then [#"Salary Mid (USD)"] else null, type nullable number),
+				    // Readable skills list for the job table, e.g. "SQL, Excel, Power BI"
+				    SkillNames = [sql = "SQL", #"power bi" = "Power BI", python = "Python", statistics = "Statistics", excel = "Excel", etl = "ETL", tableau = "Tableau", snowflake = "Snowflake", #"machine learning" = "Machine learning", aws = "AWS", azure = "Azure", dax = "DAX", spark = "Spark", sas = "SAS", looker = "Looker", dbt = "dbt", bigquery = "BigQuery", powerpoint = "PowerPoint", gcp = "GCP", vba = "VBA", git = "Git", hadoop = "Hadoop", postgresql = "PostgreSQL", mongodb = "MongoDB", airflow = "Airflow", mysql = "MySQL", javascript = "JavaScript", redshift = "Redshift", #"r programming" = "R", nosql = "NoSQL", spss = "SPSS"],
+				    AddSkillsList = Table.AddColumn(AddAdvertisedSalary, "Skills List", each if [skills] = null then null else Text.Combine(List.Transform(List.Select(List.Transform(Text.Split([skills], ";"), Text.Trim), each _ <> ""), each Record.FieldOrDefault(SkillNames, _, Text.Proper(_))), ", "), type nullable text)
 				in
-				    AddAdvertisedSalary
+				    AddSkillsList
 
 	annotation PBI_ResultType = Table
