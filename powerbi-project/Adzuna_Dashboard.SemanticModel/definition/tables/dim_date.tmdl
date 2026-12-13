@@ -4,8 +4,8 @@ table dim_date
 
 	column Date
 		dataType: dateTime
-		formatString: Long Date
 		isKey
+		formatString: Long Date
 		lineageTag: 72e6aaad-af7a-5422-a426-a29b02695569
 		summarizeBy: none
 		sourceColumn: Date
@@ -34,8 +34,8 @@ table dim_date
 
 	column 'Month Sort'
 		dataType: int64
-		formatString: 0
 		isHidden
+		formatString: 0
 		lineageTag: a7ceaa31-fd33-5403-b826-aa3c6e7cf3ef
 		summarizeBy: none
 		sourceColumn: Month Sort
@@ -58,3 +58,4 @@ table dim_date
 				    AddMonthSort
 
 	annotation PBI_ResultType = Table
+

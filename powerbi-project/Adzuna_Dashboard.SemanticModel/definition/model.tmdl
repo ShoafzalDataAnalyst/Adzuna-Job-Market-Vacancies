@@ -10,8 +10,11 @@ annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_QueryOrder = ["vacancies_full","vacancies_skills","dim_country","dim_date","_Measures"]
 
+annotation PBI_ProTooling = ["DevMode"]
+
 ref table vacancies_full
 ref table vacancies_skills
 ref table dim_country
 ref table dim_date
 ref table _Measures
+

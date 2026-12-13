@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Adzuna_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "00b4ec2b-76fc-4580-a8da-fe2776bd6b44"
+  }
+}

@@ -105,8 +105,8 @@ table vacancies_full
 
 	column source_url
 		dataType: string
-		dataCategory: WebUrl
 		lineageTag: eaa1895b-49ea-56d9-9d08-8102e5b3539f
+		dataCategory: WebUrl
 		summarizeBy: none
 		sourceColumn: source_url
 
@@ -183,8 +183,8 @@ table vacancies_full
 
 	column 'Skills Mentioned Sort'
 		dataType: int64
-		formatString: 0
 		isHidden
+		formatString: 0
 		lineageTag: cf110db1-02a7-5e30-97b9-2ca3a2aab7db
 		summarizeBy: none
 		sourceColumn: Skills Mentioned Sort
@@ -227,8 +227,8 @@ table vacancies_full
 
 	column 'Age Band Sort'
 		dataType: int64
-		formatString: 0
 		isHidden
+		formatString: 0
 		lineageTag: 2d736e93-c840-52b7-95c8-d5b2534298c1
 		summarizeBy: none
 		sourceColumn: Age Band Sort
@@ -237,8 +237,8 @@ table vacancies_full
 
 	column 'Salary Band (USD)'
 		dataType: double
-		formatString: \$#,0
 		isHidden
+		formatString: \$#,0
 		lineageTag: 5083380b-2171-54ac-a7dd-81326950784f
 		summarizeBy: none
 		sourceColumn: Salary Band (USD)
@@ -305,3 +305,4 @@ table vacancies_full
 				    AddSkillsList
 
 	annotation PBI_ResultType = Table
+

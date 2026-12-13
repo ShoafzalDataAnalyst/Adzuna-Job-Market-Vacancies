@@ -45,3 +45,4 @@ table vacancies_skills
 				    AddSkill
 
 	annotation PBI_ResultType = Table
+

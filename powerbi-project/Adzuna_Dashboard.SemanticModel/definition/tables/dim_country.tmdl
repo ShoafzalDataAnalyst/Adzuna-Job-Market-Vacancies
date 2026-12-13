@@ -38,3 +38,4 @@ table dim_country
 				    AddColor
 
 	annotation PBI_ResultType = Table
+

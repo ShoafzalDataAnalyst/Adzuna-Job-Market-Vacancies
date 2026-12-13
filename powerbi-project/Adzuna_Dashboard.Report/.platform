@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Adzuna_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9589a696-aa2d-43d9-858b-dc43cb5f0e7a"
+  }
+}

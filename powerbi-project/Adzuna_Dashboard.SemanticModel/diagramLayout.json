@@ -1,0 +1,87 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 847.48539106096428,
+            "y": 214.17375550400135
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "5fe5bc62-7f4a-5571-b2e6-275edc8e976a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 336.23097338835964
+          },
+          "nodeIndex": "dim_country",
+          "nodeLineageTag": "704c805d-5f86-5f82-9181-234ece59b681",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 397.21635137390376,
+            "y": -50
+          },
+          "nodeIndex": "dim_date",
+          "nodeLineageTag": "93eb8cd4-78d0-59b8-a18a-71efab1ece88",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 334.21180574558332,
+            "y": 176.20831321835362
+          },
+          "nodeIndex": "vacancies_full",
+          "nodeLineageTag": "94cdf339-e6a9-530b-9790-7315658cc27a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 613.48539106096428,
+            "y": 526.3475110080027
+          },
+          "nodeIndex": "vacancies_skills",
+          "nodeLineageTag": "22b22ae9-3962-5d1a-a5e2-62f2d7f23bfa",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
