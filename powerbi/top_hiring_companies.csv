@@ -35,7 +35,7 @@ ADF Medical Services Inc.,United States,1,2026-04-23,2026-04-23,60281.27
 ADLIB,United Kingdom,1,2026-10-05,2026-10-05,76200.0
 ADMI,United States,1,2026-10-14,2026-10-14,80080.58
 ADP,United States,1,2026-10-30,2026-10-30,68124.38
-AECOM,United Kingdom,18,2026-05-22,2026-12-13,76032.03050555555
+AECOM,United Kingdom,19,2026-05-22,2026-12-17,75164.47007368422
 AEG Worldwide,United Kingdom,1,2026-11-25,2026-11-25,50715.6339
 AEG Worldwide,United States,1,2026-11-19,2026-11-19,109785.0
 AEGIS London,United Kingdom,1,2026-08-27,2026-08-27,77261.1993
@@ -89,7 +89,7 @@ Abbott,United States,2,2026-10-08,2026-10-12,99928.225
 Abbott Laboratories,United States,1,2026-11-01,2026-11-01,145000.0
 Aberdeen,United Kingdom,1,2026-11-21,2026-11-21,52120.4825
 Aberdeen Investments,United Kingdom,1,2026-12-16,2026-12-16,33781.1872
-Aberdeenshire Council,United Kingdom,2,2026-12-09,2026-12-09,63500.0
+Aberdeenshire Council,United Kingdom,3,2026-12-09,2026-12-17,63500.0
 Aberdein Considine,United Kingdom,1,2026-10-01,2026-10-01,50130.0369
 "Above The Rest Staffing, Inc.",United States,2,2026-10-06,2026-10-07,108369.17
 Abt Global Inc.,United States,1,2026-11-11,2026-11-11,104041.94
@@ -240,7 +240,7 @@ Apetan Consulting,United States,1,2026-10-28,2026-10-28,101339.91
 Apex,United Kingdom,1,2026-11-26,2026-11-26,38100.0
 Apex 2000,United States,2,2026-11-03,2026-11-09,93440.81
 Apex Group,United Kingdom,2,2026-02-19,2026-10-03,68175.06685
-Apex Systems,United States,66,2026-06-30,2026-12-16,84073.43257575757
+Apex Systems,United States,67,2026-06-30,2026-12-18,84043.00373134328
 Apexcaretalentsolutions,United States,4,2026-10-06,2026-10-12,86709.5375
 Apexon,United States,1,2026-11-23,2026-11-23,74442.55
 Apidel Technologies,United States,3,2026-10-06,2026-11-19,108147.48
@@ -319,7 +319,7 @@ Avanade,United Kingdom,3,2026-04-23,2026-11-13,80920.59846666666
 Avanade Inc.,United Kingdom,2,2026-04-23,2026-10-17,67243.579
 Avanciers LLC,United States,1,2026-10-12,2026-10-12,111164.12
 Avanti,United Kingdom,1,2026-12-16,2026-12-16,60960.0
-Avanti Recruitment,United Kingdom,5,2026-11-11,2026-12-16,77724.0
+Avanti Recruitment,United Kingdom,6,2026-11-11,2026-12-17,74930.0
 AvePoint,United Kingdom,1,2026-07-12,2026-07-12,61848.9873
 "Avenue Code, LLC",United States,2,2026-10-22,2026-10-22,91635.6
 Avera,United States,1,2026-12-03,2026-12-03,130408.25
@@ -339,6 +339,7 @@ B2E Data Marketing,United States,2,2026-10-22,2026-10-22,60203.34
 BAE Systems,United Kingdom,1,2026-12-16,2026-12-16,63500.0
 BAE Systems,United States,3,2026-08-14,2026-12-04,122294.88
 BAM UK & Ireland,United Kingdom,2,2026-10-07,2026-11-19,55330.1789
+BBC,United Kingdom,1,2026-12-17,2026-12-17,88900.0
 BBC UK,United Kingdom,4,2026-11-15,2026-12-02,20063.1425
 BCD Travel,United States,1,2026-11-14,2026-11-14,40971.19
 BCforward,United States,1,2026-10-05,2026-10-05,127390.14
@@ -394,7 +395,7 @@ Beam,United Kingdom,1,2026-09-23,2026-09-23,114300.0
 Beast Code,United States,2,2026-11-06,2026-11-09,84574.85
 Beauty Pie,United Kingdom,1,2026-09-19,2026-09-19,72985.1093
 Behavioral Health Group,United States,1,2026-10-06,2026-10-06,59283.8
-Belcan,United Kingdom,3,2026-10-28,2026-10-30,122923.94346666668
+Belcan,United Kingdom,5,2026-10-28,2026-12-17,97122.36608
 Belfast City Council,United Kingdom,2,2026-10-09,2026-11-03,47121.5466
 Bellrock,United Kingdom,1,2026-10-14,2026-10-14,7668.26
 Belmont Recruitment,United Kingdom,1,2026-12-02,2026-12-02,52725.32
@@ -410,6 +411,7 @@ Betty,United Kingdom,1,2026-03-28,2026-03-28,47551.9623
 Betway Group,United Kingdom,1,2026-05-22,2026-05-22,64112.1654
 Beyond SOF,United States,1,2026-07-19,2026-07-19,82485.3
 Beyondly Global,United Kingdom,1,2026-12-12,2026-12-12,33656.270000000004
+Beyondly Global Ltd,United Kingdom,1,2026-12-18,2026-12-18,33656.270000000004
 Biffa Waste Services,United Kingdom,2,2026-10-14,2026-10-18,21942.425
 Bigblue,United Kingdom,1,2026-07-25,2026-07-25,52832.0
 Bill.com,United States,30,2026-09-02,2026-11-12,113551.29766666667
@@ -454,6 +456,7 @@ Booth Welsh Ltd,United Kingdom,1,2026-10-12,2026-10-12,79328.0227
 Booz Allen Hamilton,United Kingdom,2,2026-09-26,2026-11-25,202968.34565
 Booz Allen Hamilton,United States,65,2026-07-14,2026-12-16,111640.79953846154
 Borough of Waltham Forest,United Kingdom,1,2026-11-18,2026-11-18,68477.13
+Boston Hale,United Kingdom,1,2026-12-17,2026-12-17,53340.0
 Boston Medical Center,United States,1,2026-10-12,2026-10-12,73745.2
 Boston Scientific,United States,3,2026-10-12,2026-10-12,150204.69666666668
 Boston University,United States,5,2026-10-06,2026-10-12,64121.898
@@ -472,6 +475,7 @@ Breakthru Beverage Group,United States,1,2026-10-23,2026-10-23,64755.81
 Breast Cancer Now,United Kingdom,1,2026-12-08,2026-12-08,63542.7228
 Bridge Energy,United States,1,2025-12-04,2025-12-04,107412.89
 BridgeNexus Technologies Inc,United States,1,2026-12-04,2026-12-04,68606.58
+Bridges Healthcare,United States,1,2026-12-10,2026-12-10,99224.32
 Bright Purple,United Kingdom,2,2026-09-17,2026-10-08,138401.19640000002
 Bright Purple Resourcing,United Kingdom,3,2026-09-17,2026-11-02,93322.14000000001
 Bright Star Solutions LLC,United States,1,2026-10-20,2026-10-20,125272.18
@@ -570,6 +574,7 @@ Cambridgeshire & Peterborough Combined Authority NEW,United Kingdom,1,2026-09-30
 Cambridgeshire and Peterborough NHS Foundation Trust,United Kingdom,3,2026-10-10,2026-10-14,41001.950000000004
 Camden Council,United Kingdom,2,2026-11-05,2026-11-12,45361.4155
 Cameron Clarke Associates,United Kingdom,1,2026-09-23,2026-09-23,63500.0
+Cammach Bryant Ltd,United Kingdom,1,2026-10-20,2026-10-20,55902.8219
 Cancer Research UK,United Kingdom,2,2026-10-08,2026-10-08,57150.0
 Candid Health,United States,1,2026-09-01,2026-09-01,180000.0
 Canoe Intelligence,United States,1,2026-10-12,2026-10-12,71372.22
@@ -682,7 +687,7 @@ Circana,United Kingdom,1,2026-09-24,2026-09-24,66518.3074
 Circle Group,United Kingdom,1,2026-10-02,2026-10-02,57150.0
 Circle Health Group,United Kingdom,1,2026-09-26,2026-09-26,69850.0
 Circle Recruitment,United Kingdom,2,2026-10-02,2026-12-16,47625.0
-Citadel Information Services Inc,United States,2,2026-09-24,2026-10-22,147726.29
+Citadel Information Services Inc,United States,3,2026-09-24,2026-12-17,132248.31666666668
 Citi,United Kingdom,12,2025-05-22,2026-11-19,64294.93215833334
 Citi,United States,1,2026-10-09,2026-10-09,110556.42
 Citigroup,United Kingdom,7,2026-08-11,2026-11-20,69305.24801428572
@@ -692,7 +697,8 @@ City of Conroe,United States,1,2026-10-06,2026-10-06,55587.07
 City of Philadelphia,United States,2,2026-10-06,2026-10-07,85028.95999999999
 City of Wolverhampton Council,United Kingdom,1,2026-10-13,2026-10-13,51786.79
 Civic Canvas,United States,1,2026-11-12,2026-11-12,59217.01
-Civic Recruitment Limited,United Kingdom,9,2026-09-15,2026-12-01,61243.34687777778
+Civic Recruitment Limited,United Kingdom,10,2026-09-15,2026-12-17,59353.82719
+Civil Nuclear Constabulary,United Kingdom,1,2026-12-17,2026-12-17,81.28
 Civil Nuclear Police Authority,United Kingdom,1,2026-12-15,2026-12-15,48661.32
 Claranet Limited,United Kingdom,1,2026-09-22,2026-09-22,71200.3783
 Clarion Housing Group,United Kingdom,1,2026-12-16,2026-12-16,65210.69
@@ -744,6 +750,7 @@ Communitas Clinics,United Kingdom,1,2026-12-11,2026-12-11,44695.11
 Community Eye Care CHEC,United Kingdom,1,2026-08-18,2026-08-18,55590.9607
 Community Health Systems,United States,2,2026-10-11,2026-10-16,62775.685000000005
 CompTech Computer Technologies,United Kingdom,1,2026-12-04,2026-12-04,120650.0
+Compare the Market,United Kingdom,1,2026-12-17,2026-12-17,85156.0654
 Compass Group UK & Ireland Ltd,United Kingdom,5,2026-11-11,2026-12-06,78340.57992
 Compass Health Center,United States,1,2026-11-22,2026-11-22,85596.93
 Compass Health Network,United States,3,2026-10-18,2026-12-07,63586.85333333333
@@ -832,7 +839,7 @@ Cummins Inc.,United Kingdom,2,2026-09-25,2026-10-03,56854.121750000006
 Cummins Inc.,United States,2,2026-10-07,2026-10-12,82913.34
 Curion,United Kingdom,1,2026-11-11,2026-11-11,50800.0
 Curion LLC,United States,1,2026-10-06,2026-10-06,78695.05
-Currence,United Kingdom,1,2026-10-04,2026-10-04,66199.4231
+Currence,United Kingdom,2,2026-10-04,2026-12-17,104854.71155
 Current,United Kingdom,1,2026-11-25,2026-11-25,84226.1079
 Currys,United Kingdom,1,2026-05-01,2026-05-01,79204.4263
 Cushman & Wakefield,United Kingdom,3,2026-10-08,2026-10-30,42268.402466666674
@@ -840,6 +847,7 @@ Cuvva,United Kingdom,2,2026-10-11,2026-10-14,381.0
 Cuvva Limited,United Kingdom,1,2026-10-15,2026-10-15,127000.0
 Cyber Resource Provider LLC,United States,3,2026-10-05,2026-11-16,107495.13666666667
 Cyber Space Technologies LLC,United States,1,2026-10-24,2026-10-24,100184.87
+Cyber Sphere LLC,United States,1,2026-12-17,2026-12-17,73822.11
 CyberCube,United Kingdom,2,2026-09-12,2026-09-12,238125.0
 CyberMedia Technologies,United States,2,2026-10-06,2026-10-23,108944.64499999999
 CyberX Info System,United States,1,2026-11-26,2026-11-26,106180.42
@@ -860,7 +868,7 @@ DD Products & Services,United Kingdom,1,2026-11-30,2026-11-30,76200.0
 DEPLOY,United States,2,2026-11-16,2026-12-05,79951.04000000001
 DEW Softech Inc,United States,1,2026-10-07,2026-10-07,101765.46
 "DEW Softech, Inc",United States,1,2026-10-12,2026-10-12,77984.25
-DFT Operator,United Kingdom,1,2026-12-10,2026-12-10,53340.0
+DFT Operator,United Kingdom,2,2026-12-10,2026-12-18,53340.0
 DGH Recruitment,United Kingdom,3,2026-10-09,2026-11-03,80433.33333333333
 DGH Recruitment Ltd,United Kingdom,2,2026-10-09,2026-10-10,88900.0
 DGN Technologies,United States,1,2026-10-29,2026-10-29,129039.24
@@ -899,7 +907,7 @@ Darkstar Intelligence LLC,United States,1,2026-07-17,2026-07-17,112450.25
 Darktrace,United Kingdom,1,2026-09-26,2026-09-26,102239.92760000001
 Data Capital Inc,United States,2,2026-10-12,2026-11-18,80520.795
 Data Careers,United Kingdom,2,2026-08-05,2026-09-23,60325.0
-Data Idols,United Kingdom,20,2026-10-06,2026-12-10,126238.0
+Data Idols,United Kingdom,21,2026-10-06,2026-12-17,126576.66666666667
 Data Intellect,United Kingdom,1,2026-10-06,2026-10-06,94645.3276
 Data Jobs at ITOL Recruit,United Kingdom,4,2026-10-15,2026-11-26,57150.0
 Data Systems Analysts Inc,United Kingdom,1,2026-12-15,2026-12-15,120650.0
@@ -939,7 +947,7 @@ Dew Softech Inc,United States,1,2026-12-04,2026-12-04,96891.87
 Dex,United Kingdom,1,2026-09-25,2026-09-25,83769.1111
 Dexian,United States,1,2026-11-05,2026-11-05,63600.47
 Dexian DISYS,United States,4,2026-09-28,2026-11-18,83490.865
-Dexian LLC,United States,1,2026-11-10,2026-11-10,94287.82
+Dexian LLC,United States,2,2026-11-10,2026-12-17,103526.85
 Dhalite Inc.,United States,22,2026-09-28,2026-12-10,60862.69045454545
 Diamond Personnel,United States,1,2026-10-15,2026-10-15,85535.24
 Digi2al Limited,United Kingdom,1,2026-09-25,2026-09-25,77557.8078
@@ -967,6 +975,7 @@ Dorset Council,United Kingdom,2,2026-09-25,2026-12-10,42120.82
 Dow Jones & Company,United Kingdom,1,2026-10-14,2026-10-14,55887.95020000001
 Downtown Seattle Association,United States,3,2026-10-12,2026-10-12,70194.63666666667
 Drw,United States,2,2026-10-06,2026-10-12,123794.94
+DuPont,United States,1,2026-12-18,2026-12-18,119322.9
 Duvo,United Kingdom,2,2026-09-03,2026-09-27,76680.33305
 "Dynamic Business Intelligence Resources, LLC",United States,1,2026-12-05,2026-12-05,78549.96
 Dynanet Corporation,United States,1,2026-09-17,2026-09-17,124784.73
@@ -1069,7 +1078,7 @@ Ernest Gordon Recruitment,United Kingdom,1,2026-09-19,2026-09-19,82550.0
 Ernst & Young,United States,1,2026-10-12,2026-10-12,156449.9
 Eseye Ltd,United Kingdom,1,2026-09-11,2026-09-11,54724.871499999994
 Essential Consulting,United Kingdom,2,2026-10-26,2026-10-26,198120.0
-Essential Employment,United Kingdom,4,2026-10-10,2026-11-27,68152.96250000001
+Essential Employment,United Kingdom,5,2026-10-10,2026-12-18,66145.41
 Essex County Council,United Kingdom,2,2026-10-30,2026-11-29,56455.94500000001
 Estaff LLC,United States,1,2026-10-01,2026-10-01,112936.78
 Eucalyptus,United Kingdom,2,2026-11-22,2026-11-25,71280.6804
@@ -1116,6 +1125,7 @@ FDJ UNITED,United Kingdom,2,2026-09-20,2026-10-23,66132.26550000001
 FDM Group,United Kingdom,3,2026-11-16,2026-12-06,59339.38686666667
 FDM Group Ltd,United Kingdom,1,2026-11-16,2026-11-16,68222.2537
 FLTalent,United Kingdom,2,2026-10-19,2026-11-30,38396.976800000004
+FM Conway,United Kingdom,1,2026-12-17,2026-12-17,60569.71630000001
 FM Talent Source,United States,1,2026-06-19,2026-06-19,85000.0
 FMG,United Kingdom,1,2026-11-11,2026-11-11,44623.99
 FSA,United States,1,2026-10-08,2026-10-08,96526.0
@@ -1249,7 +1259,7 @@ GeorgiaTEK Systems Inc.,United States,1,2026-10-07,2026-10-07,82823.94
 Gilchrist Recruitment Partnership,United Kingdom,1,2026-10-02,2026-10-02,76200.0
 GitHub,United States,1,2026-11-06,2026-11-06,106331.41
 Gleaners Food Bank Of I,United States,2,2026-10-12,2026-10-12,59200.17
-Gleeson Recruitment Group,United Kingdom,6,2026-11-09,2026-12-16,67945.0
+Gleeson Recruitment Group,United Kingdom,7,2026-11-09,2026-12-17,67310.0
 Global Ardour Recycling,United Kingdom,1,2026-10-13,2026-10-13,50800.0
 Global Banking School,United Kingdom,1,2026-12-09,2026-12-09,73.66
 Global Expat Pay,United Kingdom,1,2026-11-22,2026-11-22,48641.7112
@@ -1298,7 +1308,7 @@ HARRIS & HARRIS,United States,1,2025-07-31,2025-07-31,37440.0
 HAYS,United Kingdom,1,2026-10-26,2026-10-26,67310.0
 HAYS,United States,1,2026-12-14,2026-12-14,92347.8
 HBK,United Kingdom,1,2026-09-24,2026-09-24,60440.3414
-HCA Healthcare,United States,13,2026-10-01,2026-11-28,131804.75461538462
+HCA Healthcare,United States,14,2026-10-01,2026-12-17,129824.70214285715
 HCH ENTERPRISES LLC,United States,2,2026-10-06,2026-10-06,91228.65
 HCLTech,United States,2,2026-10-01,2026-10-06,108656.45999999999
 HCM Staffing and Consulting,United States,1,2026-10-09,2026-10-09,154741.25
@@ -1315,7 +1325,7 @@ HSL Compliance Ltd,United Kingdom,1,2026-09-28,2026-09-28,33020.0
 HTC Global Services,United States,1,2026-11-05,2026-11-05,68228.27
 HTC Global Services Inc,United States,1,2026-11-02,2026-11-02,60515.31
 HTH Communications,United States,1,2026-10-12,2026-10-12,59130.38
-HULL COLLEGE GROUP,United Kingdom,1,2026-10-14,2026-10-14,43944.54
+HULL COLLEGE GROUP,United Kingdom,2,2026-10-14,2026-12-17,43944.54
 Hackajob Ltd,United Kingdom,43,2026-09-22,2026-11-23,78923.94059767442
 Halfords,United Kingdom,2,2026-10-01,2026-10-05,58460.297099999996
 Halfords Careers,United Kingdom,2,2026-09-19,2026-10-07,61239.0444
@@ -1524,7 +1534,7 @@ Innovate UK,United Kingdom,3,2026-10-02,2026-10-02,74408.03
 "Innovative Information Technologies, Inc",United States,1,2026-10-23,2026-10-23,96421.95
 Innovative Technologies Corporation,United States,1,2026-10-07,2026-10-07,102393.08
 Innovee Consulting LLC,United States,1,2026-10-20,2026-10-20,67933.05
-Insight Global,United States,36,2026-10-03,2026-12-11,86277.88555555555
+Insight Global,United States,38,2026-10-03,2026-12-17,85194.66289473684
 Insight Select,United Kingdom,1,2026-09-17,2026-09-17,58115.200000000004
 InstantServe LLC,United States,3,2026-10-18,2026-10-18,87563.77666666667
 Insure National,United States,2,2026-11-08,2026-11-08,68857.345
@@ -1634,6 +1644,7 @@ Kaiser Permanente,United States,1,2026-09-19,2026-09-19,108503.91
 Kaizen Analytix,United States,2,2026-10-06,2026-10-06,87030.815
 KamisPro,United States,1,2026-10-06,2026-10-06,67483.24
 Kani Solutions,United States,5,2026-10-01,2026-12-10,86054.084
+Kanshe Infotech,United States,1,2026-12-17,2026-12-17,84679.28
 Kanto Corporation,United States,1,2026-10-06,2026-10-06,83788.9
 Katalyst Healthcares & Life Sciences,United States,1,2026-12-04,2026-12-04,65786.6
 Kaygen Inc,United States,1,2026-10-15,2026-10-15,150886.05
@@ -1649,7 +1660,7 @@ Kewadin Casinos,United States,2,2026-09-25,2026-10-06,54719.065
 Keyloop,United Kingdom,2,2026-10-03,2026-10-03,75302.40845
 Keypixel Software Solutions,United States,1,2026-10-28,2026-10-28,76189.01
 Kforce Federal Solutions,United States,4,2026-06-17,2026-10-30,112430.2525
-Kforce Technology Staffing,United States,35,2026-09-28,2026-12-16,120791.07771428571
+Kforce Technology Staffing,United States,36,2026-09-28,2026-12-17,121199.85194444444
 Kforcetech Solutions Inc,United States,1,2026-12-08,2026-12-08,69609.39
 Ki,United Kingdom,1,2026-11-03,2026-11-03,72293.41649999999
 Kier Group,United Kingdom,1,2026-10-14,2026-10-14,59898.432400000005
@@ -1669,6 +1680,7 @@ Koniag Government Services,United States,3,2026-09-30,2026-11-20,91753.220000000
 Kpler,United Kingdom,5,2026-05-14,2026-12-12,68272.28408
 Kraken,United Kingdom,1,2026-09-27,2026-09-27,66626.8162
 Kreston Reeves,United Kingdom,1,2026-10-03,2026-10-03,37784.532
+Kroll Bond Rating Agency,United Kingdom,1,2026-12-17,2026-12-17,114300.0
 Kroo,United Kingdom,2,2026-12-05,2026-12-05,37389.2191
 Kroo Bank Ltd,United Kingdom,2,2026-11-30,2026-11-30,33644.0399
 Kuehne+Nagel,United States,1,2026-11-22,2026-11-22,105868.09
@@ -1678,6 +1690,7 @@ Kyndryl,United States,1,2026-09-13,2026-09-13,89932.41
 L&Q,United Kingdom,1,2026-10-13,2026-10-13,91750.80709999999
 L&T Technology Services,United States,1,2026-10-06,2026-10-06,119361.83
 LA International Computer Consultants Ltd,United Kingdom,1,2026-11-06,2026-11-06,635.0
+LANCESOFT LTD,United Kingdom,1,2026-12-18,2026-12-18,82951.955
 LBA Logistics | LBA Properties,United States,1,2026-10-12,2026-10-12,97962.32
 LE05 Public Consulting Group LLC,United Kingdom,1,2026-11-25,2026-11-25,95250.0
 LHH,United States,3,2026-10-06,2026-10-18,71269.66666666667
@@ -1746,13 +1759,14 @@ Lockheed Martin,United States,10,2026-09-04,2026-11-12,146618.13900000002
 Loewertus AG,United Kingdom,1,2026-09-26,2026-09-26,152400.0
 Logic,United States,1,2026-10-28,2026-10-28,155781.28
 Logix Guru,United States,1,2026-11-05,2026-11-05,78335.26
+London Borough of Bexley,United Kingdom,1,2026-12-18,2026-12-18,58525.41
 London Borough of Camden,United Kingdom,1,2026-11-06,2026-11-06,66300.35
 London Borough of Ealing,United Kingdom,2,2026-10-13,2026-10-20,398.78
 London Borough of Richmond upon Thames and London Borough of Wandsworth,United Kingdom,1,2026-10-16,2026-10-16,76198.73
 London City Lionesses,United Kingdom,1,2026-11-22,2026-11-22,61525.2008
 London Gatwick Airport,United Kingdom,2,2026-11-20,2026-11-23,372.745
 London Health Sciences Centre,United Kingdom,4,2026-10-14,2026-10-24,2237.74
-London Stock Exchange Group,United Kingdom,2,2026-08-27,2026-08-28,65093.5071
+London Stock Exchange Group,United Kingdom,4,2026-08-27,2026-12-18,53066.241975
 London Stock Exchange Group,United States,1,2026-10-15,2026-10-15,91237.28
 Londons Professional Accountants,United Kingdom,3,2026-10-27,2026-12-09,49277.0541
 Lone Star Circle of Care,United States,2,2026-10-07,2026-10-07,111239.29000000001
@@ -1799,7 +1813,7 @@ MAG Manchester Airports Group,United Kingdom,3,2026-09-08,2026-12-04,79380.97323
 "MAI WEALTH MANAGEMENT, INC.",United States,2,2026-10-07,2026-11-04,86681.715
 MANTECH,United States,6,2026-07-07,2026-10-09,97123.98833333334
 MAPMG Careers,United States,1,2026-11-14,2026-11-14,88189.0
-MASS,United Kingdom,8,2026-08-18,2026-12-16,68103.75
+MASS,United Kingdom,10,2026-08-18,2026-12-18,65225.36993
 MASS Consultants,United Kingdom,4,2026-10-12,2026-12-16,63430.819925
 MBMS,United States,1,2026-11-15,2026-11-15,50584.13
 MCKESSON,United States,4,2026-10-06,2026-10-12,120140.88500000001
@@ -1841,6 +1855,7 @@ Made Tech,United Kingdom,5,2026-07-30,2026-10-02,81280.0
 "Madison-Davis, LLC",United States,1,2026-10-06,2026-10-06,100930.87
 Mahantech Corporation,United States,1,2026-10-08,2026-10-08,67133.02
 Mai Placement,United States,2,2026-10-12,2026-10-12,96773.05
+Makers,United Kingdom,1,2026-12-18,2026-12-18,82550.0
 Malaria Consortium,United Kingdom,1,2026-10-07,2026-10-07,81224.09460000001
 Malvern College,United Kingdom,2,2026-10-26,2026-10-26,52164.31655
 ManTech,United States,1,2026-09-17,2026-09-17,78684.16
@@ -2089,7 +2104,7 @@ Nexteer Automotive Corporation,United States,1,2026-10-12,2026-10-12,52271.89
 Nextens,United States,1,2026-10-13,2026-10-13,106561.45
 Nexus Jobs Limited,United Kingdom,6,2025-12-01,2026-11-27,35168.416666666664
 Nexus Marine,United Kingdom,1,2026-11-12,2026-11-12,88765.50700000001
-Nicholas Associates Graduate Placements,United Kingdom,1,2026-12-16,2026-12-16,38100.0
+Nicholas Associates Graduate Placements,United Kingdom,2,2026-12-16,2026-12-17,38100.0
 Nigel Frank International,United Kingdom,1,2026-10-08,2026-10-08,88900.0
 Nigel Wright Group,United Kingdom,2,2026-10-08,2026-12-15,69850.0
 Ninja Holdings,United Kingdom,2,2026-11-25,2026-11-25,115020.25510000001
@@ -2177,7 +2192,7 @@ Opus People Solutions,United Kingdom,1,2026-12-03,2026-12-03,55543.5389
 Opus Recruitment Solutions,United Kingdom,3,2026-10-06,2026-10-08,139234.33333333334
 Opus Recruitment Solutions Ltd,United Kingdom,2,2026-10-06,2026-11-23,160972.5
 Oracle,United States,143,2026-08-07,2026-11-08,116743.0544055944
-Oracle Corporation,United States,2,2026-09-17,2026-11-07,119862.54000000001
+Oracle Corporation,United States,3,2026-09-17,2026-12-17,117812.57666666666
 Orbis Investments,United Kingdom,1,2026-10-21,2026-10-21,60429.5718
 Orchard Recruitment Ltd,United Kingdom,1,2026-10-15,2026-10-15,63500.0
 Orchard Therapeutics,United Kingdom,1,2026-10-21,2026-10-21,62556.9234
@@ -2198,6 +2213,7 @@ Oxbridge Health,United States,1,2026-10-23,2026-10-23,85000.0
 Oxford Brookes University,United Kingdom,1,2026-11-15,2026-11-15,6.35
 Oxford Health NHS Foundation Trust,United Kingdom,1,2026-10-16,2026-10-16,49584.61
 Oxford Health NHS Trust,United Kingdom,1,2026-10-16,2026-10-16,49584.61
+Oyster Recruitment Ltd,United Kingdom,1,2026-12-16,2026-12-16,76200.0
 P2PSoftTek Inc,United States,1,2026-10-24,2026-10-24,73277.95
 PA Compensation Rating Bureau.,United States,1,2026-10-06,2026-10-06,71504.87
 PA Consulting,United Kingdom,3,2026-11-15,2026-11-16,53.34
@@ -2290,7 +2306,7 @@ PingWind Inc.,United States,2,2026-08-26,2026-10-09,108037.38500000001
 Pinnacle Group,United States,3,2026-10-12,2026-10-12,101387.08333333333
 Pinnacle IT Solutions LLC,United States,1,2026-10-28,2026-10-28,51087.85
 Pinnacle Technical Resources,United States,46,2026-10-06,2026-12-15,119367.75043478262
-Pioneer Consulting Services LLC,United States,5,2026-09-30,2026-11-12,54949.95599999999
+Pioneer Consulting Services LLC,United States,6,2026-09-30,2026-12-17,57240.78
 Pioneering People,United Kingdom,2,2026-10-12,2026-10-12,47625.0
 Piramal Pharma,United Kingdom,1,2026-08-12,2026-08-12,49190.5925
 Pivot Point Solutions,United States,1,2026-10-07,2026-10-07,57061.84
@@ -2306,7 +2322,7 @@ Pldi,United States,1,2024-08-08,2024-08-08,64334.53
 Pleo,United Kingdom,2,2026-12-17,2026-12-17,95665.8234
 Plymouth Rock Assurance,United States,3,2026-10-06,2026-10-18,94877.84000000001
 Poarch Creek Indians Federal Services,United States,2,2026-10-02,2026-11-16,85028.445
-Point72,United Kingdom,5,2025-10-30,2026-12-16,75105.43272000001
+Point72,United Kingdom,6,2025-10-30,2026-12-17,69500.9024
 Polaris Industries,United States,1,2026-10-09,2026-10-09,83652.05
 Policy Expert,United Kingdom,1,2026-10-07,2026-10-07,81957.39259999999
 Polymarket,United States,10,2026-10-06,2026-10-07,133718.424
@@ -2364,10 +2380,11 @@ Prudent Technologies and Consulting,United States,1,2026-11-03,2026-11-03,206809
 Public Health Solutions,United States,2,2026-10-07,2026-11-08,66214.41
 Public Health Wales,United Kingdom,1,2026-11-21,2026-11-21,50331.37
 Public Health Wales NHS Trust,United Kingdom,1,2026-11-21,2026-11-21,50331.37
-Public Storage,United States,6,2026-08-28,2026-11-20,94787.58
+Public Storage,United States,7,2026-08-28,2026-12-17,102350.85142857142
 Puck,United States,2,2026-10-06,2026-10-07,88136.88500000001
 Pulselight,United States,1,2026-10-06,2026-10-06,81981.52
 PuppySpot,United States,1,2026-10-16,2026-10-16,96071.59
+Pure Human Resources,United Kingdom,1,2026-12-17,2026-12-17,35560.0
 Pure Resourcing Solutions,United Kingdom,2,2026-09-21,2026-11-04,57150.0
 Pure Resourcing Solutions Limited,United Kingdom,4,2026-09-21,2026-11-04,57150.0
 Pure Talent,United States,3,2026-10-16,2026-10-18,49769.09
@@ -2397,6 +2414,7 @@ Quattro Consulting LLC,United States,1,2026-10-12,2026-10-12,60099.88
 Quebec solutions inc,United States,4,2026-12-16,2026-12-16,95828.66500000001
 Quest Global,United States,2,2026-11-06,2026-11-06,114393.325
 Quest Industrial LLC,United Kingdom,1,2026-11-25,2026-11-25,61582.7826
+Quick Release,United Kingdom,5,2026-12-18,2026-12-18,53340.0
 Quilter,United Kingdom,2,2026-10-01,2026-10-02,82435.3825
 Quorum Health Corporate,United States,1,2026-11-26,2026-11-26,89918.0
 R3vamp Limited,United Kingdom,1,2026-10-12,2026-10-12,81675.6304
@@ -2426,7 +2444,7 @@ RVO Health,United States,3,2026-08-08,2026-11-20,91740.77666666667
 RWJBarnabas Health,United States,1,2026-10-28,2026-10-28,71713.7
 RWJBarnabas Health Corporate Services,United States,1,2026-10-28,2026-10-28,82791.88
 RWS,United Kingdom,1,2026-12-16,2026-12-16,29318.2421
-Raas Infotek LLC,United States,5,2026-11-03,2026-11-23,113599.378
+Raas Infotek LLC,United States,6,2026-11-03,2026-12-17,107928.59833333333
 Rac Wa,United Kingdom,1,2026-11-25,2026-11-25,65708.1236
 Rackner,United Kingdom,1,2026-11-25,2026-11-25,48779.544299999994
 Rackner,United States,1,2026-10-12,2026-10-12,110472.42
@@ -2518,7 +2536,7 @@ Rivian,United States,1,2026-11-02,2026-11-02,68894.61
 "Rividium, Inc",United States,1,2026-09-14,2026-09-14,84780.94
 Roadshow Concepts,United States,2,2026-10-07,2026-10-07,66953.025
 Robert Half,United Kingdom,14,2026-09-21,2026-12-04,81344.05970714286
-Robert Half,United States,108,2026-08-20,2026-12-16,81105.09175925926
+Robert Half,United States,111,2026-08-20,2026-12-17,81097.72027027026
 Robert Half Government,United States,1,2026-10-13,2026-10-13,115119.12
 Robert Half Limited,United Kingdom,1,2026-09-04,2026-09-04,76279.0448
 Robert Walters,United Kingdom,3,2026-09-23,2026-10-21,108637.02343333334
@@ -2614,7 +2632,7 @@ Sage,United Kingdom,5,2026-10-02,2026-10-22,83251.90106
 Sagetap,United States,1,2026-09-11,2026-09-11,110000.0
 Sahi Softtech,United States,1,2026-12-04,2026-12-04,72697.15
 Saicon Consultants Inc.,United States,1,2026-11-09,2026-11-09,92105.58
-Sainsbury's,United Kingdom,14,2026-10-10,2026-12-05,58349.837035714285
+Sainsbury's,United Kingdom,16,2026-10-10,2026-12-18,57528.0932875
 Salary Finance,United Kingdom,1,2026-08-26,2026-08-26,76561.315
 Salient,United States,1,2026-10-06,2026-10-06,72533.92
 Salmon Group,United States,1,2026-10-07,2026-10-07,92985.15
@@ -2648,11 +2666,11 @@ Searchability NS&D,United Kingdom,8,2026-10-02,2026-10-30,76200.0
 SeatGeek,United Kingdom,2,2026-11-25,2026-11-25,66040.2286
 SeatGeek,United States,3,2026-10-03,2026-10-18,150031.47666666665
 Seattle Children's,United States,3,2026-09-06,2026-10-11,118484.33333333333
-Sedgwick,United States,4,2026-12-17,2026-12-17,78949.79
+Sedgwick,United States,61,2026-12-17,2026-12-17,73084.59360655738
 Seismic Recruitment,United Kingdom,2,2026-10-26,2026-10-26,67782.44
-Selby Jennings,United Kingdom,1,2026-10-28,2026-10-28,67628.6811
+Selby Jennings,United Kingdom,2,2026-10-28,2026-12-17,69959.3597
 Selby Jennings,United States,3,2026-10-07,2026-11-03,118892.22000000002
-Selby Jennings London,United Kingdom,2,2026-10-29,2026-12-03,82824.5486
+Selby Jennings London,United Kingdom,3,2026-10-29,2026-12-17,79402.46586666665
 Selby Town PCN,United Kingdom,1,2026-12-15,2026-12-15,40252.9675
 Self-Help Enterprises,United States,1,2026-10-06,2026-10-06,75763.12
 Sellick Partnership,United Kingdom,2,2026-12-14,2026-12-14,53242.21
@@ -2752,6 +2770,7 @@ South Lanarkshire,United Kingdom,1,2026-10-16,2026-10-16,63500.0
 South Lanarkshire Council,United Kingdom,1,2026-10-17,2026-10-17,10962.64
 South Shore Health,United States,1,2026-10-07,2026-10-07,74070.84
 South Staffs Water,United Kingdom,1,2026-10-14,2026-10-14,57150.0
+South West Water,United Kingdom,2,2026-12-17,2026-12-17,40640.0
 Southampton City Council,United Kingdom,1,2026-09-30,2026-09-30,81687.9367
 Southampton FC,United Kingdom,1,2026-10-12,2026-10-12,39606.956600000005
 Southampton Football Club,United Kingdom,1,2026-10-09,2026-10-09,43404.7011
@@ -2800,6 +2819,7 @@ Stantec UK Careers,United Kingdom,4,2026-05-29,2026-11-06,61174.976075
 Star Pipe Products,United States,1,2026-10-07,2026-10-07,80149.73
 Starbucks,United Kingdom,1,2026-09-04,2026-09-04,58678.41960000001
 Starling,United Kingdom,1,2026-12-04,2026-12-04,79320.91070000001
+Starling Bank,United Kingdom,1,2026-12-17,2026-12-17,43946.8514
 Starr,United Kingdom,1,2026-10-06,2026-10-06,107936.72850000001
 Stash Talent Services,United States,5,2026-10-11,2026-11-21,71343.528
 State of Florida,United States,2,2026-10-12,2026-10-12,79760.765
@@ -2874,6 +2894,7 @@ Synthires,United States,2,2026-10-09,2026-10-09,145600.0
 Syntrace,United States,6,2026-10-15,2026-11-04,77766.17833333333
 Syntricate Technologies Inc,United States,1,2026-11-11,2026-11-11,82633.17
 "SysMind, LLC",United States,1,2026-09-25,2026-09-25,116580.69
+System Edge L.L.C.,United States,1,2026-12-17,2026-12-17,120101.52
 System One,United States,42,2026-09-23,2026-12-13,109294.39119047618
 "SystemDomain, Inc.",United States,1,2026-10-19,2026-10-19,74794.23
 Systemart LLC,United States,2,2026-10-06,2026-10-07,93819.63500000001
@@ -3005,7 +3026,7 @@ The Coca-Cola Company,United Kingdom,1,2026-11-25,2026-11-25,66389.0976
 The Coca-Cola Company,United States,4,2026-11-03,2026-12-04,139420.095
 The Compleat Food Group,United Kingdom,1,2026-11-06,2026-11-06,50800.0
 "The Computer Merchant, Ltd",United States,1,2026-10-12,2026-10-12,71875.15
-The Dean Trust,United Kingdom,1,2026-11-15,2026-11-15,726.44
+The Dean Trust,United Kingdom,2,2026-11-15,2026-12-18,24215.725000000002
 The Evolvers Group,United States,1,2026-11-13,2026-11-13,106043.2
 The Fountain Group LLC,United States,1,2026-11-30,2026-11-30,56103.73
 The GARRETT GROUP,United States,2,2026-09-28,2026-11-09,99721.59
@@ -3086,7 +3107,7 @@ Toyota Material Handling North America,United States,1,2026-08-28,2026-08-28,764
 Tozer Group,United Kingdom,1,2026-10-27,2026-10-27,39370.0
 Trade Nation,United Kingdom,2,2026-10-08,2026-10-08,119246.36425000001
 Tradeweb,United Kingdom,1,2026-10-27,2026-10-27,91861.8305
-Trainline,United Kingdom,5,2026-09-23,2026-12-10,60288.79992
+Trainline,United Kingdom,6,2026-09-23,2026-12-17,50252.7316
 Trane Technologies,United States,1,2026-09-11,2026-09-11,127346.66
 Trans Union LLC,United States,5,2026-08-25,2026-10-06,98747.536
 TransTech Group,United States,3,2026-10-06,2026-10-07,63889.40333333334
@@ -3140,7 +3161,7 @@ UBA America,United States,1,2026-10-11,2026-10-11,92548.55
 UBC,United Kingdom,1,2026-11-25,2026-11-25,54106.2926
 UCB,United Kingdom,3,2026-09-24,2026-10-06,84315.16453333333
 UCSF,United States,1,2026-10-13,2026-10-13,106152.68
-UIC Government Services and the Bowhead Family of Companies,United States,1,2026-12-02,2026-12-02,113724.9
+UIC Government Services and the Bowhead Family of Companies,United States,2,2026-12-02,2026-12-17,145569.24
 UJA Careers,United States,1,2026-08-29,2026-08-29,90000.0
 UK Atomic Energy Authority,United Kingdom,1,2026-12-03,2026-12-03,49708.816000000006
 UK Biobank,United Kingdom,3,2026-11-24,2026-12-01,64610.932499999995
@@ -3155,6 +3176,7 @@ US101 Guidehouse Inc.,United Kingdom,3,2026-11-25,2026-11-25,167120.14243333333
 US101 Guidehouse Inc.,United States,1,2026-11-12,2026-11-12,180669.3
 USAC,United States,1,2026-11-25,2026-11-25,61910.22
 USALCO,United States,1,2026-10-06,2026-10-06,81161.97
+"USG, Inc.",United States,1,2026-12-17,2026-12-17,94350.16
 USfalcon,United States,1,2026-08-22,2026-08-22,114640.36
 UT Austin,United Kingdom,1,2026-11-27,2026-11-27,63878.84100000001
 Uline,United States,1,2026-10-09,2026-10-09,56802.91
@@ -3220,7 +3242,7 @@ VSolvit,United States,1,2026-10-06,2026-10-06,98905.37
 VTG,United States,2,2026-10-30,2026-10-30,89359.06
 VTechys LLC,United States,1,2026-10-12,2026-10-12,101584.81
 Vaerdi Recruitment Limited,United Kingdom,1,2026-10-28,2026-10-28,63500.0
-Valeo Foods,United Kingdom,4,2026-10-20,2026-12-04,55713.8078
+Valeo Foods,United Kingdom,5,2026-10-20,2026-12-17,57564.16224
 Vali Incorporated,United States,2,2026-10-06,2026-10-07,77040.63500000001
 Valkyrie Enterprises,United States,2,2026-08-28,2026-09-12,87940.89499999999
 "Valmont Industries, Inc.",United States,1,2026-10-28,2026-10-28,45349.68
@@ -3320,6 +3342,7 @@ Watermark Risk Management International,United States,1,2026-10-06,2026-10-06,13
 Watershed,United Kingdom,1,2026-10-04,2026-10-04,50637.1987
 Watts Water,United States,1,2026-11-01,2026-11-01,117000.0
 Wave3 Solutions,United States,1,2026-10-06,2026-10-06,107659.33
+Wax Recruitment,United Kingdom,1,2026-12-17,2026-12-17,133374.13
 Waystar,United Kingdom,1,2026-11-25,2026-11-25,59784.58960000001
 Waystar,United States,1,2026-11-18,2026-11-18,108551.94
 Waythrough,United Kingdom,1,2026-11-08,2026-11-08,581863.2
