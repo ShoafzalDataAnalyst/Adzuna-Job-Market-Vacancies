@@ -1,32 +1,32 @@
 ﻿skill_name,vacancy_count,company_count
 airflow,3,3
 aws,81,48
-azure,79,57
+azure,81,58
 bigquery,21,17
 dax,44,24
 dbt,27,20
 etl,198,106
-excel,327,183
+excel,329,185
 gcp,16,11
 git,12,12
 hadoop,6,5
 javascript,2,2
 looker,30,23
-machine learning,99,57
+machine learning,102,59
 mongodb,4,4
 mysql,2,1
 nosql,6,5
 postgresql,6,6
-power bi,916,290
+power bi,920,293
 powerpoint,20,7
-python,391,226
+python,394,229
 r programming,1,1
 redshift,2,2
 sas,28,17
-snowflake,132,98
+snowflake,133,99
 spark,38,35
 spss,1,1
-sql,893,488
-statistics,363,169
+sql,900,492
+statistics,365,170
 tableau,624,125
 vba,13,8
