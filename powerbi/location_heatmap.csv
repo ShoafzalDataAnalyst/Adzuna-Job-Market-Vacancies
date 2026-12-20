@@ -170,7 +170,7 @@ United Kingdom,Craigavon,1,1,57150.0
 United Kingdom,Cranfield,1,1,0.0
 United Kingdom,Cranford,1,1,38290.5
 United Kingdom,Crawley,2,2,47694.69125
-United Kingdom,Crewe,6,2,41275.0
+United Kingdom,Crewe,7,2,41728.57142857143
 United Kingdom,Crickhowell,1,1,40603.208099999996
 United Kingdom,Crownhill,4,3,110836.83065
 United Kingdom,Croydon,9,6,64260.49716666667
@@ -347,11 +347,11 @@ United Kingdom,Littleover,2,1,40732.71
 United Kingdom,Liverpool,18,12,75681.00109444445
 United Kingdom,Liverpool Street,3,3,69025.62606666666
 United Kingdom,Livingston,2,1,43744.4896
-United Kingdom,Llanberis,1,1,35099.3202
+United Kingdom,Llanberis,2,1,34627.0199
 United Kingdom,Llandavenny,1,1,42555.4394
 United Kingdom,Llanfabon,1,1,21132.8
 United Kingdom,Lobley Hill,1,1,64785.24
-United Kingdom,London,906,470,80331.15835695365
+United Kingdom,London,907,471,80319.46302833517
 United Kingdom,London Fields,2,2,44306.2614
 United Kingdom,Londonderry,1,1,37943.739199999996
 United Kingdom,Long Lawford,1,1,63471.0694
@@ -393,7 +393,7 @@ United Kingdom,Mynyddislwyn,1,1,38100.0
 United Kingdom,Mytchett,4,3,78090.461675
 United Kingdom,Nantgarw,2,1,63663.83
 United Kingdom,Netherfield,1,1,78948.7753
-United Kingdom,New Ollerton,2,1,60460.93445
+United Kingdom,New Ollerton,3,1,59250.01696666667
 United Kingdom,New York,14,14,66699.86841428572
 United Kingdom,Newark,1,1,38100.0
 United Kingdom,Newcastle Upon Tyne,19,10,73018.22622105264
@@ -423,7 +423,7 @@ United Kingdom,Oldbury,4,1,47111.929525
 United Kingdom,Orbiston,1,1,49550.5486
 United Kingdom,Ormeau,14,6,52979.72367857143
 United Kingdom,Ottershaw,1,1,49530.0
-United Kingdom,Overdale Park,2,2,33655.0
+United Kingdom,Overdale Park,3,2,33655.0
 United Kingdom,Oxford,6,6,61949.21146666667
 United Kingdom,Oxford Circus,8,6,80289.82545
 United Kingdom,Oxfordshire,4,4,74629.292575
@@ -497,7 +497,7 @@ United Kingdom,Snedshill,1,1,50747.93
 United Kingdom,Sneinton,3,3,41137.416666666664
 United Kingdom,Snodland,1,1,40640.0
 United Kingdom,Snowhill,1,1,65861.5142
-United Kingdom,Solihull,2,2,62656.78985
+United Kingdom,Solihull,3,3,63295.76706666666
 United Kingdom,Somers Town,2,1,60897.770000000004
 United Kingdom,Somerset,2,2,71427.6829
 United Kingdom,South East England,1,1,53859.1887
@@ -507,7 +507,7 @@ United Kingdom,South West England,2,2,116854.52244999999
 United Kingdom,South West London,20,8,92425.12883999999
 United Kingdom,South Wimbledon,2,1,82550.0
 United Kingdom,Southampton,10,9,71261.95171000001
-United Kingdom,Southwark,3,2,35622.2173
+United Kingdom,Southwark,4,2,40619.9848
 United Kingdom,Spennymoor,1,1,38101.270000000004
 United Kingdom,Spital Tongues,2,1,68260.52515
 United Kingdom,Spitalfields,5,2,66754.69758000001
@@ -568,7 +568,7 @@ United Kingdom,Tower Bridge,1,1,109303.566
 United Kingdom,Trafford Park,5,2,85812.98814
 United Kingdom,Tram Inn,2,2,42611.04
 United Kingdom,Tyne & Wear,1,1,88900.0
-United Kingdom,UK,751,474,59509.88075986667
+United Kingdom,UK,755,475,59426.83558567639
 United Kingdom,Uphampton,1,1,63500.0
 United Kingdom,Uxbridge,1,1,44450.0
 United Kingdom,Venn,1,1,57150.0
@@ -604,7 +604,7 @@ United Kingdom,West London,4,4,73012.3
 United Kingdom,West Midlands,7,6,56433.340814285715
 United Kingdom,West Sussex,1,1,50800.0
 United Kingdom,West Yorkshire,1,1,99060.0
-United Kingdom,Westbrook,1,1,72288.3873
+United Kingdom,Westbrook,2,1,72288.3873
 United Kingdom,Westerham,1,1,33020.0
 United Kingdom,Westminster,4,4,46037.5
 United Kingdom,Weybridge,2,1,62184.915
@@ -694,7 +694,7 @@ United States,Ashville,1,1,154365.69
 United States,Aspen Hill,3,1,106537.02
 United States,Astoria,1,1,65000.0
 United States,Athens,1,1,40441.38
-United States,Atlanta,85,51,113636.7585882353
+United States,Atlanta,86,51,113577.63279069768
 United States,Auburn,1,1,50020.18
 United States,Auburn Hills,3,3,65823.82333333333
 United States,Audubon,2,2,65606.715
@@ -746,7 +746,7 @@ United States,Bismarck,24,17,98665.60666666667
 United States,Blackhawk Village,1,1,135000.0
 United States,Bladensburg,2,1,81800.0
 United States,Blawenburg,2,1,58322.5
-United States,Bloomfield,10,7,86685.702
+United States,Bloomfield,11,7,88145.70272727273
 United States,Bloomington,5,4,99921.964
 United States,Blue Bell,1,1,76909.62
 United States,Blue Hills,3,3,87954.65333333334
@@ -828,7 +828,7 @@ United States,Chandler,1,1,66139.52
 United States,Chantilly,21,12,96464.7819047619
 United States,Chapel Hill,2,2,114074.645
 United States,Charleston,43,24,88069.60976744187
-United States,Charlotte,110,52,94757.8930909091
+United States,Charlotte,111,52,94915.68315315315
 United States,Charlottesville,2,2,64714.479999999996
 United States,Chattanooga,2,2,62346.08
 United States,Cheektowaga,6,5,86234.89666666667
@@ -957,7 +957,7 @@ United States,Eastside,1,1,83381.72
 United States,Eden Prairie,11,5,89150.3609090909
 United States,Edgewood,27,18,101033.95666666667
 United States,Edina,5,4,93403.068
-United States,Edison,5,4,98804.19200000001
+United States,Edison,6,4,97606.74833333334
 United States,Edisonville,1,1,95000.0
 United States,Effingham,2,1,37571.52
 United States,El Monte,8,1,64929.7
@@ -1001,8 +1001,8 @@ United States,Financial District,9,2,124830.51111111112
 United States,Findlay,7,4,83036.23142857142
 United States,Fish Hawk,1,1,81567.48
 United States,Fitchburg,4,3,92165.9425
-United States,Five Corners,24,13,96821.51541666668
-United States,Five Points,30,20,111328.341
+United States,Five Corners,25,13,98484.0936
+United States,Five Points,31,21,114705.17612903226
 United States,Flatbush,3,3,83495.03666666667
 United States,Florham Park,4,4,84846.86
 United States,Florida,6,5,79932.23
@@ -1032,7 +1032,7 @@ United States,Fort Walton Beach,3,2,85589.35666666667
 United States,Fort Washington,2,1,81800.0
 United States,Fort Wayne,9,5,72149.74222222222
 United States,Fort Worth,31,15,106646.34645161292
-United States,Foster City,10,4,88951.372
+United States,Foster City,11,5,87400.88272727272
 United States,Fountain Valley,1,1,105844.77
 United States,Fountainebleau,9,7,99323.88444444444
 United States,Fox Valley Facility,1,1,127893.25
@@ -1069,9 +1069,9 @@ United States,Goodville,1,1,95000.0
 United States,Goshen,1,1,72000.0
 United States,Gouldsboro,1,1,95000.0
 United States,Gramercy Park and Murray Hill,2,1,96394.0
-United States,Grand Central,98,70,126635.17755102042
+United States,Grand Central,99,71,126495.70080808082
 United States,Grand Prairie,5,2,92000.0
-United States,Grand Rapids,8,6,72736.7475
+United States,Grand Rapids,10,7,72632.071
 United States,Grand Terrace,1,1,124550.64
 United States,Grandview Heights,26,18,125185.97692307692
 United States,Grapevine,5,2,75522.664
@@ -1677,7 +1677,7 @@ United States,Sumpter,4,1,51514.4625
 United States,Sunol,1,1,115000.0
 United States,Sunrise,1,1,65350.95
 United States,Sunset,1,1,60752.44
-United States,Superior,2,1,92294.1
+United States,Superior,3,2,81163.75333333334
 United States,Surprise,1,1,118757.2
 United States,Suwanee,1,1,93832.31
 United States,Sycamore,1,1,73242.52
@@ -1726,10 +1726,10 @@ United States,Tuscola,5,1,57620.924
 United States,Tustin,1,1,68894.61
 United States,Tuxedo,1,1,168724.45
 United States,Tyler,1,1,56378.23
-United States,Tyler Park,2,2,136693.39
+United States,Tyler Park,5,2,152793.04
 United States,Tysons,7,5,91652.62
 United States,Tysons Corner,21,7,118804.93857142857
-United States,US,422,280,87702.18158767773
+United States,US,424,280,87557.38379716981
 United States,Uniontown,1,1,93399.13
 United States,United,1,1,98139.23
 United States,University Park,3,1,91333.33333333333

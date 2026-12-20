@@ -1,8 +1,8 @@
 ﻿category,country,vacancy_count,avg_min_usd,avg_max_usd
-Accounting & Finance Jobs,United Kingdom,266,65028.718601132074,70210.8271564394
+Accounting & Finance Jobs,United Kingdom,267,64964.08985075188,70126.3993973585
 Accounting & Finance Jobs,United States,430,90105.7263255814,91056.14725581395
-Admin Jobs,United Kingdom,70,42530.42475428571,43896.83589714286
-Admin Jobs,United States,63,58701.89380952381,59119.10015873016
+Admin Jobs,United Kingdom,71,42450.144057746475,43797.30997323944
+Admin Jobs,United States,64,58705.03703125,59115.72453125
 Consultancy Jobs,United Kingdom,88,66739.34700340909,68207.6257534091
 Consultancy Jobs,United States,129,114656.43364341086,115394.1080620155
 Creative & Design Jobs,United Kingdom,5,64419.723840000006,72039.72384
@@ -21,14 +21,14 @@ Healthcare & Nursing Jobs,United Kingdom,31,50225.29714193548,56029.55604666667
 Healthcare & Nursing Jobs,United States,86,90990.17220930233,105478.5443023256
 Hospitality & Catering Jobs,United Kingdom,1,889.0,889.0
 Hospitality & Catering Jobs,United States,2,48127.009999999995,48127.009999999995
-IT Jobs,United Kingdom,2837,68004.05346901657,74708.75429484827
-IT Jobs,United States,5247,94854.43114351058,97715.11763102726
+IT Jobs,United Kingdom,2845,67963.10923578207,74653.58576910627
+IT Jobs,United States,5261,94906.2495134005,97759.32345371602
 Legal Jobs,United Kingdom,11,59723.64576363636,59954.55485454546
 Legal Jobs,United States,19,95354.03263157896,99568.76947368421
 Logistics & Warehouse Jobs,United Kingdom,14,59185.96058571428,69654.38915714285
 Logistics & Warehouse Jobs,United States,14,64131.99071428571,64131.99071428571
 Manufacturing Jobs,United States,8,102249.54375,102249.54375
-Other/General Jobs,United Kingdom,3,57837.76003333333,62071.09336666667
+Other/General Jobs,United Kingdom,4,54490.820025,59253.320025
 Other/General Jobs,United States,2,44124.11,44124.11
 "PR, Advertising & Marketing Jobs",United Kingdom,109,68427.75624495413,72074.56707064221
 "PR, Advertising & Marketing Jobs",United States,102,102350.7317647059,102350.7317647059
@@ -40,8 +40,8 @@ Retail Jobs,United Kingdom,12,39784.150174999995,40524.98350833333
 Retail Jobs,United States,98,53194.443673469395,53194.443673469395
 Sales Jobs,United Kingdom,30,57130.63504,62612.80170666667
 Sales Jobs,United States,24,61811.9175,67061.9175
-Scientific & QA Jobs,United Kingdom,61,46567.4162442623,51199.23116229508
-Scientific & QA Jobs,United States,98,87835.06448979593,89410.2787755102
+Scientific & QA Jobs,United Kingdom,62,46623.52572741936,51180.633953225806
+Scientific & QA Jobs,United States,99,87985.67707070707,89544.9801010101
 Social work Jobs,United Kingdom,1,44280.2518,44280.2518
 Social work Jobs,United States,2,68875.07,68875.07
 Teaching Jobs,United Kingdom,30,50232.57881666666,55734.134150000005
