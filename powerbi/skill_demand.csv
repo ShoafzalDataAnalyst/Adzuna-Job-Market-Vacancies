@@ -11,22 +11,22 @@ gcp,16,11
 git,12,12
 hadoop,6,5
 javascript,2,2
-looker,30,23
-machine learning,102,59
+looker,31,24
+machine learning,103,59
 mongodb,4,4
 mysql,2,1
 nosql,6,5
 postgresql,6,6
-power bi,920,293
+power bi,922,295
 powerpoint,20,7
-python,395,229
+python,397,231
 r programming,1,1
 redshift,2,2
-sas,28,17
-snowflake,133,99
+sas,29,18
+snowflake,136,101
 spark,38,35
 spss,1,1
-sql,903,492
+sql,908,495
 statistics,366,170
 tableau,624,125
 vba,13,8
