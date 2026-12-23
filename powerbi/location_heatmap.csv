@@ -17,7 +17,7 @@ United Kingdom,Ashington,1,1,38100.0
 United Kingdom,Ashland,1,1,63500.0
 United Kingdom,Ashmead Green,1,1,50800.0
 United Kingdom,Aston,1,1,51509.93
-United Kingdom,Badgers Dene,1,1,43990.26
+United Kingdom,Badgers Dene,2,2,38505.130000000005
 United Kingdom,Balsall Heath,14,9,48136.64943571429
 United Kingdom,Banbridge,1,1,67141.1789
 United Kingdom,Baneswell,2,1,41347.39
@@ -104,7 +104,7 @@ United Kingdom,Bucks Hill,1,1,82550.0
 United Kingdom,Burbage,1,1,38100.0
 United Kingdom,Burgess Hill,7,3,70737.6919
 United Kingdom,Burn Bridge,1,1,41882.8982
-United Kingdom,Burnley,1,1,82550.0
+United Kingdom,Burnley,2,2,62230.0
 United Kingdom,Burton Green,1,1,47548.8
 United Kingdom,Burton-On-Trent,2,2,37337.06655
 United Kingdom,Bury,1,1,39370.0
@@ -346,14 +346,14 @@ United Kingdom,Little Irchester,2,1,42633.595199999996
 United Kingdom,Little Laver,1,1,50839.217599999996
 United Kingdom,Littlemore,2,2,40732.71
 United Kingdom,Littleover,2,1,40732.71
-United Kingdom,Liverpool,18,12,75681.00109444445
+United Kingdom,Liverpool,19,13,74419.82094736843
 United Kingdom,Liverpool Street,3,3,69025.62606666666
 United Kingdom,Livingston,2,1,43744.4896
 United Kingdom,Llanberis,2,1,34627.0199
 United Kingdom,Llandavenny,1,1,42555.4394
 United Kingdom,Llanfabon,1,1,21132.8
 United Kingdom,Lobley Hill,1,1,64785.24
-United Kingdom,London,921,473,80616.78617090119
+United Kingdom,London,922,474,80597.15590433839
 United Kingdom,London Fields,2,2,44306.2614
 United Kingdom,Londonderry,1,1,37943.739199999996
 United Kingdom,Long Lawford,1,1,63471.0694
@@ -366,7 +366,7 @@ United Kingdom,Maidenhead,4,3,52705.03175
 United Kingdom,Malkins Bank,4,3,46037.5
 United Kingdom,Malvern,2,2,55342.47885
 United Kingdom,Manchester,125,67,61686.5276808
-United Kingdom,Manchester Science Park,6,5,47711.8934
+United Kingdom,Manchester Science Park,7,6,51328.051485714284
 United Kingdom,Maney,3,2,48823.219600000004
 United Kingdom,Manor Park,2,1,79942.11850000001
 United Kingdom,Mansfield Woodhouse,1,1,33020.0
@@ -485,7 +485,7 @@ United Kingdom,Sheepridge,1,1,36677.6
 United Kingdom,Sheffield,9,6,69126.43443333333
 United Kingdom,Shieldfield,1,1,59055.0
 United Kingdom,Shipley,1,1,38072.06
-United Kingdom,Shirebrook,4,1,43513.505175
+United Kingdom,Shirebrook,5,1,43493.865260000006
 United Kingdom,Shiremoor,2,1,46228.0
 United Kingdom,Shortlands,1,1,50800.0
 United Kingdom,Shotover Hill,1,1,40640.0
@@ -530,7 +530,7 @@ United Kingdom,St. Mary Cray,1,1,58150.76
 United Kingdom,St. Mildreds,1,1,37784.532
 United Kingdom,St. Peters,1,1,38100.0
 United Kingdom,Staining,1,1,57435.75
-United Kingdom,Stanley,9,5,52719.11111111111
+United Kingdom,Stanley,10,5,50749.2
 United Kingdom,Staverton,1,1,56513.6411
 United Kingdom,Stenigot,1,1,57150.0
 United Kingdom,Stepney,1,1,76200.0
@@ -548,13 +548,15 @@ United Kingdom,Stratford,8,6,48948.0018625
 United Kingdom,Stratford-Upon-Avon,4,3,37380.90059999999
 United Kingdom,Strood,1,1,44280.2518
 United Kingdom,Suffolk,1,1,32226.25
-United Kingdom,Sunderland,1,1,35560.0
+United Kingdom,Sunderland,2,1,34290.0
 United Kingdom,Surrey,7,4,40105.27375714285
+United Kingdom,Sutton,1,1,61045.5853
+United Kingdom,Sutton Green,1,1,60880.0662
 United Kingdom,Swansea,3,2,50800.0
 United Kingdom,Swillington Common,1,1,0.0
 United Kingdom,Swindon,2,2,101600.0
 United Kingdom,Sydenham,3,2,42534.416666666664
-United Kingdom,Tamworth,1,1,82550.0
+United Kingdom,Tamworth,2,2,69499.52445
 United Kingdom,Tannochside Park,1,1,31750.0
 United Kingdom,Taplow,3,1,57279.61196666667
 United Kingdom,Tarring,1,1,102582.8276
@@ -574,7 +576,7 @@ United Kingdom,Tower Bridge,1,1,109303.566
 United Kingdom,Trafford Park,5,2,85812.98814
 United Kingdom,Tram Inn,2,2,42611.04
 United Kingdom,Tyne & Wear,1,1,88900.0
-United Kingdom,UK,770,486,59230.113281144346
+United Kingdom,UK,775,489,59113.31436356589
 United Kingdom,Uphampton,1,1,63500.0
 United Kingdom,Uxbridge,1,1,44450.0
 United Kingdom,Venn,1,1,57150.0
@@ -607,7 +609,7 @@ United Kingdom,West Hampstead,1,1,55880.0
 United Kingdom,West Harnham,1,1,45173.9
 United Kingdom,West Kensington,1,1,132080.0
 United Kingdom,West London,4,4,73012.3
-United Kingdom,West Midlands,7,6,56433.340814285715
+United Kingdom,West Midlands,8,7,55411.6732125
 United Kingdom,West Sussex,1,1,50800.0
 United Kingdom,West Yorkshire,1,1,99060.0
 United Kingdom,Westbrook,2,1,72288.3873
@@ -700,7 +702,7 @@ United States,Ashville,1,1,154365.69
 United States,Aspen Hill,3,1,106537.02
 United States,Astoria,1,1,65000.0
 United States,Athens,1,1,40441.38
-United States,Atlanta,86,51,113577.63279069768
+United States,Atlanta,87,52,113211.20781609195
 United States,Auburn,1,1,50020.18
 United States,Auburn Hills,3,3,65823.82333333333
 United States,Audubon,2,2,65606.715
@@ -834,7 +836,7 @@ United States,Chandler,1,1,66139.52
 United States,Chantilly,21,12,96464.7819047619
 United States,Chapel Hill,2,2,114074.645
 United States,Charleston,43,24,88069.60976744187
-United States,Charlotte,111,52,94915.68315315315
+United States,Charlotte,112,52,94610.30107142858
 United States,Charlottesville,2,2,64714.479999999996
 United States,Chattanooga,2,2,62346.08
 United States,Cheektowaga,6,5,86234.89666666667
@@ -960,7 +962,7 @@ United States,East Prospect,1,1,95000.0
 United States,East View,1,1,66560.0
 United States,Easton,2,2,86095.275
 United States,Eastside,1,1,83381.72
-United States,Eden Prairie,12,5,89831.96
+United States,Eden Prairie,14,5,83065.28857142858
 United States,Edgewood,27,18,101033.95666666667
 United States,Edina,5,4,93403.068
 United States,Edison,6,4,97606.74833333334
@@ -980,7 +982,7 @@ United States,Ellicott City,1,1,93969.41
 United States,Elm,1,1,95000.0
 United States,Elm Grove,1,1,84503.09
 United States,Elmhurst,1,1,95000.0
-United States,Elsmere,6,6,93316.77666666667
+United States,Elsmere,7,6,96906.34999999999
 United States,Engleside,2,1,81800.0
 United States,Englewood,5,4,105117.74399999999
 United States,Enterprise,3,3,134975.92333333334
@@ -1075,7 +1077,7 @@ United States,Goodville,1,1,95000.0
 United States,Goshen,1,1,72000.0
 United States,Gouldsboro,1,1,95000.0
 United States,Gramercy Park and Murray Hill,2,1,96394.0
-United States,Grand Central,100,72,126376.40310000001
+United States,Grand Central,102,74,126082.89019607844
 United States,Grand Prairie,5,2,92000.0
 United States,Grand Rapids,11,7,73447.46545454545
 United States,Grand Terrace,1,1,124550.64
@@ -1094,7 +1096,7 @@ United States,Greenville,8,4,67868.51375
 United States,Greenwood,1,1,83638.33
 United States,Greenwood Village,1,1,63422.16
 United States,Gregg,1,1,75222.14
-United States,Griffing,1,1,57946.4
+United States,Griffing,2,2,59129.045
 United States,Guadalupe,3,3,101861.34666666666
 United States,Guam,1,1,103588.49
 United States,Guasti,1,1,100000.0
@@ -1139,6 +1141,7 @@ United States,Hollister,2,1,67016.16
 United States,Homewood,1,1,46781.74
 United States,Honolulu,1,1,65090.77
 United States,Hood College,3,3,105141.05333333334
+United States,Hopkins,1,1,82785.48
 United States,Horsham,1,1,74678.34
 United States,Houston,18,13,64370.491111111114
 United States,Howell,1,1,68419.45
@@ -1180,7 +1183,7 @@ United States,Juno Beach,10,6,74515.094
 United States,K-Town,1,1,189317.58
 United States,Kaneohe,1,1,71205.45
 United States,Kansas,4,2,65571.3525
-United States,Kansas City,16,8,85607.411875
+United States,Kansas City,17,8,85338.70882352942
 United States,Katy,1,1,98222.1
 United States,Keller,2,1,48279.774999999994
 United States,Kennydale,1,1,42000.0
@@ -1518,8 +1521,8 @@ United States,Providence,31,20,96253.00225806452
 United States,Provo,7,4,72212.54285714285
 United States,Puerto Rico,5,3,72617.76
 United States,Quantico,1,1,78311.8
-United States,Queens,8,5,74887.65375
-United States,Queensborough,2,2,134967.66
+United States,Queens,9,5,75792.69777777778
+United States,Queensborough,3,3,125670.74333333333
 United States,Quentin,1,1,95000.0
 United States,Quincy,1,1,71875.15
 United States,Quivira,4,3,87460.55
@@ -1596,7 +1599,7 @@ United States,Sandy Springs,1,1,61899.24
 United States,Sansom Park,1,1,85804.2
 United States,Santa Ana,8,7,97735.3575
 United States,Santa Barbara,6,1,63247.14166666666
-United States,Santa Clara,6,5,111577.15166666667
+United States,Santa Clara,7,6,114808.08142857142
 United States,Santa Fe Springs,1,1,130614.87
 United States,Santa Monica,1,1,97200.34
 United States,Saratoga Springs,1,1,56160.0
@@ -1702,7 +1705,7 @@ United States,Temple Hills,5,2,93114.978
 United States,Tennessee,1,1,81759.3
 United States,Teutopolis,4,1,55013.45
 United States,Texas,10,8,82549.601
-United States,Texas City,8,3,73891.15875
+United States,Texas City,9,4,74923.25
 United States,Textile Finance,12,10,126741.28000000001
 United States,The Acreage,1,1,117574.06
 United States,The Colony,8,5,91512.51125
@@ -1736,7 +1739,7 @@ United States,Tyler,1,1,56378.23
 United States,Tyler Park,6,2,151643.80000000002
 United States,Tysons,7,5,91652.62
 United States,Tysons Corner,23,7,121177.38826086957
-United States,US,429,283,87505.79797202797
+United States,US,432,284,87505.88351851852
 United States,Uniontown,1,1,93399.13
 United States,United,1,1,98139.23
 United States,University Park,3,1,91333.33333333333
