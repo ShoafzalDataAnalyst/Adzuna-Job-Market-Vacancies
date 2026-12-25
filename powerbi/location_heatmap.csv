@@ -34,7 +34,7 @@ United Kingdom,Basingstoke,5,4,55879.746
 United Kingdom,Bath,7,4,48979.82874285714
 United Kingdom,Batley Carr,1,1,36057.840000000004
 United Kingdom,Bebside,2,1,40961.31
-United Kingdom,Beddington,8,3,29399.38875
+United Kingdom,Beddington,9,3,28955.01222222222
 United Kingdom,Bedfordshire,1,1,44450.0
 United Kingdom,Beeston,3,2,53857.262533333334
 United Kingdom,Belfast,48,22,61308.054877083334
@@ -95,7 +95,7 @@ United Kingdom,Brighton,6,5,57772.344450000004
 United Kingdom,Bristol,56,39,63260.36256607143
 United Kingdom,Broadbottom,1,1,64235.4824
 United Kingdom,Broadfield,1,1,61680.1789
-United Kingdom,Broadgate,9,5,62772.10514444444
+United Kingdom,Broadgate,11,5,60018.08602727272
 United Kingdom,Bromley,1,1,63500.0
 United Kingdom,Brownhills,1,1,40732.71
 United Kingdom,Brownsover,1,1,53340.0
@@ -116,15 +116,15 @@ United Kingdom,Cambridgeshire,1,1,38100.0
 United Kingdom,Canary Wharf,3,3,69953.74630000001
 United Kingdom,Canterbury,1,1,48052.8376
 United Kingdom,Cardiff,12,7,66506.97370833333
-United Kingdom,Cardiff County,7,4,68614.06684285714
+United Kingdom,Cardiff County,8,5,66312.39595
 United Kingdom,Carleton,2,2,51559.84735
 United Kingdom,Carmarthenshire,1,1,0.0
 United Kingdom,Carr Gate,1,1,69850.0
 United Kingdom,Castle Donington,1,1,44450.0
 United Kingdom,Castleford,1,1,48497.7059
 United Kingdom,Catford,2,1,62721.49
-United Kingdom,Caversham,7,3,56696.131028571435
-United Kingdom,Central London,19,11,79704.81031052631
+United Kingdom,Caversham,8,3,55165.36465
+United Kingdom,Central London,20,11,77116.56979499999
 United Kingdom,Central Park,1,1,57150.0
 United Kingdom,Chadwell Heath,1,1,38100.0
 United Kingdom,Chandler's Ford,1,1,88900.0
@@ -140,7 +140,7 @@ United Kingdom,Chester,5,3,59254.00392
 United Kingdom,Chesterfield,2,1,57095.6948
 United Kingdom,Chichester,2,2,39116.0
 United Kingdom,Chilton Trinity,1,1,39272.21
-United Kingdom,Chiswick,2,1,105459.51095
+United Kingdom,Chiswick,3,1,90743.4939
 United Kingdom,Chorley,1,1,50800.0
 United Kingdom,Christchurch,1,1,35056.2926
 United Kingdom,Church Langley,1,1,58930.83210000001
@@ -212,7 +212,7 @@ United Kingdom,East Midlands,1,1,46949.004400000005
 United Kingdom,Easton,2,2,72383.0023
 United Kingdom,Eastry,1,1,38100.0
 United Kingdom,Eastwick,2,2,39988.89005
-United Kingdom,Eastwood,1,1,33020.0
+United Kingdom,Eastwood,2,1,33020.0
 United Kingdom,Edinburgh,42,24,68987.15050952381
 United Kingdom,Edinburgh City Centre,6,4,67620.15305000001
 United Kingdom,Edinburgh Technopole,3,2,78316.66666666667
@@ -253,6 +253,7 @@ United Kingdom,Golders Green,1,1,45720.0
 United Kingdom,Gosport,2,1,48060.67985
 United Kingdom,Grangetown,5,3,33020.0
 United Kingdom,Grays,1,1,41910.0
+United Kingdom,Greetwell,1,1,32177.99
 United Kingdom,Greywell,1,1,635.0
 United Kingdom,Guildford,6,3,53146.223399999995
 United Kingdom,H M Naval Base,1,1,56827.42
@@ -305,7 +306,7 @@ United Kingdom,Houndstone,1,1,63500.0
 United Kingdom,Hounslow,2,2,71251.3053
 United Kingdom,Hoyland,1,1,63691.1096
 United Kingdom,Hughenden,1,1,72023.0462
-United Kingdom,Hulme,4,3,68761.88305
+United Kingdom,Hulme,5,3,69175.39632
 United Kingdom,Humberstone,2,2,74930.0
 United Kingdom,Hunslet,1,1,57435.75
 United Kingdom,Huntingdon,2,1,34340.8
@@ -331,11 +332,12 @@ United Kingdom,Kirkhamgate,1,1,38100.0
 United Kingdom,Knightsbridge,5,1,46755.95677999999
 United Kingdom,Knowsley,1,1,132080.0
 United Kingdom,Knowsley Park,3,1,56411.770166666676
+United Kingdom,Knutsford,1,1,44669.4814
 United Kingdom,Lancashire,2,1,60325.0
 United Kingdom,Langford,1,1,198120.0
 United Kingdom,Lawrence Hill,1,1,40732.71
 United Kingdom,Leamington Spa,1,1,58818.932400000005
-United Kingdom,Leamouth,7,1,104321.42857142857
+United Kingdom,Leamouth,8,1,104775.0
 United Kingdom,Leatherhead,2,1,17780.0
 United Kingdom,Leeds,43,30,59502.59968604651
 United Kingdom,Leicester,20,8,51950.162800000006
@@ -345,7 +347,7 @@ United Kingdom,Leyland,5,3,62128.4
 United Kingdom,Lichfield,2,1,46355.0
 United Kingdom,Lisburn,2,2,58776.508050000004
 United Kingdom,Little Abington,1,1,50800.0
-United Kingdom,Little Irchester,2,1,42633.595199999996
+United Kingdom,Little Irchester,3,1,42182.73673333333
 United Kingdom,Little Laver,1,1,50839.217599999996
 United Kingdom,Littlemore,2,2,40732.71
 United Kingdom,Littleover,2,1,40732.71
@@ -356,19 +358,19 @@ United Kingdom,Llanberis,2,1,34627.0199
 United Kingdom,Llandavenny,1,1,42555.4394
 United Kingdom,Llanfabon,1,1,21132.8
 United Kingdom,Lobley Hill,1,1,64785.24
-United Kingdom,London,925,475,80540.32944205405
+United Kingdom,London,927,476,80522.32711057174
 United Kingdom,London Fields,2,2,44306.2614
 United Kingdom,Londonderry,1,1,37943.739199999996
 United Kingdom,Long Lawford,1,1,63471.0694
 United Kingdom,Longbenton,1,1,57435.75
 United Kingdom,Lostock Hall,1,1,34328.1
 United Kingdom,Luton,2,2,71978.52
-United Kingdom,Lyme Green,1,1,49530.0
+United Kingdom,Lyme Green,2,1,49530.0
 United Kingdom,Macclesfield,1,1,72173.4904
 United Kingdom,Maidenhead,4,3,52705.03175
 United Kingdom,Malkins Bank,4,3,46037.5
 United Kingdom,Malvern,2,2,55342.47885
-United Kingdom,Manchester,127,68,61099.9463
+United Kingdom,Manchester,129,68,61137.15643488373
 United Kingdom,Manchester Science Park,7,6,51328.051485714284
 United Kingdom,Maney,3,2,48823.219600000004
 United Kingdom,Manor Park,2,1,79942.11850000001
@@ -389,7 +391,7 @@ United Kingdom,Milton,1,1,63602.6795
 United Kingdom,Milton Keynes,9,9,85376.32291111111
 United Kingdom,Minworth Industrial Park,2,1,64053.23105
 United Kingdom,Moffat,1,1,33781.1872
-United Kingdom,Monument,2,1,60107.48075
+United Kingdom,Monument,3,1,54681.119999999995
 United Kingdom,Monxton,1,1,52533.55
 United Kingdom,Moorgate,5,3,51541.82478
 United Kingdom,Mosborough,1,1,89320.5224
@@ -447,6 +449,7 @@ United Kingdom,Pentrich,1,1,54270.6814
 United Kingdom,Peterborough,1,1,67157.5746
 United Kingdom,Petts Wood,2,1,50800.0
 United Kingdom,Pickwick,2,1,55616.84965
+United Kingdom,Pilning,1,1,53340.0
 United Kingdom,Pimlico,2,2,67612.91404999999
 United Kingdom,Plymouth,4,3,40920.079450000005
 United Kingdom,Poole,3,2,49753.80363333334
@@ -487,7 +490,7 @@ United Kingdom,Severalls Industrial Park,2,1,84559.14
 United Kingdom,Shaw,1,1,37804.3567
 United Kingdom,Sheepridge,1,1,36677.6
 United Kingdom,Sheffield,9,6,69126.43443333333
-United Kingdom,Shieldfield,1,1,59055.0
+United Kingdom,Shieldfield,2,1,59055.0
 United Kingdom,Shipley,1,1,38072.06
 United Kingdom,Shirebrook,5,1,43493.865260000006
 United Kingdom,Shiremoor,2,1,46228.0
@@ -539,7 +542,7 @@ United Kingdom,Staverton,1,1,56513.6411
 United Kingdom,Stenigot,1,1,57150.0
 United Kingdom,Stepney,1,1,76200.0
 United Kingdom,Stepps,1,1,61636.3004
-United Kingdom,Stevenage,7,3,58452.22897142857
+United Kingdom,Stevenage,8,3,61745.12035
 United Kingdom,Stirling,1,1,38101.270000000004
 United Kingdom,Stobhill,1,1,88900.0
 United Kingdom,Stockingford,1,1,50800.0
@@ -574,13 +577,14 @@ United Kingdom,The City,40,29,90479.813325
 United Kingdom,Thirsk,1,1,44450.0
 United Kingdom,Thornaby,1,1,92456.0
 United Kingdom,Thorne,1,1,31584.9
-United Kingdom,Tinsley,1,1,35560.0
+United Kingdom,Tilbury,1,1,43088.8267
+United Kingdom,Tinsley,2,1,35560.0
 United Kingdom,Torry,1,1,60611.7279
 United Kingdom,Tower Bridge,1,1,109303.566
-United Kingdom,Trafford Park,5,2,85812.98814
+United Kingdom,Trafford Park,6,2,85269.15678333334
 United Kingdom,Tram Inn,2,2,42611.04
 United Kingdom,Tyne & Wear,1,1,88900.0
-United Kingdom,UK,790,499,59097.03213891001
+United Kingdom,UK,794,502,59061.44014918033
 United Kingdom,Uphampton,1,1,63500.0
 United Kingdom,Uxbridge,1,1,44450.0
 United Kingdom,Venn,1,1,57150.0
@@ -873,7 +877,7 @@ United States,Clinton,6,5,62324.14333333333
 United States,Cloverdale,9,5,74834.33
 United States,Cobbs Lake Preserve,1,1,95000.0
 United States,College Misericordia,1,1,95000.0
-United States,College Park,1,1,60000.0
+United States,College Park,2,1,60000.0
 United States,Collierville,5,2,95649.722
 United States,Colma,1,1,42000.0
 United States,Colorado Springs,6,5,98172.38500000001
@@ -901,7 +905,7 @@ United States,Coyote,1,1,78618.91
 United States,Craley,1,1,95000.0
 United States,Crane,2,1,77314.6
 United States,Cranston,2,1,91228.65
-United States,Crestwood,2,2,66000.0
+United States,Crestwood,4,2,73800.0
 United States,Creve Coeur,5,4,125916.26999999999
 United States,Crystal,45,12,107559.94244444444
 United States,Cupertino,6,5,99127.495
@@ -970,7 +974,7 @@ United States,East Prospect,1,1,95000.0
 United States,East View,1,1,66560.0
 United States,Easton,2,2,86095.275
 United States,Eastside,1,1,83381.72
-United States,Eden Prairie,14,5,83065.28857142858
+United States,Eden Prairie,15,6,84949.74799999999
 United States,Edgewood,27,18,101033.95666666667
 United States,Edina,5,4,93403.068
 United States,Edison,6,4,97606.74833333334
@@ -1030,7 +1034,7 @@ United States,Forest Park,1,1,90000.0
 United States,Forks,4,1,40522.43
 United States,Fort Belvoir,11,8,85041.32909090909
 United States,Fort Bliss,1,1,72783.66
-United States,Fort Bragg,2,2,77930.67
+United States,Fort Bragg,3,2,78191.96666666666
 United States,Fort Collins,6,1,55245.84666666666
 United States,Fort George G Meade,6,3,105872.94833333335
 United States,Fort Huachuca,1,1,61967.82
@@ -1080,7 +1084,7 @@ United States,Glen Echo,3,1,100725.50666666667
 United States,Glendale,39,29,107862.33871794872
 United States,Glenn Dale,2,1,81800.0
 United States,Goldsby,1,1,92568.86
-United States,Goodhope,4,2,97883.505
+United States,Goodhope,5,3,92487.854
 United States,Goodville,1,1,95000.0
 United States,Goshen,1,1,72000.0
 United States,Gouldsboro,1,1,95000.0
@@ -1118,7 +1122,7 @@ United States,Hanover Township,1,1,119455.2
 United States,Hansen Road,1,1,42053.91
 United States,Harahan,2,2,85845.205
 United States,Hartford,5,2,68850.442
-United States,Harvard Square,4,2,77250.955
+United States,Harvard Square,5,2,77904.686
 United States,Harveys Lake,1,1,95000.0
 United States,Hasbrouck Heights,1,1,93881.27
 United States,Haslet,1,1,160237.78
@@ -1126,7 +1130,7 @@ United States,Hathorne,1,1,52363.09
 United States,Havelock,4,3,91673.985
 United States,Hawthorn Woods,1,1,87000.0
 United States,Hayes Valley,17,15,105998.10823529412
-United States,Haymount,4,2,92048.44
+United States,Haymount,5,2,92233.53
 United States,Hebron,1,1,52195.47
 United States,Helena,22,15,105092.065
 United States,Herborn,4,1,50073.91
@@ -1208,7 +1212,7 @@ United States,Kittery,3,2,111828.08
 United States,Knoxville,4,2,59947.735
 United States,Kohrville,1,1,139033.62
 United States,Korn Krest,2,1,95000.0
-United States,La Canada,1,1,85000.0
+United States,La Canada,2,1,85000.0
 United States,La Chute,1,1,62348.14
 United States,La Cienga,25,17,137692.7752
 United States,La Crosse,1,1,55708.97
@@ -1224,7 +1228,7 @@ United States,Lake Oswego,1,1,42000.0
 United States,Lake Sara,4,1,62001.909999999996
 United States,Lake Sherwood,1,1,88859.66
 United States,Lake Spivey,1,1,90000.0
-United States,Lake Swannanoa,1,1,165000.0
+United States,Lake Swannanoa,2,1,165000.0
 United States,Lake Winola,1,1,95000.0
 United States,Lakeland,6,2,59478.09333333333
 United States,Lampeter,1,1,95000.0
@@ -1289,7 +1293,7 @@ United States,Manchester,8,3,59475.33125
 United States,Manhattan,4,3,83234.495
 United States,Manhattanville,1,1,80000.0
 United States,Manor,1,1,69319.83
-United States,Mansfield,4,2,82000.0
+United States,Mansfield,5,2,75600.0
 United States,Maple Grove,2,2,122664.87
 United States,Marietta,1,1,95000.0
 United States,Marigold,1,1,133827.0
@@ -1372,7 +1376,7 @@ United States,Mount Berry,1,1,90000.0
 United States,Mount Eden,1,1,74425.45
 United States,Mount Gretna,1,1,95000.0
 United States,Mount Joy,1,1,95000.0
-United States,Mount Rainier,36,21,97965.29388888889
+United States,Mount Rainier,40,22,98081.512
 United States,Mount Weather,1,1,109954.34
 United States,Mountain View,6,4,159384.87
 United States,Mountville,1,1,95000.0
@@ -1499,7 +1503,7 @@ United States,Philomath,1,1,96469.86
 United States,Phoenix,74,54,83399.66918918918
 United States,Pico Heights,4,4,91757.1175
 United States,Pierre,22,16,152068.0790909091
-United States,Pimmit,74,29,106689.35
+United States,Pimmit,76,30,106205.54131578947
 United States,Pine,2,1,51774.42
 United States,Pine Lake,1,1,90000.0
 United States,Pinellas Park,1,1,94287.82
@@ -1608,7 +1612,7 @@ United States,Sandy Hook,1,1,104770.48
 United States,Sandy Plains,4,3,85439.9125
 United States,Sandy Springs,1,1,61899.24
 United States,Sansom Park,1,1,85804.2
-United States,Santa Ana,10,8,97661.988
+United States,Santa Ana,11,8,96965.44363636362
 United States,Santa Barbara,6,1,63247.14166666666
 United States,Santa Clara,7,6,114808.08142857142
 United States,Santa Fe Springs,1,1,130614.87
@@ -1642,7 +1646,7 @@ United States,Sierra,1,1,76156.9
 United States,Sigel,4,1,54845.555
 United States,Silver Lane,1,1,75662.46
 United States,Silver Spring,5,5,77882.188
-United States,Simpsonville,2,2,89270.94
+United States,Simpsonville,3,2,84513.96
 United States,Sioux Falls,6,6,118121.87
 United States,Skillman,3,2,60302.456666666665
 United States,Smithfield,1,1,79040.0
@@ -1680,7 +1684,7 @@ United States,Stafford,2,1,83803.85
 United States,Stamford,20,8,73847.696
 United States,Stanford,5,2,127889.246
 United States,Star,1,1,107671.95
-United States,State Farm,30,23,114895.91266666666
+United States,State Farm,34,24,113661.49794117648
 United States,State House,28,19,122366.37535714285
 United States,Sterling,1,1,125272.18
 United States,Stewardson,2,1,52132.675
@@ -1733,7 +1737,7 @@ United States,Trade,20,10,112154.643
 United States,Trammells,18,14,91108.55055555556
 United States,Travelers Rest,2,1,95280.475
 United States,Trenton,27,21,106881.84333333334
-United States,Triana,14,13,65339.53642857143
+United States,Triana,15,14,64345.361999999994
 United States,Triangle,3,2,137979.05
 United States,Troy,3,3,75023.25333333334
 United States,Tuckahoe,2,2,90954.275
@@ -1750,7 +1754,7 @@ United States,Tyler,1,1,56378.23
 United States,Tyler Park,6,2,151643.80000000002
 United States,Tysons,7,5,91652.62
 United States,Tysons Corner,23,7,121177.38826086957
-United States,US,435,286,87551.38972413793
+United States,US,436,286,87508.86846330274
 United States,Uniontown,1,1,93399.13
 United States,United,1,1,98139.23
 United States,University Park,3,1,91333.33333333333
@@ -1789,7 +1793,7 @@ United States,Walnut Creek,1,1,86891.59
 United States,Warner Robins,3,2,97845.26000000001
 United States,Warren,10,3,94014.597
 United States,Warroad,1,1,135000.0
-United States,Washington,66,48,92700.04742424242
+United States,Washington,67,49,93218.82582089552
 United States,Washington Grove,3,1,97149.90333333334
 United States,"Washington, D.C.",94,56,105791.7344680851
 United States,Watkins,2,2,79401.7
@@ -1847,7 +1851,7 @@ United States,Witmer,1,1,95000.0
 United States,Woburn,1,1,61110.22
 United States,Woodbridge,4,2,94992.96
 United States,Woodridge,1,1,87000.0
-United States,Wooster,5,1,119393.938
+United States,Wooster,6,1,118878.68333333333
 United States,Worcester,1,1,63441.15
 United States,Wpafb,2,2,91093.44
 United States,Wright-Patterson Air Force Base,2,1,75805.41500000001
