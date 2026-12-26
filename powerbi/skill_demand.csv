@@ -3,10 +3,10 @@ airflow,3,3
 aws,82,49
 azure,83,58
 bigquery,22,17
-dax,44,24
-dbt,28,20
-etl,202,110
-excel,347,192
+dax,45,25
+dbt,29,21
+etl,205,113
+excel,354,195
 gcp,17,11
 git,12,12
 hadoop,6,5
@@ -17,16 +17,16 @@ mongodb,4,4
 mysql,3,2
 nosql,6,5
 postgresql,6,6
-power bi,947,307
+power bi,952,311
 powerpoint,20,7
-python,407,236
+python,414,241
 r programming,1,1
 redshift,2,2
-sas,29,18
-snowflake,139,103
+sas,31,20
+snowflake,142,106
 spark,39,36
 spss,1,1
-sql,949,515
-statistics,378,175
-tableau,626,126
+sql,964,525
+statistics,380,176
+tableau,634,130
 vba,13,8
