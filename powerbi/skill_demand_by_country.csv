@@ -23,7 +23,7 @@ United Kingdom,r programming,1
 United Kingdom,sas,7
 United Kingdom,snowflake,55
 United Kingdom,spark,12
-United Kingdom,sql,321
+United Kingdom,sql,322
 United Kingdom,statistics,94
 United Kingdom,tableau,76
 United Kingdom,vba,7
@@ -33,7 +33,7 @@ United States,bigquery,11
 United States,dax,9
 United States,dbt,12
 United States,etl,172
-United States,excel,194
+United States,excel,195
 United States,gcp,5
 United States,git,10
 United States,hadoop,4
@@ -43,15 +43,15 @@ United States,machine learning,59
 United States,mongodb,3
 United States,nosql,6
 United States,postgresql,5
-United States,power bi,666
+United States,power bi,667
 United States,powerpoint,18
-United States,python,255
+United States,python,257
 United States,redshift,2
-United States,sas,24
+United States,sas,71
 United States,snowflake,87
 United States,spark,27
 United States,spss,1
-United States,sql,652
+United States,sql,658
 United States,statistics,290
-United States,tableau,560
+United States,tableau,561
 United States,vba,6
