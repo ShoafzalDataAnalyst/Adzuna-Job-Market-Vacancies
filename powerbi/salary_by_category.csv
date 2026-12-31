@@ -1,18 +1,18 @@
 ﻿category,country,vacancy_count,avg_min_usd,avg_max_usd
-Accounting & Finance Jobs,United Kingdom,281,65673.03236607143,71118.64237455197
-Accounting & Finance Jobs,United States,476,91879.58909663865,92906.22985294116
+Accounting & Finance Jobs,United Kingdom,285,65421.18051549297,70837.32546431095
+Accounting & Finance Jobs,United States,492,92325.08575203252,93489.47802845528
 Admin Jobs,United Kingdom,76,41717.8571881579,43166.86034605263
-Admin Jobs,United States,66,59119.46878787879,59517.71121212121
+Admin Jobs,United States,69,59981.106231884056,60362.03376811594
 Consultancy Jobs,United Kingdom,91,66215.24325274726,67635.11720879121
-Consultancy Jobs,United States,141,112103.18439716312,112778.0780141844
+Consultancy Jobs,United States,142,112095.3023943662,112765.44323943662
 Creative & Design Jobs,United Kingdom,5,64419.723840000006,72039.72384
 Creative & Design Jobs,United States,4,59414.91,59414.91
 Customer Services Jobs,United Kingdom,9,42530.722377777776,43659.61126666667
 Customer Services Jobs,United States,5,82686.958,82686.958
 "Energy, Oil & Gas Jobs",United Kingdom,13,59522.36683846154,60596.98222307693
-"Energy, Oil & Gas Jobs",United States,98,88545.68193877551,89272.2125510204
+"Energy, Oil & Gas Jobs",United States,100,89475.0153,90337.0153
 Engineering Jobs,United Kingdom,75,71951.69675333334,79366.66795333334
-Engineering Jobs,United States,120,100045.77308333333,103007.27308333333
+Engineering Jobs,United States,127,99876.48527559056,102832.23330708662
 Graduate Jobs,United Kingdom,64,43213.3091234375,44855.6969359375
 Graduate Jobs,United States,3,71185.92,71185.92
 HR & Recruitment Jobs,United Kingdom,32,59132.5319125,62713.17785
@@ -21,8 +21,8 @@ Healthcare & Nursing Jobs,United Kingdom,32,49947.86254375,55845.74359354839
 Healthcare & Nursing Jobs,United States,86,90990.17220930233,105478.5443023256
 Hospitality & Catering Jobs,United Kingdom,1,889.0,889.0
 Hospitality & Catering Jobs,United States,2,48127.009999999995,48127.009999999995
-IT Jobs,United Kingdom,2990,67642.85614765887,74303.32258168732
-IT Jobs,United States,5534,95072.54402240695,97909.17033249006
+IT Jobs,United Kingdom,2995,67594.75881482472,74247.0199433155
+IT Jobs,United States,5637,95060.90213411389,98080.56986517653
 Legal Jobs,United Kingdom,11,59723.64576363636,59954.55485454546
 Legal Jobs,United States,19,95354.03263157896,99568.76947368421
 Logistics & Warehouse Jobs,United Kingdom,15,58330.13056666667,68100.6639
@@ -31,7 +31,7 @@ Manufacturing Jobs,United Kingdom,1,44669.4814,44669.4814
 Manufacturing Jobs,United States,9,102525.93,102525.93
 Other/General Jobs,United Kingdom,7,51094.75429999999,55630.46858571428
 Other/General Jobs,United States,2,44124.11,44124.11
-"PR, Advertising & Marketing Jobs",United Kingdom,118,68388.2877957627,71896.86728728813
+"PR, Advertising & Marketing Jobs",United Kingdom,119,68431.23849663866,71910.33412689075
 "PR, Advertising & Marketing Jobs",United States,105,101879.0142857143,101879.0142857143
 Part time Jobs,United Kingdom,4,32557.72,42509.75750000001
 Part time Jobs,United States,1,54382.99,54382.99
@@ -40,9 +40,9 @@ Property Jobs,United States,1,63884.48,63884.48
 Retail Jobs,United Kingdom,13,39678.09809230769,40361.94424615385
 Retail Jobs,United States,98,53194.443673469395,53194.443673469395
 Sales Jobs,United Kingdom,30,57130.63504,62612.80170666667
-Sales Jobs,United States,73,44597.89068493151,46323.91808219178
+Sales Jobs,United States,76,45861.186842105264,48176.97631578948
 Scientific & QA Jobs,United Kingdom,65,48033.53223230769,53298.71777076923
-Scientific & QA Jobs,United States,100,88297.18,89840.89
+Scientific & QA Jobs,United States,107,87486.93186915889,89665.36177570095
 Social work Jobs,United Kingdom,1,44280.2518,44280.2518
 Social work Jobs,United States,2,68875.07,68875.07
 Teaching Jobs,United Kingdom,31,48612.17304838709,54170.92208064516
