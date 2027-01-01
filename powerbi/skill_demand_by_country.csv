@@ -1,12 +1,12 @@
 ﻿country,skill_name,vacancy_count
 United Kingdom,airflow,3
-United Kingdom,aws,36
+United Kingdom,aws,38
 United Kingdom,azure,45
 United Kingdom,bigquery,11
 United Kingdom,dax,37
 United Kingdom,dbt,17
 United Kingdom,etl,35
-United Kingdom,excel,166
+United Kingdom,excel,168
 United Kingdom,gcp,12
 United Kingdom,git,2
 United Kingdom,hadoop,2
@@ -16,16 +16,16 @@ United Kingdom,machine learning,46
 United Kingdom,mongodb,1
 United Kingdom,mysql,3
 United Kingdom,postgresql,1
-United Kingdom,power bi,295
+United Kingdom,power bi,298
 United Kingdom,powerpoint,3
-United Kingdom,python,162
+United Kingdom,python,163
 United Kingdom,r programming,1
 United Kingdom,sas,7
 United Kingdom,snowflake,55
 United Kingdom,spark,12
-United Kingdom,sql,323
-United Kingdom,statistics,95
-United Kingdom,tableau,76
+United Kingdom,sql,324
+United Kingdom,statistics,96
+United Kingdom,tableau,78
 United Kingdom,vba,7
 United States,aws,47
 United States,azure,40
@@ -43,7 +43,7 @@ United States,machine learning,60
 United States,mongodb,3
 United States,nosql,7
 United States,postgresql,5
-United States,power bi,671
+United States,power bi,674
 United States,powerpoint,18
 United States,python,262
 United States,redshift,2
@@ -51,7 +51,7 @@ United States,sas,73
 United States,snowflake,88
 United States,spark,27
 United States,spss,1
-United States,sql,666
+United States,sql,667
 United States,statistics,295
-United States,tableau,565
+United States,tableau,568
 United States,vba,6
